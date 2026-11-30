@@ -1800,5 +1800,295 @@
     ]
    }
   }
+ },
+ {
+  "id": "neon-portail",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "title": "Retour en 2002",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_portail/malibu.jpg"
+     },
+     "start": 0.0,
+     "end": 3.88
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "La tour radio",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 3.88,
+     "end": 5.767
+    },
+    {
+     "title": "Tour Badger",
+     "card": {
+      "type": "stat",
+      "icon": "📡",
+      "label": "Tour Badger",
+      "sub": "Key Lento"
+     },
+     "chapter": 1,
+     "start": 5.767,
+     "end": 7.12
+    },
+    {
+     "title": "Le bouton",
+     "card": {
+      "type": "checklist",
+      "title": "EN HAUT",
+      "items": [
+       {
+        "label": "Allume le courant",
+        "state": "done"
+       },
+       {
+        "label": "Appuie sur le bouton",
+        "state": "done"
+       },
+       {
+        "label": "Logo du Malibu à la télé",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 1,
+     "start": 7.12,
+     "end": 11.2
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "12 sous-stations",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 11.2,
+     "end": 13.22
+    },
+    {
+     "title": "Le code",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_portail/code.jpg"
+     },
+     "chapter": 2,
+     "start": 13.22,
+     "end": 16.3
+    },
+    {
+     "title": "Dans l'ordre",
+     "card": {
+      "type": "stat",
+      "icon": "⚡",
+      "label": "12 sous-stations LPL",
+      "sub": "La bonne commande, dans l'ordre"
+     },
+     "chapter": 2,
+     "start": 16.3,
+     "end": 18.44
+    },
+    {
+     "title": "Attention",
+     "card": {
+      "type": "stat",
+      "icon": "⛔",
+      "label": "Pas de voyage rapide",
+      "sub": "Sinon tout recommence",
+      "lock": true
+     },
+     "chapter": 2,
+     "start": 18.44,
+     "end": 21.38
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Le portail",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 21.38,
+     "end": 22.76
+    },
+    {
+     "title": "Réacteur 2",
+     "card": {
+      "type": "stat",
+      "icon": "💬",
+      "label": "U-235 REACTOR2 19-06",
+      "sub": "SMS d'un inconnu"
+     },
+     "chapter": 3,
+     "start": 22.76,
+     "end": 24.66
+    },
+    {
+     "title": "La centrale",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_portail/centrale.jpg"
+     },
+     "chapter": 3,
+     "start": 24.66,
+     "end": 27.12
+    },
+    {
+     "title": "Avec Jason",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_portail/portal.jpg"
+     },
+     "chapter": 3,
+     "start": 27.12,
+     "end": 28.18
+    },
+    {
+     "title": "Le Malibu",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_portail/malibu_pink.jpg"
+     },
+     "chapter": 3,
+     "start": 28.18,
+     "end": 31.48
+    },
+    {
+     "title": "La récompense",
+     "card": {
+      "type": "checklist",
+      "title": "DÉBLOQUÉ",
+      "items": [
+       {
+        "label": "Chemise de Tommy",
+        "state": "done"
+       },
+       {
+        "label": "Sa moto",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 3,
+     "start": 31.48,
+     "end": 33.66
+    },
+    {
+     "chapter": 0,
+     "title": "Pas compris ?",
+     "card": {
+      "type": "stat",
+      "icon": "🔁",
+      "label": "Remets au début",
+      "sub": "Si t'as pas compris"
+     },
+     "start": 33.66,
+     "end": 35.86
+    },
+    {
+     "title": "satisfayingmeplease",
+     "card": {
+      "type": "creator"
+     },
+     "chapter": 0,
+     "start": 35.86,
+     "end": 38.069
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/portail/bg0.mp4",
+     "from": 0.0,
+     "to": 3.88
+    },
+    {
+     "src": "neon/portail/bg1.mp4",
+     "from": 3.88,
+     "to": 11.2
+    },
+    {
+     "src": "neon/portail/bg2.mp4",
+     "from": 11.2,
+     "to": 21.38
+    },
+    {
+     "src": "neon/portail/bg3.mp4",
+     "from": 21.38,
+     "to": 28.18
+    },
+    {
+     "src": "neon/portail/bg4.mp4",
+     "from": 28.18,
+     "to": 38.069
+    }
+   ],
+   "voice": "neon/portail/voice.wav",
+   "captions": "neon/portail/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "durationInSeconds": 38.069,
+   "thumb": {
+    "style": "gps",
+    "image": "neon/ext_portail/portal_tall.jpg",
+    "focus": "50% 40%",
+    "kicker": "GTA 6 · PORTAIL SECRET",
+    "lines": [
+     {
+      "text": "Retour",
+      "size": 140
+     },
+     {
+      "text": "à Vice City",
+      "color": "primary",
+      "size": 140
+     },
+     {
+      "text": "de 2002",
+      "size": 140
+     }
+    ],
+    "pin": {
+     "x": 640,
+     "y": 120,
+     "label": "Réacteur 2"
+    },
+    "notif": {
+     "app": "Inconnu",
+     "text": "U-235 REACTOR2 19-06",
+     "top": 840
+    }
+   }
+  }
  }
 ]

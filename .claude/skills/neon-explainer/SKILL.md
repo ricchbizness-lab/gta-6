@@ -79,6 +79,10 @@ On reproduit les **codes** (rythme, structure, mise en page), jamais les assets 
 - `gps` (notif telephone) valide par l'humain : a reutiliser sur une prochaine video.
 - Les styles editorial/cinema/minimal restent dispo mais ont ete juges "hors theme jeu".
 
+## CTA de fin (30/11, demande humaine)
+- Pour un tuto a etapes : finir par "Si t'as pas compris, remets la video au debut. Et abonne-toi pour plus de secrets de GTA 6."
+  (carte stat 🔁 "Remets au debut" puis carte createur). La question binaire reste possible pour les sujets mystere/debat.
+
 ## Transitions (26/11, retour humain : le whoosh bruit blanc etait trop fort)
 - `script.json` -> `transition` : `air` (defaut, souffle feutre < 3,5 kHz), `synth` (nappe tonale + sub), `whoosh` (ancien).
 - Sur une scene `flash`, seul le son de transition joue (plus d'impact empile). Flash = voile couleur de marque
