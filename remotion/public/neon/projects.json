@@ -1836,7 +1836,7 @@
       "src": "neon/ext_portail/malibu.jpg"
      },
      "start": 0.0,
-     "end": 3.88
+     "end": 3.86
     },
     {
      "chapter": 1,
@@ -1846,8 +1846,8 @@
       "type": "badge",
       "n": 1
      },
-     "start": 3.88,
-     "end": 5.767
+     "start": 3.86,
+     "end": 5.407
     },
     {
      "title": "Tour Badger",
@@ -1858,8 +1858,8 @@
       "sub": "Key Lento"
      },
      "chapter": 1,
-     "start": 5.767,
-     "end": 7.12
+     "start": 5.407,
+     "end": 6.54
     },
     {
      "title": "Le bouton",
@@ -1882,8 +1882,8 @@
       ]
      },
      "chapter": 1,
-     "start": 7.12,
-     "end": 11.2
+     "start": 6.54,
+     "end": 10.66
     },
     {
      "chapter": 2,
@@ -1893,8 +1893,8 @@
       "type": "badge",
       "n": 2
      },
-     "start": 11.2,
-     "end": 13.22
+     "start": 10.66,
+     "end": 12.46
     },
     {
      "title": "Le code",
@@ -1903,20 +1903,108 @@
       "src": "neon/ext_portail/code.jpg"
      },
      "chapter": 2,
-     "start": 13.22,
-     "end": 16.3
+     "start": 12.46,
+     "end": 15.46
     },
     {
-     "title": "Dans l'ordre",
+     "title": "Le bon symbole",
      "card": {
-      "type": "stat",
-      "icon": "⚡",
-      "label": "12 sous-stations LPL",
-      "sub": "La bonne commande, dans l'ordre"
+      "type": "checklist",
+      "title": "SYMBOLE DANS LE JEU",
+      "items": [
+       {
+        "label": "D = Rond",
+        "state": "done"
+       },
+       {
+        "label": "A = Carré",
+        "state": "done"
+       },
+       {
+        "label": "W = Triangle",
+        "state": "done"
+       },
+       {
+        "label": "• = L1",
+        "state": "done"
+       }
+      ]
      },
      "chapter": 2,
-     "start": 16.3,
-     "end": 18.44
+     "start": 15.46,
+     "end": 17.96
+    },
+    {
+     "title": "Fais pause !",
+     "card": {
+      "type": "sequence",
+      "title": "L'ORDRE DES 12 STATIONS",
+      "steps": [
+       {
+        "label": "L",
+        "key": "circle",
+        "place": "Downtown"
+       },
+       {
+        "label": "iF",
+        "key": "circle",
+        "place": "Balsero"
+       },
+       {
+        "label": "Ei",
+        "key": "L1",
+        "place": "Key Lento"
+       },
+       {
+        "label": "S",
+        "key": "square",
+        "place": "Vice Beach N"
+       },
+       {
+        "label": "P",
+        "key": "L1",
+        "place": "North VC"
+       },
+       {
+        "label": "A",
+        "key": "square",
+        "place": "Port Gellhorn"
+       },
+       {
+        "label": "Ss",
+        "key": "square",
+        "place": "Hamlet"
+       },
+       {
+        "label": "iN",
+        "key": "square",
+        "place": "Gloriana Key"
+       },
+       {
+        "label": "G",
+        "key": "L1",
+        "place": "Hamlet"
+       },
+       {
+        "label": "Me",
+        "key": "triangle",
+        "place": "Gellhorn N"
+       },
+       {
+        "label": "B",
+        "key": "circle",
+        "place": "Hamlet S"
+       },
+       {
+        "label": "Y",
+        "key": "triangle",
+        "place": "Breakwater"
+       }
+      ]
+     },
+     "chapter": 2,
+     "start": 17.96,
+     "end": 23.56
     },
     {
      "title": "Attention",
@@ -1928,8 +2016,8 @@
       "lock": true
      },
      "chapter": 2,
-     "start": 18.44,
-     "end": 21.38
+     "start": 23.56,
+     "end": 26.0
     },
     {
      "chapter": 3,
@@ -1939,8 +2027,8 @@
       "type": "badge",
       "n": 3
      },
-     "start": 21.38,
-     "end": 22.76
+     "start": 26.0,
+     "end": 26.88
     },
     {
      "title": "Réacteur 2",
@@ -1951,8 +2039,8 @@
       "sub": "SMS d'un inconnu"
      },
      "chapter": 3,
-     "start": 22.76,
-     "end": 24.66
+     "start": 26.88,
+     "end": 28.34
     },
     {
      "title": "La centrale",
@@ -1961,8 +2049,8 @@
       "src": "neon/ext_portail/centrale.jpg"
      },
      "chapter": 3,
-     "start": 24.66,
-     "end": 27.12
+     "start": 28.34,
+     "end": 30.7
     },
     {
      "title": "Avec Jason",
@@ -1971,8 +2059,8 @@
       "src": "neon/ext_portail/portal.jpg"
      },
      "chapter": 3,
-     "start": 27.12,
-     "end": 28.18
+     "start": 30.7,
+     "end": 32.32
     },
     {
      "title": "Le Malibu",
@@ -1981,8 +2069,8 @@
       "src": "neon/ext_portail/malibu_pink.jpg"
      },
      "chapter": 3,
-     "start": 28.18,
-     "end": 31.48
+     "start": 32.32,
+     "end": 35.48
     },
     {
      "title": "La récompense",
@@ -2001,8 +2089,8 @@
       ]
      },
      "chapter": 3,
-     "start": 31.48,
-     "end": 33.66
+     "start": 35.48,
+     "end": 38.26
     },
     {
      "chapter": 0,
@@ -2013,8 +2101,8 @@
       "label": "Remets au début",
       "sub": "Si t'as pas compris"
      },
-     "start": 33.66,
-     "end": 35.86
+     "start": 38.26,
+     "end": 40.56
     },
     {
      "title": "satisfayingmeplease",
@@ -2022,42 +2110,42 @@
       "type": "creator"
      },
      "chapter": 0,
-     "start": 35.86,
-     "end": 38.069
+     "start": 40.56,
+     "end": 42.99
     }
    ],
    "backgrounds": [
     {
      "src": "neon/portail/bg0.mp4",
      "from": 0.0,
-     "to": 3.88
+     "to": 3.86
     },
     {
      "src": "neon/portail/bg1.mp4",
-     "from": 3.88,
-     "to": 11.2
+     "from": 3.86,
+     "to": 10.66
     },
     {
      "src": "neon/portail/bg2.mp4",
-     "from": 11.2,
-     "to": 21.38
+     "from": 10.66,
+     "to": 26.0
     },
     {
      "src": "neon/portail/bg3.mp4",
-     "from": 21.38,
-     "to": 28.18
+     "from": 26.0,
+     "to": 32.32
     },
     {
      "src": "neon/portail/bg4.mp4",
-     "from": 28.18,
-     "to": 38.069
+     "from": 32.32,
+     "to": 42.99
     }
    ],
    "voice": "neon/portail/voice.wav",
    "captions": "neon/portail/captions.json",
    "sfx": true,
    "transition": "air",
-   "durationInSeconds": 38.069,
+   "durationInSeconds": 42.99,
    "thumb": {
     "style": "gps",
     "image": "neon/ext_portail/portal_tall.jpg",

@@ -62,6 +62,17 @@ const StateMark: React.FC<{ brand: Brand; state: "done" | "locked" | "cross" }> 
   );
 };
 
+// Touche manette PS stylisee (sequence de code de triche)
+const PadKey: React.FC<{ k: "circle" | "square" | "triangle" | "L1"; size?: number }> = ({ k, size = 46 }) => (
+  <svg width={size} height={size} viewBox="0 0 40 40">
+    <circle cx="20" cy="20" r="19" fill="#0b0d16" stroke="rgba(255,255,255,0.35)" strokeWidth="2" />
+    {k === "circle" && <circle cx="20" cy="20" r="9.5" fill="none" stroke="#FF5A6E" strokeWidth="4" />}
+    {k === "square" && <rect x="11" y="11" width="18" height="18" rx="1.5" fill="none" stroke="#F78FD6" strokeWidth="4" />}
+    {k === "triangle" && <path d="M20 9.5 L30.5 28 L9.5 28 Z" fill="none" stroke="#3EE6B0" strokeWidth="4" strokeLinejoin="round" />}
+    {k === "L1" && <text x="20" y="26" textAnchor="middle" fontFamily="Montserrat, sans-serif" fontWeight="900" fontSize="16" fill="#fff">L1</text>}
+  </svg>
+);
+
 export const CardView: React.FC<{ brand: Brand; card: Card; localFrame: number }> = ({ brand, card, localFrame }) => {
   const { fps } = useVideoConfig();
   const frame = useCurrentFrame();
@@ -153,6 +164,31 @@ export const CardView: React.FC<{ brand: Brand; card: Card; localFrame: number }
                 <div key={i} style={{ display: "flex", alignItems: "center", gap: 22, opacity: Math.min(1, si * 1.5), transform: `translateX(${(1 - si) * -60}px)` }}>
                   <StateMark brand={brand} state={it.state} />
                   <div style={{ fontWeight: 800, fontSize: 44, textDecoration: it.state === "cross" ? "line-through" : "none" }}>{it.label}</div>
+                </div>
+              );
+            })}
+          </div>
+        </Panel>,
+      );
+    case "sequence":
+      return wrap(
+        <Panel brand={brand} style={{ padding: 0, overflow: "hidden" }}>
+          <div style={{ background: `linear-gradient(90deg, ${brand.colors.secondary}, ${brand.colors.primary})`, padding: "12px 26px", fontWeight: 900, fontSize: 32, letterSpacing: 1 }}>
+            {card.title}
+          </div>
+          <div style={{ padding: "16px 18px 18px", display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 12 }}>
+            {card.steps.map((st, i) => {
+              const si = pop(f, fps, 3 + i * 3);
+              return (
+                <div key={i} style={{ position: "relative", borderRadius: 18, background: "rgba(255,255,255,0.06)", border: "2px solid rgba(255,255,255,0.14)", padding: "8px 6px 10px", display: "flex", flexDirection: "column", alignItems: "center", gap: 4, opacity: Math.min(1, si * 1.5), transform: `scale(${0.6 + 0.4 * si})` }}>
+                  <div style={{ position: "absolute", top: 6, left: 10, fontWeight: 800, fontSize: 20, color: brand.colors.badge }}>{st.n ?? i + 1}</div>
+                  <div style={{ fontWeight: 900, fontSize: 40, lineHeight: 1.05, color: "#fff" }}>{st.label}</div>
+                  <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                    <span style={{ fontWeight: 900, fontSize: 30, color: brand.colors.badge }}>{({ circle: "D", square: "A", triangle: "W", L1: "•" } as const)[st.key]}</span>
+                    <span style={{ fontWeight: 700, fontSize: 22, color: "rgba(255,255,255,0.6)" }}>=</span>
+                    <PadKey k={st.key} size={42} />
+                  </div>
+                  {st.place && <div style={{ fontWeight: 700, fontSize: 17, color: "rgba(255,255,255,0.7)", textAlign: "center", lineHeight: 1.1, whiteSpace: "nowrap" }}>{st.place}</div>}
                 </div>
               );
             })}

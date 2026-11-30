@@ -33,6 +33,7 @@ export type Card =
   | { type: "choice"; a: string; b: string }
   | { type: "icon"; glyph: string; color?: string }
   | { type: "phone"; app: string; steps: string[]; stepEvery?: number }
+  | { type: "sequence"; title: string; steps: { n?: number; label: string; key: "circle" | "square" | "triangle" | "L1"; place?: string }[] }
   | { type: "creator" };
 
 export type Scene = {
