@@ -10,6 +10,7 @@ Every attempt (including failures) counts against max_downloads in budget.json.
 A 429 / bot check stops all network requests for the project.
 """
 import argparse
+import os
 import json
 import re
 import shutil
@@ -100,6 +101,11 @@ def main():
                            "-o", str(work / (a.id + ".%(ext)s"))]
                     if a.section:
                         cmd += ["--download-sections", "*" + a.section]
+                    if shutil.which("node"):  # moteur JS pour les signatures YouTube (sinon formats manquants / 403)
+                        cmd += ["--js-runtimes", "node"]
+                    proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
+                    if proxy:  # session cloud : ffmpeg (decoupe des sections) doit passer par le proxy de la session
+                        cmd += ["--downloader-args", f"ffmpeg_i:-http_proxy {proxy}"]
                     cmd += ["--", a.url]
                     with tempfile.TemporaryFile() as log:
                         proc = subprocess.Popen(cmd, stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT)
