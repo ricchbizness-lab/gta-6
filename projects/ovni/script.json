@@ -3,7 +3,7 @@
  "target_wpm": 290,
  "whisper_model": "medium",
  "transition": "air",
- "voice_text": "Dans GTA 6, un OVNI enlève des gens en pleine nuit. Et si tu le trouves, tu débloques un trophée caché. Un, où aller. Kelly County, à l'est de Port Gellhorn, près du Starlet Motel. Il faut avoir débloqué le chapitre deux. Deux, l'heure. Viens après deux heures du matin. Cherche une voiture garée, portières ouvertes, feux qui clignotent. Suis la lumière dans les bois. Trois, l'enlèvement. Un OVNI est en train d'enlever quelqu'un. Aide cette personne, puis retourne à la voiture... et c'est toi qu'il emporte. Trophée débloqué : The Truth Is Out There. Alors, les aliens dans GTA 6, tu y crois ou pas ? Dis-le en commentaire, et abonne-toi pour plus de secrets de GTA 6.",
+ "voice_text": "Cet OVNI enlève des gens en pleine nuit dans GTA six, et il cache un trophée secret. Un, où aller. Kelly County, à l'est de Port Gellhorn, près du Starlet Motel. Il faut avoir débloqué le chapitre deux. Deux, l'heure. Viens après deux heures du matin. Cherche une voiture garée, portières ouvertes, feux qui clignotent. Suis la lumière dans les bois. Abonne-toi, la partie trois, c'est la plus folle. Trois, l'enlèvement. Un OVNI est en train d'enlever quelqu'un. Aide cette personne, puis retourne à la voiture... et c'est toi qu'il emporte. Trophée débloqué : The Truth Is Out There. Et tout ça, à cause de...",
  "caption_fixes": [
   [
    "GTA VI",
@@ -56,6 +56,54 @@
   [
    "feu qui clignote.",
    "feux qui clignotent."
+  ],
+  [
+   "GTA six,",
+   "GTA 6,"
+  ],
+  [
+   "GTA six.",
+   "GTA 6."
+  ],
+  [
+   "GTA Six,",
+   "GTA 6,"
+  ],
+  [
+   "GTA Six.",
+   "GTA 6."
+  ],
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "GTA Six",
+   "GTA 6"
+  ],
+  [
+   "Cette OVNI",
+   "Cet OVNI"
+  ],
+  [
+   "Port Jelorn,",
+   "Port Gellhorn,"
+  ],
+  [
+   "Starlem Hotel.",
+   "Starlet Motel."
+  ],
+  [
+   "Abonne-toi. La partie Trois,",
+   "Abonne-toi, la partie trois,"
+  ],
+  [
+   "cause d'eux.",
+   "cause de…"
+  ],
+  [
+   "The truth is out there.",
+   "The Truth Is Out There."
   ]
  ],
  "backgrounds": [
@@ -79,15 +127,16 @@
   {
    "bg": 0,
    "chapter": 0,
-   "title": "Un OVNI",
+   "title": "L'OVNI de GTA 6",
    "card": {
     "type": "image",
     "src": "neon/ext_ovni/beam.jpg"
-   }
+   },
+   "instant": true
   },
   {
-   "anchor": "trophée caché",
-   "title": "Trophée caché",
+   "anchor": "trophée secret",
+   "title": "Trophée secret",
    "card": {
     "type": "stat",
     "icon": "🏆",
@@ -164,6 +213,17 @@
    }
   },
   {
+   "anchor": "abonne",
+   "title": "Abonne-toi !",
+   "subscribe": true,
+   "card": {
+    "type": "stat",
+    "icon": "👽",
+    "label": "Abonne-toi",
+    "sub": "La partie 3 est la plus folle"
+   }
+  },
+  {
    "anchor": "l'enlèvement",
    "bg": 4,
    "chapter": 3,
@@ -207,20 +267,12 @@
    }
   },
   {
-   "anchor": "alors",
+   "anchor": "et tout ça",
    "chapter": 0,
-   "title": "Tu y crois ?",
+   "title": "Tout ça à cause de…",
    "card": {
-    "type": "choice",
-    "a": "J'Y CROIS",
-    "b": "FAKE"
-   }
-  },
-  {
-   "anchor": "abonne",
-   "title": "satisfayingmeplease",
-   "card": {
-    "type": "creator"
+    "type": "image",
+    "src": "neon/ext_ovni/beam.jpg"
    }
   }
  ],
@@ -245,5 +297,6 @@
    }
   ],
   "objective": "Trouve-le *après 2 h du matin*."
- }
+ },
+ "tail": 0.25
 }

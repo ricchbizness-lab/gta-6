@@ -43,6 +43,7 @@ export type Scene = {
   title?: string;
   card?: Card;
   flash?: boolean; // transition flash a l'entree (debut de chapitre)
+  subscribe?: boolean; // affiche le bouton "Abonne-toi" au debut de cette scene (CTA du milieu)
   instant?: boolean; // accroche : titre et carte deja complets a la 1re image + leger zoom (pas d'ecran vide a 0:00)
 };
 

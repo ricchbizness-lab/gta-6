@@ -89,6 +89,10 @@ On reproduit les **codes** (rythme, structure, mise en page), jamais les assets 
   (l'humain la met en couverture sur TikTok). `intro.sh` sert seulement a rendre la miniature.
 - 1re scene `"instant": true` : titre + carte complets des l'image 0, zoom lent. Voix des 0,0 s, 1re phrase = promesse.
 - 1er titre = mots-cles de recherche (ex. "Portail Vice City 2002") ; idem en tete de description.
+- CTA VOCAL AU MILIEU, juste avant la partie 3, coherent avec le moment (jamais "remets au debut" au milieu) :
+  tuto dense -> "Enregistre la video, tu vas en avoir besoin en jeu" ; mystere -> "Abonne-toi, la partie trois c'est la plus folle".
+  Scene dediee (carte stat) ; `"subscribe": true` (bouton Abonne-toi) seulement si le CTA est l'abonnement.
+  Varier la formulation d'une video a l'autre (banque dans reference/variations.md).
 - Pas de CTA vocal a la fin : la derniere phrase boucle sur la premiere ("Tout ca grace a..." -> "Ce portail..."), `tail` 0.25.
 - `"subscribe_at": 0.3` : bouton "Abonne-toi" a l'ecran (sans voix) a 30 % de la duree. Duree : on garde 30-40 s.
 

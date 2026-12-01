@@ -3,7 +3,7 @@
  "target_wpm": 290,
  "whisper_model": "medium",
  "transition": "air",
- "voice_text": "Bigfoot existe dans GTA 6. Et il cache une vraie quête. Un, où le voir. Descends au sud-est de Cottonmouth Lake, sous Hamlet. Sur le chemin de terre, écoute les grognements : il est en train de dévorer un cerf. Deux, suis-le. Il s'enfuit dans les bois, et les balles ne servent à rien. Tu tombes sur une effigie entourée de fumée verte. Reste à côté : tu t'évanouis, tu vois ses pieds géants, puis tu te réveilles. Trois, la quête. Dans un bar de Hamlet, lis l'affiche du Skunk Ape. Kirk s'ajoute dans ton téléphone. Appelle-le : il chasse Bigfoot, qu'il appelle Mister Mangrove. À la fin, c'est toi qui choisis. Pour le max d'argent, tire sur Mister Mangrove : c'est la seule fin qui rapporte dix mille dollars. Si t'as pas compris, remets la vidéo au début. Et abonne-toi pour plus de secrets de GTA 6.",
+ "voice_text": "Bigfoot existe dans GTA six, et il cache une vraie quête. Un, où le voir. Descends au sud-est de Cottonmouth Lake, sous Hamlet. Sur le chemin de terre, écoute les grognements : il est en train de dévorer un cerf. Deux, suis-le. Il s'enfuit dans les bois, et les balles ne servent à rien. Tu tombes sur une effigie entourée de fumée verte. Reste à côté : tu t'évanouis, tu vois ses pieds géants, puis tu te réveilles. Enregistre-la, la quête est longue. Trois, la quête. Dans un bar de Hamlet, lis l'affiche du Skunk Ape. Kirk s'ajoute dans ton téléphone. Appelle-le : il chasse Bigfoot, qu'il appelle Mister Mangrove. À la fin, c'est toi qui choisis. Pour le max d'argent, tire sur Mister Mangrove : c'est la seule fin qui rapporte dix mille dollars. Et oui...",
  "caption_fixes": [
   [
    "GTA VI",
@@ -36,6 +36,50 @@
   [
    "Suis-le,",
    "suis-le."
+  ],
+  [
+   "GTA six,",
+   "GTA 6,"
+  ],
+  [
+   "GTA six.",
+   "GTA 6."
+  ],
+  [
+   "GTA Six,",
+   "GTA 6,"
+  ],
+  [
+   "GTA Six.",
+   "GTA 6."
+  ],
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "GTA Six",
+   "GTA 6"
+  ],
+  [
+   "Descend au",
+   "Descends au"
+  ],
+  [
+   "Cotton Mouth Lake",
+   "Cottonmouth Lake,"
+  ],
+  [
+   "Skunk Hype.",
+   "Skunk Ape."
+  ],
+  [
+   "Et oui ?",
+   "Et oui…"
+  ],
+  [
+   "fumées vertes.",
+   "fumée verte."
   ]
  ],
  "backgrounds": [
@@ -59,11 +103,12 @@
   {
    "bg": 0,
    "chapter": 0,
-   "title": "Bigfoot existe",
+   "title": "Bigfoot GTA 6",
    "card": {
     "type": "image",
     "src": "neon/ext_bigfoot/zoom.jpg"
-   }
+   },
+   "instant": true
   },
   {
    "anchor": "vraie quête",
@@ -87,7 +132,7 @@
    }
   },
   {
-   "anchor": "descends",
+   "anchor": "sud-est",
    "title": "Cottonmouth Lake",
    "card": {
     "type": "image",
@@ -155,7 +200,17 @@
    }
   },
   {
-   "anchor": "la quête",
+   "anchor": "enregistre",
+   "title": "Enregistre-la !",
+   "card": {
+    "type": "stat",
+    "icon": "📌",
+    "label": "Enregistre-la",
+    "sub": "La quête est longue"
+   }
+  },
+  {
+   "anchor": "trois",
    "bg": 3,
    "chapter": 3,
    "flash": true,
@@ -214,21 +269,12 @@
    }
   },
   {
-   "anchor": "si t'as",
+   "anchor": "et oui",
    "chapter": 0,
-   "title": "Pas compris ?",
+   "title": "Et oui…",
    "card": {
-    "type": "stat",
-    "icon": "🔁",
-    "label": "Remets au début",
-    "sub": "Si t'as pas compris"
-   }
-  },
-  {
-   "anchor": "abonne",
-   "title": "satisfayingmeplease",
-   "card": {
-    "type": "creator"
+    "type": "image",
+    "src": "neon/ext_bigfoot/zoom.jpg"
    }
   }
  ],
@@ -256,5 +302,6 @@
     "size": 132
    }
   ]
- }
+ },
+ "tail": 0.25
 }

@@ -3,7 +3,7 @@
  "target_wpm": 290,
  "whisper_model": "medium",
  "transition": "air",
- "voice_text": "Le chapeau d'Arthur Morgan est caché dans GTA 6. Oui, le héros de Red Dead Redemption 2. Un, où aller. Direction Port Gellhorn. Cherche une maison avec des ballons accrochés devant : c'est un vide-grenier. Deux, le chapeau. Avance jusqu'au canapé, au fond du jardin. Il est posé là, sous le nom de Genuine Cowboy Hat. Trois, le prix. Appuie sur triangle, ou Y sur Xbox, pour l'essayer. Il coûte trente-cinq dollars, et il est à toi. La preuve : la corde est nouée exactement comme sur celui d'Arthur. Alors, simple chapeau de cowboy, ou vrai clin d'œil à Red Dead ? Dis-le en commentaire, et abonne-toi pour plus de secrets de GTA 6.",
+ "voice_text": "Le chapeau d'Arthur Morgan est caché dans GTA six. Oui, le héros de Red Dead Redemption 2. Un, où aller. Direction Port Gellhorn. Cherche une maison avec des ballons accrochés devant : c'est un vide-grenier. Deux, le chapeau. Avance jusqu'au canapé, au fond du jardin. Il est posé là, sous le nom de Genuine Cowboy Hat. Mets la vidéo en favori pour la retrouver en jeu. Trois, le prix. Appuie sur triangle, ou Y sur Xbox, pour l'essayer. Il coûte trente-cinq dollars, et il est à toi. La preuve : la corde est nouée exactement comme sur celui d'Arthur. Pas de doute, c'est bien...",
  "caption_fixes": [
   [
    "GTA VI",
@@ -48,6 +48,46 @@
   [
    "preuve ?",
    "preuve :"
+  ],
+  [
+   "GTA six,",
+   "GTA 6,"
+  ],
+  [
+   "GTA six.",
+   "GTA 6."
+  ],
+  [
+   "GTA Six,",
+   "GTA 6,"
+  ],
+  [
+   "GTA Six.",
+   "GTA 6."
+  ],
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "GTA Six",
+   "GTA 6"
+  ],
+  [
+   "Port-Gelorn.",
+   "Port Gellhorn."
+  ],
+  [
+   "Genuine Koboyat.",
+   "Genuine Cowboy Hat."
+  ],
+  [
+   "favoris pour",
+   "favori pour"
+  ],
+  [
+   "c'est bien.",
+   "c'est bien…"
   ]
  ],
  "backgrounds": [
@@ -68,11 +108,12 @@
   {
    "bg": 0,
    "chapter": 0,
-   "title": "Le chapeau d'Arthur",
+   "title": "Chapeau d'Arthur",
    "card": {
     "type": "image",
     "src": "neon/ext_chapeau/yard.jpg"
-   }
+   },
+   "instant": true
   },
   {
    "anchor": "le héros",
@@ -96,7 +137,7 @@
    }
   },
   {
-   "anchor": "port gellhorn",
+   "anchor": "direction",
    "title": "Port Gellhorn",
    "card": {
     "type": "image",
@@ -137,6 +178,16 @@
    "card": {
     "type": "image",
     "src": "neon/ext_chapeau/couch.jpg"
+   }
+  },
+  {
+   "anchor": "favori",
+   "title": "Mets en favori !",
+   "card": {
+    "type": "stat",
+    "icon": "⭐",
+    "label": "Mets en favori",
+    "sub": "Pour la retrouver en jeu"
    }
   },
   {
@@ -181,20 +232,12 @@
    }
   },
   {
-   "anchor": "alors",
+   "anchor": "pas de doute",
    "chapter": 0,
-   "title": "Ton avis ?",
+   "title": "C'est bien…",
    "card": {
-    "type": "choice",
-    "a": "COWBOY",
-    "b": "RED DEAD"
-   }
-  },
-  {
-   "anchor": "abonne",
-   "title": "satisfayingmeplease",
-   "card": {
-    "type": "creator"
+    "type": "image",
+    "src": "neon/ext_chapeau/yard.jpg"
    }
   }
  ],
@@ -222,5 +265,6 @@
     "size": 138
    }
   ]
- }
+ },
+ "tail": 0.25
 }
