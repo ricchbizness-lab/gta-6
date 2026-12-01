@@ -109,6 +109,12 @@ On reproduit les **codes** (rythme, structure, mise en page), jamais les assets 
 - Fonds : `backgrounds` accepte `{"image": "projects/<id>/img/x.jpg"}` (capture floutee) en plus de `{source, t}`.
 - `whisper_model: "medium"` si Whisper decroche sur la fin d'une voix acceleree (hallucination type "Sous-titrage ST'501").
 
+## Voix (01/12)
+- Ne jamais faire DICTER une liste (touches, codes) : afficher la carte `sequence` 5-6 s complete et dire
+  "Fais une capture d'ecran de ce tableau" (sert aussi de CTA du milieu).
+- build.py raccourcit les pauses TTS > 0,35 s (`max_pause`) : un silence numerique de 0,7 s s'entend comme une coupure.
+- Toujours relire la transcription finale : la TTS peut sauter une phrase entiere ou ajouter des mots ("L1 plus").
+
 ## Zones (1080x1920, ne pas deplacer sans raison)
 Pastille partie y190-310 · titre neon y470-760 · carte y820 (badge y760), hauteur max ~550 ·
 sous-titres bas a y1490 (1-3 mots, mot a venir en transparence) · grille synthwave y1540-1920.

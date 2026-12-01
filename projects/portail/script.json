@@ -3,7 +3,7 @@
  "target_wpm": 290,
  "whisper_model": "medium",
  "transition": "air",
- "voice_text": "Ce portail secret de GTA six te renvoie dans le Vice City de 2002. Un, la tour radio. Va à la tour Badger, à Key Lento. En haut, allume le courant et appuie sur le bouton : le logo du Malibu apparaît sur la télé. Deux, les douze sous-stations. Sur leurs murs, des lettres forment un vieux code de triche de Vice City : Life is passing me by. Dans chacune, active la commande avec le bon symbole, dans l'ordre. Fais pause, voici la séquence : rond, rond, L un, carré, L un, carré, carré, carré, L un, triangle, rond, triangle. Et surtout, pas de voyage rapide, sinon tout recommence. Enregistre la vidéo, tu vas en avoir besoin en jeu. Trois, le portail. Tu reçois un SMS : réacteur deux. Va à la centrale de Turtle Head, entre dix-neuf heures et six heures du matin, et entre dans le portail avec Jason. Tu te retrouves au Malibu, en graphismes PS2, avec Kent Paul. Et au retour, tu débloques la chemise de Tommy Vercetti et sa moto. Tout ça grâce à...",
+ "voice_text": "Ce portail secret de GTA six te renvoie dans le Vice City de 2002. Un, la tour radio. Va à la tour Badger, à Key Lento. En haut, allume le courant et appuie sur le bouton : le logo du Malibu apparaît sur la télé. Deux, les douze sous-stations. Sur leurs murs, des lettres forment un vieux code de triche de Vice City : Life is passing me by. Dans chacune, active la commande avec le bon symbole, dans l'ordre. Fais une capture d'écran de ce tableau, ou enregistre la vidéo : tu vas en avoir besoin en jeu. Et surtout, pas de voyage rapide, sinon tout recommence. Trois, le portail. Tu reçois un SMS : réacteur deux. Va à la centrale de Turtle Head, entre dix-neuf heures et six heures du matin. Là, entre dans le portail avec Jason. Tu te retrouves au Malibu, en graphismes PS2, avec Kent Paul. Et au retour, tu débloques la chemise de Tommy Vercetti et sa moto. Tout ça grâce à...",
  "caption_fixes": [
   [
    "GTA VI",
@@ -134,8 +134,16 @@
    "Key Lento."
   ],
   [
-   "séquence ron ron L1 carré L1 carré carré, carré, carré, L1, triangle ron triangle",
-   "séquence : rond, rond, L1, carré, L1, carré, carré, carré, L1, triangle, rond, triangle."
+   "Turtle Led",
+   "Turtle Head,"
+  ],
+  [
+   "enregistre la vidéo. Tu vas",
+   "enregistre la vidéo : tu vas"
+  ],
+  [
+   "rapide. Sinon",
+   "rapide, sinon"
   ]
  ],
  "backgrounds": [
@@ -255,8 +263,8 @@
    }
   },
   {
-   "anchor": "fais pause",
-   "title": "Fais pause !",
+   "anchor": "capture",
+   "title": "Capture d'écran !",
    "card": {
     "type": "sequence",
     "title": "L'ORDRE DES 12 STATIONS",
@@ -326,24 +334,74 @@
   },
   {
    "anchor": "et surtout",
-   "title": "Attention",
+   "title": "Pas de voyage rapide !",
    "card": {
-    "type": "stat",
-    "icon": "⛔",
-    "label": "Pas de voyage rapide",
-    "sub": "Sinon tout recommence",
-    "lock": true
-   }
-  },
-  {
-   "anchor": "enregistre",
-   "title": "Enregistre la vidéo !",
-   "card": {
-    "type": "stat",
-    "icon": "📌",
-    "label": "Enregistre la vidéo",
-    "sub": "Tu vas en avoir besoin en jeu"
-   }
+    "type": "sequence",
+    "title": "L'ORDRE DES 12 STATIONS",
+    "steps": [
+     {
+      "label": "L",
+      "key": "circle",
+      "place": "Downtown"
+     },
+     {
+      "label": "iF",
+      "key": "circle",
+      "place": "Balsero"
+     },
+     {
+      "label": "Ei",
+      "key": "L1",
+      "place": "Key Lento"
+     },
+     {
+      "label": "S",
+      "key": "square",
+      "place": "Vice Beach N"
+     },
+     {
+      "label": "P",
+      "key": "L1",
+      "place": "North VC"
+     },
+     {
+      "label": "A",
+      "key": "square",
+      "place": "Port Gellhorn"
+     },
+     {
+      "label": "Ss",
+      "key": "square",
+      "place": "Hamlet"
+     },
+     {
+      "label": "iN",
+      "key": "square",
+      "place": "Gloriana Key"
+     },
+     {
+      "label": "G",
+      "key": "L1",
+      "place": "Hamlet"
+     },
+     {
+      "label": "Me",
+      "key": "triangle",
+      "place": "Gellhorn N"
+     },
+     {
+      "label": "B",
+      "key": "circle",
+      "place": "Hamlet S"
+     },
+     {
+      "label": "Y",
+      "key": "triangle",
+      "place": "Breakwater"
+     }
+    ]
+   },
+   "instant": true
   },
   {
    "anchor": "le portail",

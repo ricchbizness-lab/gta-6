@@ -1309,622 +1309,6 @@
   }
  },
  {
-  "id": "neon-portail",
-  "props": {
-   "brand": {
-    "name": "satisfayingmeplease",
-    "tagline": "GTA 6 & gaming",
-    "tags": [
-     "GTA 6",
-     "ASTUCES"
-    ],
-    "chapterLabel": "PARTIE",
-    "colors": {
-     "primary": "#22D3EE",
-     "secondary": "#7C3AED",
-     "badge": "#FACC15",
-     "positive": "#4ADE80",
-     "negative": "#F43F5E",
-     "panel": "rgba(8,14,30,0.94)",
-     "text": "#FFFFFF",
-     "grid": "#22D3EE"
-    },
-    "fonts": {
-     "title": "pacifico",
-     "ui": "montserrat"
-    }
-   },
-   "scenes": [
-    {
-     "chapter": 0,
-     "title": "Portail Vice City 2002",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_portail/portal.jpg"
-     },
-     "instant": true,
-     "start": 0.0,
-     "end": 2.92
-    },
-    {
-     "chapter": 1,
-     "flash": true,
-     "title": "La tour radio",
-     "card": {
-      "type": "badge",
-      "n": 1
-     },
-     "start": 2.92,
-     "end": 4.647
-    },
-    {
-     "title": "Tour Badger",
-     "card": {
-      "type": "stat",
-      "icon": "📡",
-      "label": "Tour Badger",
-      "sub": "Key Lento"
-     },
-     "chapter": 1,
-     "start": 4.647,
-     "end": 6.1
-    },
-    {
-     "title": "Le bouton",
-     "card": {
-      "type": "checklist",
-      "title": "EN HAUT",
-      "items": [
-       {
-        "label": "Allume le courant",
-        "state": "done"
-       },
-       {
-        "label": "Appuie sur le bouton",
-        "state": "done"
-       },
-       {
-        "label": "Logo du Malibu à la télé",
-        "state": "done"
-       }
-      ]
-     },
-     "chapter": 1,
-     "start": 6.1,
-     "end": 10.1
-    },
-    {
-     "chapter": 2,
-     "flash": true,
-     "title": "12 sous-stations",
-     "card": {
-      "type": "badge",
-      "n": 2
-     },
-     "start": 10.1,
-     "end": 12.12
-    },
-    {
-     "title": "Le code",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_portail/code.jpg"
-     },
-     "chapter": 2,
-     "start": 12.12,
-     "end": 14.9
-    },
-    {
-     "title": "Le bon symbole",
-     "card": {
-      "type": "checklist",
-      "title": "SYMBOLE DANS LE JEU",
-      "items": [
-       {
-        "label": "D = Rond",
-        "state": "done"
-       },
-       {
-        "label": "A = Carré",
-        "state": "done"
-       },
-       {
-        "label": "W = Triangle",
-        "state": "done"
-       },
-       {
-        "label": "• = L1",
-        "state": "done"
-       }
-      ]
-     },
-     "chapter": 2,
-     "start": 14.9,
-     "end": 17.14
-    },
-    {
-     "title": "Fais pause !",
-     "card": {
-      "type": "sequence",
-      "title": "L'ORDRE DES 12 STATIONS",
-      "steps": [
-       {
-        "label": "L",
-        "key": "circle",
-        "place": "Downtown"
-       },
-       {
-        "label": "iF",
-        "key": "circle",
-        "place": "Balsero"
-       },
-       {
-        "label": "Ei",
-        "key": "L1",
-        "place": "Key Lento"
-       },
-       {
-        "label": "S",
-        "key": "square",
-        "place": "Vice Beach N"
-       },
-       {
-        "label": "P",
-        "key": "L1",
-        "place": "North VC"
-       },
-       {
-        "label": "A",
-        "key": "square",
-        "place": "Port Gellhorn"
-       },
-       {
-        "label": "Ss",
-        "key": "square",
-        "place": "Hamlet"
-       },
-       {
-        "label": "iN",
-        "key": "square",
-        "place": "Gloriana Key"
-       },
-       {
-        "label": "G",
-        "key": "L1",
-        "place": "Hamlet"
-       },
-       {
-        "label": "Me",
-        "key": "triangle",
-        "place": "Gellhorn N"
-       },
-       {
-        "label": "B",
-        "key": "circle",
-        "place": "Hamlet S"
-       },
-       {
-        "label": "Y",
-        "key": "triangle",
-        "place": "Breakwater"
-       }
-      ]
-     },
-     "chapter": 2,
-     "start": 17.14,
-     "end": 20.98
-    },
-    {
-     "title": "Attention",
-     "card": {
-      "type": "stat",
-      "icon": "⛔",
-      "label": "Pas de voyage rapide",
-      "sub": "Sinon tout recommence",
-      "lock": true
-     },
-     "chapter": 2,
-     "start": 20.98,
-     "end": 23.16
-    },
-    {
-     "title": "Enregistre la vidéo !",
-     "card": {
-      "type": "stat",
-      "icon": "📌",
-      "label": "Enregistre la vidéo",
-      "sub": "Tu vas en avoir besoin en jeu"
-     },
-     "chapter": 2,
-     "start": 23.16,
-     "end": 25.26
-    },
-    {
-     "chapter": 3,
-     "flash": true,
-     "title": "Le portail",
-     "card": {
-      "type": "badge",
-      "n": 3
-     },
-     "start": 25.26,
-     "end": 26.02
-    },
-    {
-     "title": "Réacteur 2",
-     "card": {
-      "type": "stat",
-      "icon": "💬",
-      "label": "U-235 REACTOR2 19-06",
-      "sub": "SMS d'un inconnu"
-     },
-     "chapter": 3,
-     "start": 26.02,
-     "end": 27.48
-    },
-    {
-     "title": "La centrale",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_portail/centrale.jpg"
-     },
-     "chapter": 3,
-     "start": 27.48,
-     "end": 29.44
-    },
-    {
-     "title": "Avec Jason",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_portail/portal.jpg"
-     },
-     "chapter": 3,
-     "start": 29.44,
-     "end": 30.68
-    },
-    {
-     "title": "Le Malibu",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_portail/malibu_pink.jpg"
-     },
-     "chapter": 3,
-     "start": 30.68,
-     "end": 32.9
-    },
-    {
-     "title": "La récompense",
-     "card": {
-      "type": "checklist",
-      "title": "DÉBLOQUÉ",
-      "items": [
-       {
-        "label": "Chemise de Tommy",
-        "state": "done"
-       },
-       {
-        "label": "Sa moto",
-        "state": "done"
-       }
-      ]
-     },
-     "chapter": 3,
-     "start": 32.9,
-     "end": 34.88
-    },
-    {
-     "chapter": 0,
-     "title": "Tout ça grâce à…",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_portail/portal.jpg"
-     },
-     "start": 34.88,
-     "end": 35.719
-    }
-   ],
-   "backgrounds": [
-    {
-     "src": "neon/portail/bg0.mp4",
-     "from": 0.0,
-     "to": 10.1
-    },
-    {
-     "src": "neon/portail/bg1.mp4",
-     "from": 10.1,
-     "to": 25.26
-    },
-    {
-     "src": "neon/portail/bg2.mp4",
-     "from": 25.26,
-     "to": 30.68
-    },
-    {
-     "src": "neon/portail/bg3.mp4",
-     "from": 30.68,
-     "to": 35.719
-    }
-   ],
-   "voice": "neon/portail/voice.wav",
-   "captions": "neon/portail/captions.json",
-   "sfx": true,
-   "transition": "air",
-   "durationInSeconds": 35.719,
-   "thumb": {
-    "style": "gps",
-    "image": "neon/ext_portail/portal_tall.jpg",
-    "focus": "50% 30%",
-    "kicker": "GTA 6 · PORTAIL SECRET",
-    "lines": [
-     {
-      "text": "Retour",
-      "size": 140
-     },
-     {
-      "text": "à Vice City",
-      "color": "primary",
-      "size": 140
-     },
-     {
-      "text": "de 2002",
-      "size": 140
-     }
-    ],
-    "pin": {
-     "x": 640,
-     "y": 330,
-     "label": "Réacteur 2"
-    },
-    "notif": {
-     "app": "Inconnu",
-     "text": "U-235 REACTOR2 19-06",
-     "top": 700
-    }
-   }
-  }
- },
- {
-  "id": "neon-chapeau",
-  "props": {
-   "brand": {
-    "name": "satisfayingmeplease",
-    "tagline": "GTA 6 & gaming",
-    "tags": [
-     "GTA 6",
-     "ASTUCES"
-    ],
-    "chapterLabel": "PARTIE",
-    "colors": {
-     "primary": "#22D3EE",
-     "secondary": "#7C3AED",
-     "badge": "#FACC15",
-     "positive": "#4ADE80",
-     "negative": "#F43F5E",
-     "panel": "rgba(8,14,30,0.94)",
-     "text": "#FFFFFF",
-     "grid": "#22D3EE"
-    },
-    "fonts": {
-     "title": "pacifico",
-     "ui": "montserrat"
-    }
-   },
-   "scenes": [
-    {
-     "chapter": 0,
-     "title": "Chapeau d'Arthur",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_chapeau/yard.jpg"
-     },
-     "instant": true,
-     "start": 0.0,
-     "end": 2.72
-    },
-    {
-     "title": "Red Dead 2",
-     "card": {
-      "type": "stat",
-      "icon": "🤠",
-      "label": "Arthur Morgan",
-      "sub": "Red Dead Redemption 2"
-     },
-     "chapter": 0,
-     "start": 2.72,
-     "end": 4.34
-    },
-    {
-     "chapter": 1,
-     "flash": true,
-     "title": "Où aller",
-     "card": {
-      "type": "badge",
-      "n": 1
-     },
-     "start": 4.34,
-     "end": 4.96
-    },
-    {
-     "title": "Port Gellhorn",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_chapeau/map.jpg"
-     },
-     "chapter": 1,
-     "start": 4.96,
-     "end": 6.64
-    },
-    {
-     "title": "Les ballons",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_chapeau/street.jpg"
-     },
-     "chapter": 1,
-     "start": 6.64,
-     "end": 8.84
-    },
-    {
-     "chapter": 2,
-     "flash": true,
-     "title": "Le chapeau",
-     "card": {
-      "type": "badge",
-      "n": 2
-     },
-     "start": 8.84,
-     "end": 9.94
-    },
-    {
-     "title": "Le canapé",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_chapeau/yard.jpg"
-     },
-     "chapter": 2,
-     "start": 9.94,
-     "end": 12.3
-    },
-    {
-     "title": "Cowboy Hat",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_chapeau/couch.jpg"
-     },
-     "chapter": 2,
-     "start": 12.3,
-     "end": 13.66
-    },
-    {
-     "title": "Mets en favori !",
-     "card": {
-      "type": "stat",
-      "icon": "⭐",
-      "label": "Mets en favori",
-      "sub": "Pour la retrouver en jeu"
-     },
-     "chapter": 2,
-     "start": 13.66,
-     "end": 15.12
-    },
-    {
-     "chapter": 3,
-     "flash": true,
-     "title": "Le prix",
-     "card": {
-      "type": "badge",
-      "n": 3
-     },
-     "start": 15.12,
-     "end": 16.44
-    },
-    {
-     "title": "Essaie-le",
-     "card": {
-      "type": "stat",
-      "icon": "🎮",
-      "label": "Triangle / Y",
-      "sub": "Pour l'essayer"
-     },
-     "chapter": 3,
-     "start": 16.44,
-     "end": 18.38
-    },
-    {
-     "title": "35 $",
-     "card": {
-      "type": "stat",
-      "icon": "💵",
-      "label": "35 $",
-      "sub": "Et il est à toi"
-     },
-     "chapter": 3,
-     "start": 18.38,
-     "end": 20.08
-    },
-    {
-     "title": "Le même nœud",
-     "card": {
-      "type": "stat",
-      "icon": "🪢",
-      "label": "Même nœud",
-      "sub": "Que celui d'Arthur"
-     },
-     "chapter": 3,
-     "start": 20.08,
-     "end": 22.3
-    },
-    {
-     "chapter": 0,
-     "title": "C'est bien…",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_chapeau/yard.jpg"
-     },
-     "start": 22.3,
-     "end": 23.537
-    }
-   ],
-   "backgrounds": [
-    {
-     "src": "neon/chapeau/bg0.mp4",
-     "from": 0.0,
-     "to": 4.34
-    },
-    {
-     "src": "neon/chapeau/bg1.mp4",
-     "from": 4.34,
-     "to": 6.64
-    },
-    {
-     "src": "neon/chapeau/bg2.mp4",
-     "from": 6.64,
-     "to": 8.84
-    },
-    {
-     "src": "neon/chapeau/bg3.mp4",
-     "from": 8.84,
-     "to": 15.12
-    },
-    {
-     "src": "neon/chapeau/bg4.mp4",
-     "from": 15.12,
-     "to": 23.537
-    }
-   ],
-   "voice": "neon/chapeau/voice.wav",
-   "captions": "neon/chapeau/captions.json",
-   "sfx": true,
-   "transition": "air",
-   "durationInSeconds": 23.537,
-   "thumb": {
-    "style": "postcard",
-    "image": "neon/ext_chapeau/thumb.jpg",
-    "focus": "40% 50%",
-    "kicker": "Souvenir de Port Gellhorn",
-    "stamp": "LEONIDA",
-    "italic": [
-     1
-    ],
-    "lines": [
-     {
-      "text": "Le chapeau",
-      "size": 138
-     },
-     {
-      "text": "d'Arthur Morgan",
-      "color": "primary",
-      "size": 120
-     },
-     {
-      "text": "est dans GTA 6.",
-      "size": 138
-     }
-    ]
-   }
-  }
- },
- {
   "id": "neon-ovni",
   "props": {
    "brand": {
@@ -2468,6 +1852,670 @@
       "size": 132
      }
     ]
+   }
+  }
+ },
+ {
+  "id": "neon-chapeau",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "title": "Chapeau d'Arthur",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_chapeau/yard.jpg"
+     },
+     "instant": true,
+     "start": 0.0,
+     "end": 2.74
+    },
+    {
+     "title": "Red Dead 2",
+     "card": {
+      "type": "stat",
+      "icon": "🤠",
+      "label": "Arthur Morgan",
+      "sub": "Red Dead Redemption 2"
+     },
+     "chapter": 0,
+     "start": 2.74,
+     "end": 4.34
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "Où aller",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 4.34,
+     "end": 4.98
+    },
+    {
+     "title": "Port Gellhorn",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_chapeau/map.jpg"
+     },
+     "chapter": 1,
+     "start": 4.98,
+     "end": 6.64
+    },
+    {
+     "title": "Les ballons",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_chapeau/street.jpg"
+     },
+     "chapter": 1,
+     "start": 6.64,
+     "end": 8.86
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Le chapeau",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 8.86,
+     "end": 9.94
+    },
+    {
+     "title": "Le canapé",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_chapeau/yard.jpg"
+     },
+     "chapter": 2,
+     "start": 9.94,
+     "end": 12.3
+    },
+    {
+     "title": "Cowboy Hat",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_chapeau/couch.jpg"
+     },
+     "chapter": 2,
+     "start": 12.3,
+     "end": 13.64
+    },
+    {
+     "title": "Mets en favori !",
+     "card": {
+      "type": "stat",
+      "icon": "⭐",
+      "label": "Mets en favori",
+      "sub": "Pour la retrouver en jeu"
+     },
+     "chapter": 2,
+     "start": 13.64,
+     "end": 15.12
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Le prix",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 15.12,
+     "end": 15.86
+    },
+    {
+     "title": "Essaie-le",
+     "card": {
+      "type": "stat",
+      "icon": "🎮",
+      "label": "Triangle / Y",
+      "sub": "Pour l'essayer"
+     },
+     "chapter": 3,
+     "start": 15.86,
+     "end": 17.8
+    },
+    {
+     "title": "35 $",
+     "card": {
+      "type": "stat",
+      "icon": "💵",
+      "label": "35 $",
+      "sub": "Et il est à toi"
+     },
+     "chapter": 3,
+     "start": 17.8,
+     "end": 19.52
+    },
+    {
+     "title": "Le même nœud",
+     "card": {
+      "type": "stat",
+      "icon": "🪢",
+      "label": "Même nœud",
+      "sub": "Que celui d'Arthur"
+     },
+     "chapter": 3,
+     "start": 19.52,
+     "end": 21.72
+    },
+    {
+     "chapter": 0,
+     "title": "C'est bien…",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_chapeau/yard.jpg"
+     },
+     "start": 21.72,
+     "end": 22.967
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/chapeau/bg0.mp4",
+     "from": 0.0,
+     "to": 4.34
+    },
+    {
+     "src": "neon/chapeau/bg1.mp4",
+     "from": 4.34,
+     "to": 6.64
+    },
+    {
+     "src": "neon/chapeau/bg2.mp4",
+     "from": 6.64,
+     "to": 8.86
+    },
+    {
+     "src": "neon/chapeau/bg3.mp4",
+     "from": 8.86,
+     "to": 15.12
+    },
+    {
+     "src": "neon/chapeau/bg4.mp4",
+     "from": 15.12,
+     "to": 22.967
+    }
+   ],
+   "voice": "neon/chapeau/voice.wav",
+   "captions": "neon/chapeau/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "durationInSeconds": 22.967,
+   "thumb": {
+    "style": "postcard",
+    "image": "neon/ext_chapeau/thumb.jpg",
+    "focus": "40% 50%",
+    "kicker": "Souvenir de Port Gellhorn",
+    "stamp": "LEONIDA",
+    "italic": [
+     1
+    ],
+    "lines": [
+     {
+      "text": "Le chapeau",
+      "size": 138
+     },
+     {
+      "text": "d'Arthur Morgan",
+      "color": "primary",
+      "size": 120
+     },
+     {
+      "text": "est dans GTA 6.",
+      "size": 138
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "neon-portail",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "title": "Portail Vice City 2002",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_portail/portal.jpg"
+     },
+     "instant": true,
+     "start": 0.0,
+     "end": 2.66
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "La tour radio",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 2.66,
+     "end": 3.853
+    },
+    {
+     "title": "Tour Badger",
+     "card": {
+      "type": "stat",
+      "icon": "📡",
+      "label": "Tour Badger",
+      "sub": "Key Lento"
+     },
+     "chapter": 1,
+     "start": 3.853,
+     "end": 4.8
+    },
+    {
+     "title": "Le bouton",
+     "card": {
+      "type": "checklist",
+      "title": "EN HAUT",
+      "items": [
+       {
+        "label": "Allume le courant",
+        "state": "done"
+       },
+       {
+        "label": "Appuie sur le bouton",
+        "state": "done"
+       },
+       {
+        "label": "Logo du Malibu à la télé",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 1,
+     "start": 4.8,
+     "end": 8.1
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "12 sous-stations",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 8.1,
+     "end": 9.42
+    },
+    {
+     "title": "Le code",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_portail/code.jpg"
+     },
+     "chapter": 2,
+     "start": 9.42,
+     "end": 12.04
+    },
+    {
+     "title": "Le bon symbole",
+     "card": {
+      "type": "checklist",
+      "title": "SYMBOLE DANS LE JEU",
+      "items": [
+       {
+        "label": "D = Rond",
+        "state": "done"
+       },
+       {
+        "label": "A = Carré",
+        "state": "done"
+       },
+       {
+        "label": "W = Triangle",
+        "state": "done"
+       },
+       {
+        "label": "• = L1",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 2,
+     "start": 12.04,
+     "end": 14.68
+    },
+    {
+     "title": "Capture d'écran !",
+     "card": {
+      "type": "sequence",
+      "title": "L'ORDRE DES 12 STATIONS",
+      "steps": [
+       {
+        "label": "L",
+        "key": "circle",
+        "place": "Downtown"
+       },
+       {
+        "label": "iF",
+        "key": "circle",
+        "place": "Balsero"
+       },
+       {
+        "label": "Ei",
+        "key": "L1",
+        "place": "Key Lento"
+       },
+       {
+        "label": "S",
+        "key": "square",
+        "place": "Vice Beach N"
+       },
+       {
+        "label": "P",
+        "key": "L1",
+        "place": "North VC"
+       },
+       {
+        "label": "A",
+        "key": "square",
+        "place": "Port Gellhorn"
+       },
+       {
+        "label": "Ss",
+        "key": "square",
+        "place": "Hamlet"
+       },
+       {
+        "label": "iN",
+        "key": "square",
+        "place": "Gloriana Key"
+       },
+       {
+        "label": "G",
+        "key": "L1",
+        "place": "Hamlet"
+       },
+       {
+        "label": "Me",
+        "key": "triangle",
+        "place": "Gellhorn N"
+       },
+       {
+        "label": "B",
+        "key": "circle",
+        "place": "Hamlet S"
+       },
+       {
+        "label": "Y",
+        "key": "triangle",
+        "place": "Breakwater"
+       }
+      ]
+     },
+     "chapter": 2,
+     "start": 14.68,
+     "end": 17.82
+    },
+    {
+     "title": "Pas de voyage rapide !",
+     "card": {
+      "type": "sequence",
+      "title": "L'ORDRE DES 12 STATIONS",
+      "steps": [
+       {
+        "label": "L",
+        "key": "circle",
+        "place": "Downtown"
+       },
+       {
+        "label": "iF",
+        "key": "circle",
+        "place": "Balsero"
+       },
+       {
+        "label": "Ei",
+        "key": "L1",
+        "place": "Key Lento"
+       },
+       {
+        "label": "S",
+        "key": "square",
+        "place": "Vice Beach N"
+       },
+       {
+        "label": "P",
+        "key": "L1",
+        "place": "North VC"
+       },
+       {
+        "label": "A",
+        "key": "square",
+        "place": "Port Gellhorn"
+       },
+       {
+        "label": "Ss",
+        "key": "square",
+        "place": "Hamlet"
+       },
+       {
+        "label": "iN",
+        "key": "square",
+        "place": "Gloriana Key"
+       },
+       {
+        "label": "G",
+        "key": "L1",
+        "place": "Hamlet"
+       },
+       {
+        "label": "Me",
+        "key": "triangle",
+        "place": "Gellhorn N"
+       },
+       {
+        "label": "B",
+        "key": "circle",
+        "place": "Hamlet S"
+       },
+       {
+        "label": "Y",
+        "key": "triangle",
+        "place": "Breakwater"
+       }
+      ]
+     },
+     "instant": true,
+     "chapter": 2,
+     "start": 17.82,
+     "end": 20.7
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Le portail",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 20.7,
+     "end": 21.82
+    },
+    {
+     "title": "Réacteur 2",
+     "card": {
+      "type": "stat",
+      "icon": "💬",
+      "label": "U-235 REACTOR2 19-06",
+      "sub": "SMS d'un inconnu"
+     },
+     "chapter": 3,
+     "start": 21.82,
+     "end": 23.42
+    },
+    {
+     "title": "La centrale",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_portail/centrale.jpg"
+     },
+     "chapter": 3,
+     "start": 23.42,
+     "end": 25.96
+    },
+    {
+     "title": "Avec Jason",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_portail/portal.jpg"
+     },
+     "chapter": 3,
+     "start": 25.96,
+     "end": 26.96
+    },
+    {
+     "title": "Le Malibu",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_portail/malibu_pink.jpg"
+     },
+     "chapter": 3,
+     "start": 26.96,
+     "end": 29.4
+    },
+    {
+     "title": "La récompense",
+     "card": {
+      "type": "checklist",
+      "title": "DÉBLOQUÉ",
+      "items": [
+       {
+        "label": "Chemise de Tommy",
+        "state": "done"
+       },
+       {
+        "label": "Sa moto",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 3,
+     "start": 29.4,
+     "end": 31.42
+    },
+    {
+     "chapter": 0,
+     "title": "Tout ça grâce à…",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_portail/portal.jpg"
+     },
+     "start": 31.42,
+     "end": 32.223
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/portail/bg0.mp4",
+     "from": 0.0,
+     "to": 8.1
+    },
+    {
+     "src": "neon/portail/bg1.mp4",
+     "from": 8.1,
+     "to": 20.7
+    },
+    {
+     "src": "neon/portail/bg2.mp4",
+     "from": 20.7,
+     "to": 26.96
+    },
+    {
+     "src": "neon/portail/bg3.mp4",
+     "from": 26.96,
+     "to": 32.223
+    }
+   ],
+   "voice": "neon/portail/voice.wav",
+   "captions": "neon/portail/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "durationInSeconds": 32.223,
+   "thumb": {
+    "style": "gps",
+    "image": "neon/ext_portail/portal_tall.jpg",
+    "focus": "50% 30%",
+    "kicker": "GTA 6 · PORTAIL SECRET",
+    "lines": [
+     {
+      "text": "Retour",
+      "size": 140
+     },
+     {
+      "text": "à Vice City",
+      "color": "primary",
+      "size": 140
+     },
+     {
+      "text": "de 2002",
+      "size": 140
+     }
+    ],
+    "pin": {
+     "x": 640,
+     "y": 330,
+     "label": "Réacteur 2"
+    },
+    "notif": {
+     "app": "Inconnu",
+     "text": "U-235 REACTOR2 19-06",
+     "top": 700
+    }
    }
   }
  }

@@ -178,7 +178,7 @@ export const CardView: React.FC<{ brand: Brand; card: Card; localFrame: number }
           </div>
           <div style={{ padding: "16px 18px 18px", display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 12 }}>
             {card.steps.map((st, i) => {
-              const si = pop(f, fps, 3 + i * 3);
+              const si = pop(f, fps, 2 + i);
               return (
                 <div key={i} style={{ position: "relative", borderRadius: 18, background: "rgba(255,255,255,0.06)", border: "2px solid rgba(255,255,255,0.14)", padding: "8px 6px 10px", display: "flex", flexDirection: "column", alignItems: "center", gap: 4, opacity: Math.min(1, si * 1.5), transform: `scale(${0.6 + 0.4 * si})` }}>
                   <div style={{ position: "absolute", top: 6, left: 10, fontWeight: 800, fontSize: 20, color: brand.colors.badge }}>{st.n ?? i + 1}</div>

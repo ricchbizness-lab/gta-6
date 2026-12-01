@@ -37,6 +37,48 @@ def transcribe(audio, out, lang, model="small"):
     return [w for s in segs for w in s["words"] if w["w"]]
 
 
+def shorten_pauses(path, max_pause, keep=0.2, thresh_db=-45.0):
+    """Ramene chaque silence > max_pause a `keep` secondes (fondus de 10 ms). Les pauses longues de la TTS
+    sonnent comme des coupures quand il n'y a pas de musique dessous."""
+    import wave
+    import numpy as np
+    with wave.open(str(path)) as w:
+        sr, ch = w.getframerate(), w.getnchannels()
+        x = np.frombuffer(w.readframes(w.getnframes()), np.int16).reshape(-1, ch).astype(np.float32)
+    hop = int(0.01 * sr)
+    mono = x.mean(1)
+    rms = np.array([np.sqrt((mono[i:i + hop] ** 2).mean() + 1e-9) for i in range(0, len(mono), hop)])
+    quiet = 20 * np.log10(rms / 32768 + 1e-9) < thresh_db
+    segs, i = [], 0
+    while i < len(quiet):
+        if quiet[i]:
+            j = i
+            while j < len(quiet) and quiet[j]:
+                j += 1
+            if (j - i) * hop / sr > max_pause and i > 0 and j < len(quiet):
+                segs.append((i * hop, j * hop))
+            i = j
+        else:
+            i += 1
+    if not segs:
+        return
+    k, fade = int(keep * sr), int(0.01 * sr)
+    out, pos = [], 0
+    for a, b in segs:
+        mid = a + k // 2
+        out.append(x[pos:mid])
+        pos = b - (k - k // 2)
+    out.append(x[pos:])
+    y = out[0]
+    for seg in out[1:]:
+        r = np.linspace(1, 0, fade)[:, None]
+        y = np.concatenate([y[:-fade], y[-fade:] * r + seg[:fade] * (1 - r), seg[fade:]])
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(ch); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes(np.clip(y, -32768, 32767).astype(np.int16).tobytes())
+    print(f"pauses raccourcies : {len(segs)} (-{sum(b - a for a, b in segs) / sr - len(segs) * keep:.2f} s)")
+
+
 def norm(w):
     w = unicodedata.normalize("NFKD", w.lower())
     w = "".join(c for c in w if not unicodedata.combining(c))
@@ -79,7 +121,11 @@ def main(pid):
     target = script.get("target_wpm", 290)
     tempo = max(1.0, min(1.45, target / wpm))
     voice = pub / "voice.wav"
+    # Pauses de la TTS : tout silence > max_pause est ramene a ~0,2 s (un silence numerique de 0,7 s s'entend comme une coupure)
+    mp = script.get("max_pause", 0.35)
     run(["ffmpeg", "-y", "-nostdin", "-i", raw, "-af", f"atempo={tempo:.4f}", "-ar", "48000", "-ac", "2", voice])
+    if mp:
+        shorten_pauses(voice, mp)
     print(f"voix : {wpm:.0f} mots/min -> x{tempo:.3f} -> ~{wpm*tempo:.0f} mots/min")
 
     # 2) mots horodates de la voix finale
