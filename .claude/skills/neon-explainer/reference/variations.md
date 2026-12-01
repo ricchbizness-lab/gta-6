@@ -15,3 +15,6 @@ VARIABLE (changer 1 ou 2 elements par video, jamais tout) :
 - Transition : air (defaut) / synth pour les sujets mysteres.
 
 Tenir un journal : quelle variante sur quelle video + stats (retention 0:01, temps moyen, % vue entiere, abonnes) pour garder ce qui marche.
+
+REGLE CTA : il doit donner une RAISON concrete et vraie (ce que le spectateur gagne a enregistrer / s'abonner),
+idealement en teasant la partie suivante. Pas de formule vague ("la quete est longue" = refuse par l'humain).
