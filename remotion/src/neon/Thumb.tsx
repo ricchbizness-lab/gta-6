@@ -4,6 +4,8 @@ import type { Brand, Thumb } from "./types";
 import { INTER_FONT, OSWALD_FONT, SERIF_FONT, TITLE_FONTS, UI_FONT } from "./fonts";
 
 // Miniature 1080x1920 : grande image du jeu en haut, accroche XXL en bas, habillage neon de la marque.
+// ZONE SURE (01/12) : la grille du profil TikTok recadre au centre en 3:4 (y 240-1680) et le compteur de vues
+// couvre le bas a gauche. Tout element important doit tenir entre y 300 et y 1490.
 export const NeonThumb: React.FC<{ brand: Brand; thumb: Thumb }> = ({ brand, thumb }) => {
   if (thumb.style === "mission" || thumb.style === "postcard" || thumb.style === "gps") return <GameThumb brand={brand} thumb={thumb} />;
   if (thumb.style && thumb.style !== "neon") return <PremiumThumb brand={brand} thumb={thumb} />;
@@ -12,28 +14,28 @@ export const NeonThumb: React.FC<{ brand: Brand; thumb: Thumb }> = ({ brand, thu
   const fam = (f?: string) => (f === "title" ? TITLE_FONTS[brand.fonts.title] : f === "ui" ? UI_FONT : TITLE_FONTS.bebas);
   return (
     <AbsoluteFill style={{ background: "#05060c" }}>
-      <AbsoluteFill style={{ height: 1180 }}>
+      <AbsoluteFill style={{ height: 1060 }}>
         <Img src={staticFile(thumb.image)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: thumb.focus ?? "50% 50%", filter: "saturate(1.25) contrast(1.08)" }} />
       </AbsoluteFill>
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(5,6,12,0) 38%, rgba(5,6,12,0.85) 58%, #05060c 66%)" }} />
       {thumb.credit && (
-        <div style={{ position: "absolute", top: 975, right: 30, fontFamily: UI_FONT, fontWeight: 700, fontSize: 26, color: "#fff", opacity: 0.75, textShadow: "0 2px 6px #000" }}>{thumb.credit}</div>
+        <div style={{ position: "absolute", top: 840, right: 30, fontFamily: UI_FONT, fontWeight: 700, fontSize: 26, color: "#fff", opacity: 0.75, textShadow: "0 2px 6px #000" }}>{thumb.credit}</div>
       )}
       {/* liseré neon sous l'image */}
-      <div style={{ position: "absolute", left: 0, right: 0, top: 1020, height: 8, background: c.primary, boxShadow: `0 0 30px ${c.primary}, 0 0 60px ${c.primary}` }} />
+      <div style={{ position: "absolute", left: 0, right: 0, top: 880, height: 8, background: c.primary, boxShadow: `0 0 30px ${c.primary}, 0 0 60px ${c.primary}` }} />
       {thumb.kicker && (
-        <div style={{ position: "absolute", top: 150, left: 50, right: 50, display: "flex", justifyContent: thumb.kickerAlign === "left" ? "flex-start" : thumb.kickerAlign === "right" ? "flex-end" : "center" }}>
+        <div style={{ position: "absolute", top: 300, left: 50, right: 50, display: "flex", justifyContent: thumb.kickerAlign === "left" ? "flex-start" : thumb.kickerAlign === "right" ? "flex-end" : "center" }}>
           <div style={{ background: c.secondary, color: "#fff", fontFamily: TITLE_FONTS.bebas, fontSize: 110, padding: "4px 48px 0", borderRadius: 24, border: `6px solid ${c.primary}`, boxShadow: `0 0 26px ${c.primary}, 0 10px 30px rgba(0,0,0,0.6)`, transform: "rotate(-3deg)" }}>{thumb.kicker}</div>
         </div>
       )}
       {thumb.arrow && (
-        <svg width="260" height="260" viewBox="0 0 100 100" style={{ position: "absolute", right: 60, top: 760, transform: "rotate(-140deg)", filter: "drop-shadow(0 6px 10px rgba(0,0,0,.7))" }}>
+        <svg width="260" height="260" viewBox="0 0 100 100" style={{ position: "absolute", right: 60, top: 640, transform: "rotate(-140deg)", filter: "drop-shadow(0 6px 10px rgba(0,0,0,.7))" }}>
           <path d="M10 50 Q45 20 80 45" stroke="#fff" strokeWidth="16" fill="none" strokeLinecap="round" />
           <path d="M10 50 Q45 20 80 45" stroke={c.negative} strokeWidth="10" fill="none" strokeLinecap="round" />
           <path d="M66 26 L86 47 L60 60 Z" fill={c.negative} stroke="#fff" strokeWidth="4" strokeLinejoin="round" />
         </svg>
       )}
-      <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 300 }}>
+      <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 440 }}>
         {thumb.lines.map((l, i) => {
           const k = col(l.color);
           const neon = l.color === "primary" || l.color === "secondary";
@@ -68,9 +70,9 @@ const PremiumThumb: React.FC<{ brand: Brand; thumb: Thumb }> = ({ brand, thumb }
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(7,7,12,0.5) 0%, rgba(7,7,12,0) 16%, rgba(7,7,12,0) 40%, rgba(7,7,12,0.75) 56%, #07070c 66%)" }} />
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 40%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.45) 100%)" }} />
       {thumb.credit && (
-        <div style={{ position: "absolute", top: 70, right: 60, fontFamily: INTER_FONT, fontWeight: 500, fontSize: 22, letterSpacing: 1, color: "rgba(255,255,255,0.7)" }}>{thumb.credit}</div>
+        <div style={{ position: "absolute", top: 300, right: 60, fontFamily: INTER_FONT, fontWeight: 500, fontSize: 22, letterSpacing: 1, color: "rgba(255,255,255,0.7)" }}>{thumb.credit}</div>
       )}
-      <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: left ? "flex-start" : "center", padding: "0 80px 330px" }}>
+      <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: left ? "flex-start" : "center", padding: "0 80px 440px" }}>
         {thumb.kicker && (
           st === "minimal" ? (
             <div style={{ display: "flex", alignItems: "center", gap: 14, padding: "12px 26px", borderRadius: 40, background: "rgba(255,255,255,0.10)", border: "1.5px solid rgba(255,255,255,0.28)", fontFamily: INTER_FONT, fontWeight: 700, fontSize: 26, letterSpacing: 4, color: "#fff", marginBottom: 34 }}>
@@ -134,7 +136,7 @@ const GameThumb: React.FC<{ brand: Brand; thumb: Thumb }> = ({ brand, thumb }) =
   });
   const handle = <div style={{ marginTop: 30, fontFamily: INTER_FONT, fontWeight: 500, fontSize: 30, letterSpacing: 2, color: "rgba(255,255,255,0.72)" }}>@{brand.name}</div>;
   const credit = thumb.credit && (
-    <div style={{ position: "absolute", top: st === "gps" ? 300 : 70, right: 60, fontFamily: INTER_FONT, fontWeight: 500, fontSize: 22, letterSpacing: 1, color: "rgba(255,255,255,0.7)", textShadow: "0 1px 4px #000" }}>{thumb.credit}</div>
+    <div style={{ position: "absolute", top: 300, right: 60, fontFamily: INTER_FONT, fontWeight: 500, fontSize: 22, letterSpacing: 1, color: "rgba(255,255,255,0.7)", textShadow: "0 1px 4px #000" }}>{thumb.credit}</div>
   );
   const obj = (thumb.objective ?? "").split("*").map((p, i) => <span key={i} style={{ color: i % 2 ? c.badge : "#fff" }}>{p}</span>);
 
@@ -142,25 +144,25 @@ const GameThumb: React.FC<{ brand: Brand; thumb: Thumb }> = ({ brand, thumb }) =
     return (
       <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 0%, ${c.secondary}55 0%, rgba(0,0,0,0) 60%), linear-gradient(180deg, #120b24 0%, #07070c 70%)` }}>
         {/* tirage photo a bord blanc, legerement penche */}
-        <div style={{ position: "absolute", left: 70, top: 140, width: 940, height: 850, background: "#f4f1ea", padding: 26, paddingBottom: 90, transform: "rotate(-3deg)", boxShadow: "0 30px 60px rgba(0,0,0,0.6)" }}>
+        <div style={{ position: "absolute", left: 70, top: 290, width: 940, height: 720, background: "#f4f1ea", padding: 26, paddingBottom: 90, transform: "rotate(-3deg)", boxShadow: "0 30px 60px rgba(0,0,0,0.6)" }}>
           <Img src={staticFile(thumb.image)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: thumb.focus ?? "50% 50%", filter: "saturate(1.05) contrast(1.05)" }} />
           <div style={{ position: "absolute", left: 30, bottom: 22, fontFamily: SERIF_FONT, fontStyle: "italic", fontSize: 44, color: "#1b1530" }}>{thumb.kicker ?? "Souvenir de Leonida"}</div>
           {thumb.credit && <div style={{ position: "absolute", right: 30, bottom: 32, fontFamily: INTER_FONT, fontWeight: 500, fontSize: 20, color: "rgba(27,21,48,0.6)" }}>{thumb.credit}</div>}
         </div>
         {/* timbre + tampon */}
-        <div style={{ position: "absolute", right: 70, top: 100, width: 190, height: 230, background: "#f4f1ea", padding: 10, transform: "rotate(6deg)", boxShadow: "0 10px 24px rgba(0,0,0,0.5)", outline: "6px dotted #f4f1ea", outlineOffset: 2 }}>
+        <div style={{ position: "absolute", right: 70, top: 270, width: 190, height: 230, background: "#f4f1ea", padding: 10, transform: "rotate(6deg)", boxShadow: "0 10px 24px rgba(0,0,0,0.5)", outline: "6px dotted #f4f1ea", outlineOffset: 2 }}>
           <div style={{ width: "100%", height: "100%", background: grad, display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 14, boxSizing: "border-box" }}>
             <div style={{ fontFamily: INTER_FONT, fontWeight: 800, fontSize: 22, letterSpacing: 3, color: "#fff" }}>{thumb.stamp ?? "LEONIDA"}</div>
             <svg viewBox="0 0 100 70" width="140"><circle cx="50" cy="52" r="26" fill="#fff" opacity="0.9" />{[0, 1, 2].map((k) => <rect key={k} x="0" y={44 + k * 8} width="100" height="3" fill={c.secondary} />)}</svg>
             <div style={{ fontFamily: SERIF_FONT, fontSize: 40, color: "#fff", textAlign: "right" }}>$1</div>
           </div>
         </div>
-        <svg width="200" height="200" viewBox="0 0 100 100" style={{ position: "absolute", right: 40, top: 300, opacity: 0.5, transform: "rotate(-14deg)" }}>
+        <svg width="200" height="200" viewBox="0 0 100 100" style={{ position: "absolute", right: 40, top: 470, opacity: 0.5, transform: "rotate(-14deg)" }}>
           <circle cx="50" cy="50" r="44" fill="none" stroke="#fff" strokeWidth="2.5" /><circle cx="50" cy="50" r="34" fill="none" stroke="#fff" strokeWidth="1.5" />
           <text x="50" y="47" textAnchor="middle" fontFamily={INTER_FONT} fontWeight="800" fontSize="11" fill="#fff" letterSpacing="1">LEONIDA</text>
           <text x="50" y="62" textAnchor="middle" fontFamily={INTER_FONT} fontWeight="600" fontSize="8" fill="#fff">GTA 6</text>
         </svg>
-        <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "flex-start", padding: "0 80px 330px" }}>{lines}{handle}</AbsoluteFill>
+        <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "flex-start", padding: "0 80px 440px" }}>{lines}{handle}</AbsoluteFill>
       </AbsoluteFill>
     );
   }
@@ -173,9 +175,9 @@ const GameThumb: React.FC<{ brand: Brand; thumb: Thumb }> = ({ brand, thumb }) =
 
       {st === "mission" && (<>
         {/* etoiles de recherche, en haut a droite comme dans un HUD */}
-        <div style={{ position: "absolute", top: 120, right: 50, display: "flex", gap: 4, filter: "drop-shadow(0 2px 4px rgba(0,0,0,.7))" }}>{[0, 1, 2, 3, 4].map((k) => <Star key={k} on={k < 3} color={c.badge} />)}</div>
+        <div style={{ position: "absolute", top: 310, right: 50, display: "flex", gap: 4, filter: "drop-shadow(0 2px 4px rgba(0,0,0,.7))" }}>{[0, 1, 2, 3, 4].map((k) => <Star key={k} on={k < 3} color={c.badge} />)}</div>
         {/* minimap ronde, en bas a gauche de l'image */}
-        <div style={{ position: "absolute", left: 50, top: 560, width: 230, height: 230, borderRadius: 115, overflow: "hidden", border: "6px solid rgba(0,0,0,0.75)", boxShadow: "0 0 0 2px rgba(255,255,255,0.35), 0 10px 30px rgba(0,0,0,.6)", background: "#1a2230" }}>
+        <div style={{ position: "absolute", left: 50, top: 330, width: 230, height: 230, borderRadius: 115, overflow: "hidden", border: "6px solid rgba(0,0,0,0.75)", boxShadow: "0 0 0 2px rgba(255,255,255,0.35), 0 10px 30px rgba(0,0,0,.6)", background: "#1a2230" }}>
           <svg viewBox="0 0 100 100" width="230" height="230">
             <rect width="100" height="100" fill="#22304a" /><path d="M-5 70 Q30 55 55 62 T110 40" stroke="#3b4d6e" strokeWidth="9" fill="none" />
             <path d="M40 -5 L46 110" stroke="#56657f" strokeWidth="5" /><path d="M-5 30 L110 36" stroke="#56657f" strokeWidth="4" /><path d="M70 -5 L62 110" stroke="#56657f" strokeWidth="3" />
@@ -198,7 +200,7 @@ const GameThumb: React.FC<{ brand: Brand; thumb: Thumb }> = ({ brand, thumb }) =
         )}
       </>)}
       {st === "gps" && thumb.notif && (
-        <div style={{ position: "absolute", top: thumb.notif.top ?? 120, left: 60, right: 60, display: "flex", gap: 22, alignItems: "center", padding: "22px 28px", borderRadius: 34, background: "rgba(20,20,30,0.72)", border: "1.5px solid rgba(255,255,255,0.18)", boxShadow: "0 16px 40px rgba(0,0,0,0.5)" }}>
+        <div style={{ position: "absolute", top: thumb.notif.top ?? 310, left: 60, right: 60, display: "flex", gap: 22, alignItems: "center", padding: "22px 28px", borderRadius: 34, background: "rgba(20,20,30,0.72)", border: "1.5px solid rgba(255,255,255,0.18)", boxShadow: "0 16px 40px rgba(0,0,0,0.5)" }}>
           <div style={{ width: 76, height: 76, borderRadius: 18, background: grad, flexShrink: 0 }} />
           <div style={{ fontFamily: INTER_FONT, color: "#fff" }}>
             <div style={{ fontWeight: 700, fontSize: 24, opacity: 0.7, letterSpacing: 1 }}>{thumb.notif.app.toUpperCase()} · maintenant</div>
@@ -207,7 +209,7 @@ const GameThumb: React.FC<{ brand: Brand; thumb: Thumb }> = ({ brand, thumb }) =
         </div>
       )}
 
-      <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: center ? "center" : "flex-start", padding: "0 80px 330px" }}>
+      <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: center ? "center" : "flex-start", padding: "0 80px 440px" }}>
         {st === "mission" && thumb.kicker && (
           <div style={{ display: "flex", alignItems: "center", gap: 20, fontFamily: INTER_FONT, fontWeight: 700, fontSize: 26, letterSpacing: 10, color: "rgba(255,255,255,0.85)", marginBottom: 26 }}>
             <span style={{ width: 70, height: 2, background: grad }} />{thumb.kicker}<span style={{ width: 70, height: 2, background: grad }} />

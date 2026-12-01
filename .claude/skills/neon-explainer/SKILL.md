@@ -70,6 +70,11 @@ On reproduit les **codes** (rythme, structure, mise en page), jamais les assets 
   Image sur les 2/3 du haut (une capture 16:9 en plein cadre vertical est trop zoomee).
 - Tester plusieurs variantes sans toucher au projet : `npx remotion still neon-<id>-thumb f.png --props=variante.json`.
 
+## Zone sure des miniatures (01/12, retour humain sur la grille TikTok)
+- La grille du profil TikTok recadre la couverture au centre en 3:4 (y 240-1680 sur 1920) et le compteur de vues
+  couvre le bas a gauche. Tout element utile entre y 300 et y 1490 (gabarits deja recales).
+- Verifier avant livraison : `bash tools/neon/grid_preview.sh grille.png out/neon/<id>_miniature.png ...`.
+
 ## Miniatures "jeu video" (26/11, retour humain : rester dans le theme du jeu)
 - Meme typo premium, habillage emprunte au jeu (generique, jamais de logo ni police Rockstar) :
   `mission` (Oswald centre, etoiles de recherche, minimap avec repere `?`, ligne `objective` facon HUD, `*mot*` surligne),

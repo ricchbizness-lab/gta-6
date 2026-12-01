@@ -360,7 +360,7 @@
  "thumb": {
   "style": "gps",
   "image": "neon/ext_portail/portal_tall.jpg",
-  "focus": "50% 40%",
+  "focus": "50% 30%",
   "kicker": "GTA 6 · PORTAIL SECRET",
   "lines": [
    {
@@ -379,13 +379,13 @@
   ],
   "pin": {
    "x": 640,
-   "y": 120,
+   "y": 330,
    "label": "Réacteur 2"
   },
   "notif": {
    "app": "Inconnu",
    "text": "U-235 REACTOR2 19-06",
-   "top": 840
+   "top": 700
   }
  }
 }
