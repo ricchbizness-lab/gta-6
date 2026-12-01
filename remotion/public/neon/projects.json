@@ -2177,5 +2177,280 @@
     }
    }
   }
+ },
+ {
+  "id": "neon-bigfoot",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "title": "Bigfoot existe",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_bigfoot/zoom.jpg"
+     },
+     "start": 0.0,
+     "end": 2.04
+    },
+    {
+     "title": "Une vraie quête",
+     "card": {
+      "type": "stat",
+      "icon": "🦶",
+      "label": "Skunk Ape",
+      "sub": "Le Bigfoot de Leonida"
+     },
+     "chapter": 0,
+     "start": 2.04,
+     "end": 3.08
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "Où le voir",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 3.08,
+     "end": 3.8
+    },
+    {
+     "title": "Cottonmouth Lake",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_bigfoot/map.jpg"
+     },
+     "chapter": 1,
+     "start": 3.8,
+     "end": 6.1
+    },
+    {
+     "title": "Le cerf",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_bigfoot/road.jpg"
+     },
+     "chapter": 1,
+     "start": 6.1,
+     "end": 9.14
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Suis-le",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 9.14,
+     "end": 10.5
+    },
+    {
+     "title": "Inutile de tirer",
+     "card": {
+      "type": "stat",
+      "icon": "🔫",
+      "label": "Les balles",
+      "sub": "Ne servent à rien",
+      "lock": true
+     },
+     "chapter": 2,
+     "start": 10.5,
+     "end": 11.84
+    },
+    {
+     "title": "L'effigie",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_bigfoot/effigy.jpg"
+     },
+     "chapter": 2,
+     "start": 11.84,
+     "end": 13.46
+    },
+    {
+     "title": "Évanoui",
+     "card": {
+      "type": "checklist",
+      "title": "PRÈS DE L'EFFIGIE",
+      "items": [
+       {
+        "label": "Tu t'évanouis",
+        "state": "done"
+       },
+       {
+        "label": "Ses pieds géants",
+        "state": "done"
+       },
+       {
+        "label": "Tu te réveilles",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 2,
+     "start": 13.46,
+     "end": 18.44
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "La quête",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 18.44,
+     "end": 19.24
+    },
+    {
+     "title": "L'affiche",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_bigfoot/poster.jpg"
+     },
+     "chapter": 3,
+     "start": 19.24,
+     "end": 21.96
+    },
+    {
+     "title": "Appelle Kirk",
+     "card": {
+      "type": "phone",
+      "app": "Kirk",
+      "steps": [
+       "Lis l'affiche",
+       "Kirk dans tes contacts",
+       "Appelle-le"
+      ]
+     },
+     "chapter": 3,
+     "start": 21.96,
+     "end": 24.12
+    },
+    {
+     "title": "Mister Mangrove",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_bigfoot/kirk.jpg"
+     },
+     "chapter": 3,
+     "start": 24.12,
+     "end": 26.32
+    },
+    {
+     "title": "Ton choix",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_bigfoot/choice.jpg"
+     },
+     "chapter": 3,
+     "start": 26.32,
+     "end": 28.0
+    },
+    {
+     "chapter": 0,
+     "title": "Pas compris ?",
+     "card": {
+      "type": "stat",
+      "icon": "🔁",
+      "label": "Remets au début",
+      "sub": "Si t'as pas compris"
+     },
+     "start": 28.0,
+     "end": 29.88
+    },
+    {
+     "title": "satisfayingmeplease",
+     "card": {
+      "type": "creator"
+     },
+     "chapter": 0,
+     "start": 29.88,
+     "end": 32.075
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/bigfoot/bg0.mp4",
+     "from": 0.0,
+     "to": 3.08
+    },
+    {
+     "src": "neon/bigfoot/bg1.mp4",
+     "from": 3.08,
+     "to": 9.14
+    },
+    {
+     "src": "neon/bigfoot/bg2.mp4",
+     "from": 9.14,
+     "to": 18.44
+    },
+    {
+     "src": "neon/bigfoot/bg3.mp4",
+     "from": 18.44,
+     "to": 24.12
+    },
+    {
+     "src": "neon/bigfoot/bg4.mp4",
+     "from": 24.12,
+     "to": 32.075
+    }
+   ],
+   "voice": "neon/bigfoot/voice.wav",
+   "captions": "neon/bigfoot/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "durationInSeconds": 32.075,
+   "thumb": {
+    "style": "postcard",
+    "image": "neon/ext_bigfoot/thumb_poster.jpg",
+    "focus": "52% 40%",
+    "kicker": "Souvenir de Cottonmouth Lake",
+    "stamp": "LEONIDA",
+    "italic": [
+     1
+    ],
+    "lines": [
+     {
+      "text": "Bigfoot",
+      "size": 140
+     },
+     {
+      "text": "existe vraiment",
+      "color": "primary",
+      "size": 118
+     },
+     {
+      "text": "dans GTA 6.",
+      "size": 132
+     }
+    ]
+   }
+  }
  }
 ]

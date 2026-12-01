@@ -1,0 +1,250 @@
+{
+ "lang": "fr",
+ "target_wpm": 290,
+ "whisper_model": "medium",
+ "transition": "air",
+ "voice_text": "Bigfoot existe dans GTA 6. Et il cache une vraie quête. Un, où le voir. Descends au sud-est de Cottonmouth Lake, sous Hamlet. Sur le chemin de terre, écoute les grognements : il est en train de dévorer un cerf. Deux, suis-le. Il s'enfuit dans les bois, et les balles ne servent à rien. Tu tombes sur une effigie entourée de fumée verte. Reste à côté : tu t'évanouis, tu vois ses pieds géants, puis tu te réveilles. Trois, la quête. Dans un bar de Hamlet, lis l'affiche du Skunk Ape. Kirk s'ajoute dans ton téléphone. Appelle-le : il chasse Bigfoot, qu'il appelle Mister Mangrove. Et à la fin, c'est toi qui choisis qui survit. Si t'as pas compris, remets la vidéo au début. Et abonne-toi pour plus de secrets de GTA 6.",
+ "caption_fixes": [
+  [
+   "GTA VI",
+   "GTA 6"
+  ],
+  [
+   "1.",
+   "Un,"
+  ],
+  [
+   "2.",
+   "Deux,"
+  ],
+  [
+   "3.",
+   "Trois,"
+  ],
+  [
+   "Cotton Mouse Lake,",
+   "Cottonmouth Lake,"
+  ],
+  [
+   "Cotton Mouse Lake",
+   "Cottonmouth Lake"
+  ],
+  [
+   "La quête ?",
+   "la quête."
+  ],
+  [
+   "Suis-le,",
+   "suis-le."
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "projects/bigfoot/img/road.jpg"
+  },
+  {
+   "image": "projects/bigfoot/img/map.jpg"
+  },
+  {
+   "image": "projects/bigfoot/img/effigy.jpg"
+  },
+  {
+   "image": "projects/bigfoot/img/poster.jpg"
+  },
+  {
+   "image": "projects/bigfoot/img/choice.jpg"
+  }
+ ],
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "title": "Bigfoot existe",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_bigfoot/zoom.jpg"
+   }
+  },
+  {
+   "anchor": "vraie quête",
+   "title": "Une vraie quête",
+   "card": {
+    "type": "stat",
+    "icon": "🦶",
+    "label": "Skunk Ape",
+    "sub": "Le Bigfoot de Leonida"
+   }
+  },
+  {
+   "anchor": "où le",
+   "bg": 1,
+   "chapter": 1,
+   "flash": true,
+   "title": "Où le voir",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "descends",
+   "title": "Cottonmouth Lake",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_bigfoot/map.jpg"
+   }
+  },
+  {
+   "anchor": "chemin de",
+   "title": "Le cerf",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_bigfoot/road.jpg"
+   }
+  },
+  {
+   "anchor": "suis-le",
+   "bg": 2,
+   "chapter": 2,
+   "flash": true,
+   "title": "Suis-le",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "les balles",
+   "title": "Inutile de tirer",
+   "card": {
+    "type": "stat",
+    "icon": "🔫",
+    "label": "Les balles",
+    "sub": "Ne servent à rien",
+    "lock": true
+   }
+  },
+  {
+   "anchor": "une effigie",
+   "title": "L'effigie",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_bigfoot/effigy.jpg"
+   }
+  },
+  {
+   "anchor": "reste à",
+   "title": "Évanoui",
+   "card": {
+    "type": "checklist",
+    "title": "PRÈS DE L'EFFIGIE",
+    "items": [
+     {
+      "label": "Tu t'évanouis",
+      "state": "done"
+     },
+     {
+      "label": "Ses pieds géants",
+      "state": "done"
+     },
+     {
+      "label": "Tu te réveilles",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "la quête",
+   "bg": 3,
+   "chapter": 3,
+   "flash": true,
+   "title": "La quête",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "un bar",
+   "title": "L'affiche",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_bigfoot/poster.jpg"
+   }
+  },
+  {
+   "anchor": "kirk s'ajoute",
+   "title": "Appelle Kirk",
+   "card": {
+    "type": "phone",
+    "app": "Kirk",
+    "steps": [
+     "Lis l'affiche",
+     "Kirk dans tes contacts",
+     "Appelle-le"
+    ]
+   }
+  },
+  {
+   "anchor": "il chasse",
+   "bg": 4,
+   "title": "Mister Mangrove",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_bigfoot/kirk.jpg"
+   }
+  },
+  {
+   "anchor": "à la fin",
+   "title": "Ton choix",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_bigfoot/choice.jpg"
+   }
+  },
+  {
+   "anchor": "si t'as",
+   "chapter": 0,
+   "title": "Pas compris ?",
+   "card": {
+    "type": "stat",
+    "icon": "🔁",
+    "label": "Remets au début",
+    "sub": "Si t'as pas compris"
+   }
+  },
+  {
+   "anchor": "abonne",
+   "title": "satisfayingmeplease",
+   "card": {
+    "type": "creator"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "postcard",
+  "image": "neon/ext_bigfoot/thumb_poster.jpg",
+  "focus": "52% 40%",
+  "kicker": "Souvenir de Cottonmouth Lake",
+  "stamp": "LEONIDA",
+  "italic": [
+   1
+  ],
+  "lines": [
+   {
+    "text": "Bigfoot",
+    "size": 140
+   },
+   {
+    "text": "existe vraiment",
+    "color": "primary",
+    "size": 118
+   },
+   {
+    "text": "dans GTA 6.",
+    "size": 132
+   }
+  ]
+ }
+}
