@@ -3,7 +3,7 @@
  "target_wpm": 290,
  "whisper_model": "medium",
  "transition": "air",
- "voice_text": "Bigfoot existe dans GTA 6. Et il cache une vraie quête. Un, où le voir. Descends au sud-est de Cottonmouth Lake, sous Hamlet. Sur le chemin de terre, écoute les grognements : il est en train de dévorer un cerf. Deux, suis-le. Il s'enfuit dans les bois, et les balles ne servent à rien. Tu tombes sur une effigie entourée de fumée verte. Reste à côté : tu t'évanouis, tu vois ses pieds géants, puis tu te réveilles. Trois, la quête. Dans un bar de Hamlet, lis l'affiche du Skunk Ape. Kirk s'ajoute dans ton téléphone. Appelle-le : il chasse Bigfoot, qu'il appelle Mister Mangrove. Et à la fin, c'est toi qui choisis qui survit. Si t'as pas compris, remets la vidéo au début. Et abonne-toi pour plus de secrets de GTA 6.",
+ "voice_text": "Bigfoot existe dans GTA 6. Et il cache une vraie quête. Un, où le voir. Descends au sud-est de Cottonmouth Lake, sous Hamlet. Sur le chemin de terre, écoute les grognements : il est en train de dévorer un cerf. Deux, suis-le. Il s'enfuit dans les bois, et les balles ne servent à rien. Tu tombes sur une effigie entourée de fumée verte. Reste à côté : tu t'évanouis, tu vois ses pieds géants, puis tu te réveilles. Trois, la quête. Dans un bar de Hamlet, lis l'affiche du Skunk Ape. Kirk s'ajoute dans ton téléphone. Appelle-le : il chasse Bigfoot, qu'il appelle Mister Mangrove. À la fin, c'est toi qui choisis. Pour le max d'argent, tire sur Mister Mangrove : c'est la seule fin qui rapporte dix mille dollars. Si t'as pas compris, remets la vidéo au début. Et abonne-toi pour plus de secrets de GTA 6.",
  "caption_fixes": [
   [
    "GTA VI",
@@ -201,6 +201,16 @@
    "card": {
     "type": "image",
     "src": "neon/ext_bigfoot/choice.jpg"
+   }
+  },
+  {
+   "anchor": "le max",
+   "title": "10 000 $",
+   "card": {
+    "type": "stat",
+    "icon": "💰",
+    "label": "10 000 $",
+    "sub": "Seule fin qui paie : tire sur Mangrove"
    }
   },
   {

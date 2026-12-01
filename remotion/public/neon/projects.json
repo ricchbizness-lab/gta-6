@@ -2213,7 +2213,7 @@
       "src": "neon/ext_bigfoot/zoom.jpg"
      },
      "start": 0.0,
-     "end": 2.04
+     "end": 1.98
     },
     {
      "title": "Une vraie quête",
@@ -2224,8 +2224,8 @@
       "sub": "Le Bigfoot de Leonida"
      },
      "chapter": 0,
-     "start": 2.04,
-     "end": 3.08
+     "start": 1.98,
+     "end": 2.74
     },
     {
      "chapter": 1,
@@ -2235,8 +2235,8 @@
       "type": "badge",
       "n": 1
      },
-     "start": 3.08,
-     "end": 3.8
+     "start": 2.74,
+     "end": 3.64
     },
     {
      "title": "Cottonmouth Lake",
@@ -2245,8 +2245,8 @@
       "src": "neon/ext_bigfoot/map.jpg"
      },
      "chapter": 1,
-     "start": 3.8,
-     "end": 6.1
+     "start": 3.64,
+     "end": 6.28
     },
     {
      "title": "Le cerf",
@@ -2255,8 +2255,8 @@
       "src": "neon/ext_bigfoot/road.jpg"
      },
      "chapter": 1,
-     "start": 6.1,
-     "end": 9.14
+     "start": 6.28,
+     "end": 9.46
     },
     {
      "chapter": 2,
@@ -2266,8 +2266,8 @@
       "type": "badge",
       "n": 2
      },
-     "start": 9.14,
-     "end": 10.5
+     "start": 9.46,
+     "end": 10.74
     },
     {
      "title": "Inutile de tirer",
@@ -2279,8 +2279,8 @@
       "lock": true
      },
      "chapter": 2,
-     "start": 10.5,
-     "end": 11.84
+     "start": 10.74,
+     "end": 12.16
     },
     {
      "title": "L'effigie",
@@ -2289,8 +2289,8 @@
       "src": "neon/ext_bigfoot/effigy.jpg"
      },
      "chapter": 2,
-     "start": 11.84,
-     "end": 13.46
+     "start": 12.16,
+     "end": 13.86
     },
     {
      "title": "Évanoui",
@@ -2313,8 +2313,8 @@
       ]
      },
      "chapter": 2,
-     "start": 13.46,
-     "end": 18.44
+     "start": 13.86,
+     "end": 17.76
     },
     {
      "chapter": 3,
@@ -2324,8 +2324,8 @@
       "type": "badge",
       "n": 3
      },
-     "start": 18.44,
-     "end": 19.24
+     "start": 17.76,
+     "end": 18.64
     },
     {
      "title": "L'affiche",
@@ -2334,8 +2334,8 @@
       "src": "neon/ext_bigfoot/poster.jpg"
      },
      "chapter": 3,
-     "start": 19.24,
-     "end": 21.96
+     "start": 18.64,
+     "end": 20.86
     },
     {
      "title": "Appelle Kirk",
@@ -2349,8 +2349,8 @@
       ]
      },
      "chapter": 3,
-     "start": 21.96,
-     "end": 24.12
+     "start": 20.86,
+     "end": 22.74
     },
     {
      "title": "Mister Mangrove",
@@ -2359,8 +2359,8 @@
       "src": "neon/ext_bigfoot/kirk.jpg"
      },
      "chapter": 3,
-     "start": 24.12,
-     "end": 26.32
+     "start": 22.74,
+     "end": 24.72
     },
     {
      "title": "Ton choix",
@@ -2369,8 +2369,20 @@
       "src": "neon/ext_bigfoot/choice.jpg"
      },
      "chapter": 3,
-     "start": 26.32,
-     "end": 28.0
+     "start": 24.72,
+     "end": 26.3
+    },
+    {
+     "title": "10 000 $",
+     "card": {
+      "type": "stat",
+      "icon": "💰",
+      "label": "10 000 $",
+      "sub": "Seule fin qui paie : tire sur Mangrove"
+     },
+     "chapter": 3,
+     "start": 26.3,
+     "end": 29.34
     },
     {
      "chapter": 0,
@@ -2381,8 +2393,8 @@
       "label": "Remets au début",
       "sub": "Si t'as pas compris"
      },
-     "start": 28.0,
-     "end": 29.88
+     "start": 29.34,
+     "end": 31.08
     },
     {
      "title": "satisfayingmeplease",
@@ -2390,42 +2402,42 @@
       "type": "creator"
      },
      "chapter": 0,
-     "start": 29.88,
-     "end": 32.075
+     "start": 31.08,
+     "end": 33.475
     }
    ],
    "backgrounds": [
     {
      "src": "neon/bigfoot/bg0.mp4",
      "from": 0.0,
-     "to": 3.08
+     "to": 2.74
     },
     {
      "src": "neon/bigfoot/bg1.mp4",
-     "from": 3.08,
-     "to": 9.14
+     "from": 2.74,
+     "to": 9.46
     },
     {
      "src": "neon/bigfoot/bg2.mp4",
-     "from": 9.14,
-     "to": 18.44
+     "from": 9.46,
+     "to": 17.76
     },
     {
      "src": "neon/bigfoot/bg3.mp4",
-     "from": 18.44,
-     "to": 24.12
+     "from": 17.76,
+     "to": 22.74
     },
     {
      "src": "neon/bigfoot/bg4.mp4",
-     "from": 24.12,
-     "to": 32.075
+     "from": 22.74,
+     "to": 33.475
     }
    ],
    "voice": "neon/bigfoot/voice.wav",
    "captions": "neon/bigfoot/captions.json",
    "sfx": true,
    "transition": "air",
-   "durationInSeconds": 32.075,
+   "durationInSeconds": 33.475,
    "thumb": {
     "style": "postcard",
     "image": "neon/ext_bigfoot/thumb_poster.jpg",
