@@ -94,18 +94,37 @@ const SceneView: React.FC<{ brand: Brand; scene: Scene }> = ({ brand, scene }) =
   const { fps } = useVideoConfig();
   const total = (scene.end - scene.start) * fps;
   const out = interpolate(frame, [total - 3, total], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  // Accroche : animations d'entree deja terminees a la 1re image, et zoom lent pour qu'il y ait du mouvement des 0:00
+  const lf = scene.instant ? frame + 30 : frame;
+  const zoom = scene.instant ? interpolate(frame, [0, total], [1, 1.08], { extrapolateRight: "clamp" }) : 1;
   return (
     <AbsoluteFill style={{ opacity: out }}>
       {scene.title && (
         <AbsoluteFill style={{ alignItems: "center", paddingTop: 470 }}>
-          <NeonTitle brand={brand} text={scene.title} localFrame={frame} />
+          <NeonTitle brand={brand} text={scene.title} localFrame={lf} />
         </AbsoluteFill>
       )}
       {scene.card && (
         <AbsoluteFill style={{ alignItems: "center", justifyContent: "flex-start", paddingTop: scene.card.type === "badge" ? 760 : 820 }}>
-          <CardView brand={brand} card={scene.card} localFrame={frame} />
+          <div style={{ transform: `scale(${zoom})` }}><CardView brand={brand} card={scene.card} localFrame={lf} /></div>
         </AbsoluteFill>
       )}
+    </AbsoluteFill>
+  );
+};
+
+// Bouton "Abonne-toi" a l'ecran (sans voix), entre la pastille de partie et le titre
+const SubscribePill: React.FC<{ brand: Brand }> = ({ brand }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const p = pop(frame, fps);
+  const out = interpolate(frame, [2.2 * fps, 2.5 * fps], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const pulse = 1 + 0.04 * Math.sin(frame / 4);
+  return (
+    <AbsoluteFill style={{ alignItems: "center", paddingTop: 345 }}>
+      <div style={{ opacity: Math.min(1, p * 1.5) * out, transform: `scale(${(0.6 + 0.4 * p) * pulse})`, display: "flex", alignItems: "center", gap: 14, padding: "10px 30px", borderRadius: 40, background: `linear-gradient(90deg, ${brand.colors.secondary}, ${brand.colors.primary})`, boxShadow: `0 0 20px ${brand.colors.primary}aa`, fontFamily: UI_FONT, fontWeight: 900, fontSize: 36, color: "#fff" }}>
+        <span style={{ fontSize: 40 }}>＋</span>Abonne-toi
+      </div>
     </AbsoluteFill>
   );
 };
@@ -117,7 +136,7 @@ const Flash: React.FC<{ color: string }> = ({ color }) => {
   return <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 45%, ${color} 0%, rgba(0,0,0,0) 75%)`, opacity: o }} />;
 };
 
-export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voice, captions, music, musicVolume = 0.18, sfx, transition = "air" }) => {
+export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voice, captions, music, musicVolume = 0.18, sfx, transition = "air", subscribeAt, durationInSeconds }) => {
   const { fps } = useVideoConfig();
   const frame = useCurrentFrame();
   const t = frame / fps;
@@ -154,6 +173,11 @@ export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voi
         </Sequence>
       ))}
 
+      {subscribeAt !== undefined && durationInSeconds && (
+        <Sequence from={F(subscribeAt * durationInSeconds)} durationInFrames={F(2.5)}>
+          <SubscribePill brand={brand} />
+        </Sequence>
+      )}
       <NeonCaptions src={captions} />
       <Audio src={staticFile(voice)} />
       {music && <Audio src={staticFile(music)} volume={musicVolume} loop />}

@@ -43,6 +43,7 @@ export type Scene = {
   title?: string;
   card?: Card;
   flash?: boolean; // transition flash a l'entree (debut de chapitre)
+  instant?: boolean; // accroche : titre et carte deja complets a la 1re image + leger zoom (pas d'ecran vide a 0:00)
 };
 
 export type Background = { src: string; from: number; to: number };
@@ -56,6 +57,7 @@ export type NeonProps = {
   music?: string;
   musicVolume?: number;
   sfx: boolean;
+  subscribeAt?: number; // fraction de la duree ou apparait le bouton "Abonne-toi" (sans voix), ex. 0.3
   transition?: "air" | "synth" | "whoosh"; // son des transitions (defaut air ; whoosh = ancien bruit blanc)
   durationInSeconds: number;
   thumb?: Thumb;

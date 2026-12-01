@@ -3,7 +3,7 @@
  "target_wpm": 290,
  "whisper_model": "medium",
  "transition": "air",
- "voice_text": "Dans GTA six, un portail secret te renvoie dans le Vice City de 2002. Un, la tour radio. Va à la tour Badger, à Key Lento. En haut, allume le courant et appuie sur le bouton : le logo du Malibu apparaît sur la télé. Deux, les douze sous-stations. Sur leurs murs, des lettres forment un vieux code de triche de Vice City : Life is passing me by. Dans chacune, active la commande avec le bon symbole, dans l'ordre. Fais pause, voici la séquence : rond, rond, L1, carré, L1, carré, carré, carré, L1, triangle, rond, triangle. Et surtout, pas de voyage rapide, sinon tout recommence. Trois, le portail. Tu reçois un SMS : réacteur deux. Va à la centrale de Turtle Head, entre dix-neuf heures et six heures du matin, et entre dans le portail avec Jason. Tu te retrouves au Malibu, en graphismes PS2, avec Kent Paul. Et au retour, tu débloques la chemise de Tommy Vercetti et sa moto. Si t'as pas compris, remets la vidéo au début. Et abonne-toi pour plus de secrets de GTA six.",
+ "voice_text": "Ce portail secret de GTA six te renvoie dans le Vice City de 2002. Un, la tour radio. Va à la tour Badger, à Key Lento. En haut, allume le courant et appuie sur le bouton : le logo du Malibu apparaît sur la télé. Deux, les douze sous-stations. Sur leurs murs, des lettres forment un vieux code de triche de Vice City : Life is passing me by. Dans chacune, active la commande avec le bon symbole, dans l'ordre. Fais pause, voici la séquence : rond, rond, L1, carré, L1, carré, carré, carré, L1, triangle, rond, triangle. Et surtout, pas de voyage rapide, sinon tout recommence. Trois, le portail. Tu reçois un SMS : réacteur deux. Va à la centrale de Turtle Head, entre dix-neuf heures et six heures du matin, et entre dans le portail avec Jason. Tu te retrouves au Malibu, en graphismes PS2, avec Kent Paul. Et au retour, tu débloques la chemise de Tommy Vercetti et sa moto. Tout ça grâce à...",
  "caption_fixes": [
   [
    "GTA VI",
@@ -104,6 +104,18 @@
   [
    "SMS. réacteur",
    "SMS : réacteur"
+  ],
+  [
+   "Tout ça grâce à.",
+   "Tout ça grâce à…"
+  ],
+  [
+   "le V-City de",
+   "le Vice City de"
+  ],
+  [
+   "Rond, rond, L1. Carré, L1. carré, carré, carré, L1, Triangle, rond, Triangle.",
+   "Rond, rond, L1, carré, L1, carré, carré, carré, L1, triangle, rond, triangle."
   ]
  ],
  "backgrounds": [
@@ -125,13 +137,14 @@
  ],
  "scenes": [
   {
-   "bg": 0,
+   "bg": 1,
    "chapter": 0,
-   "title": "Retour en 2002",
+   "title": "Portail Vice City 2002",
    "card": {
     "type": "image",
-    "src": "neon/ext_portail/malibu.jpg"
-   }
+    "src": "neon/ext_portail/portal.jpg"
+   },
+   "instant": true
   },
   {
    "anchor": "la tour",
@@ -367,22 +380,13 @@
    }
   },
   {
-   "anchor": "si t'as",
-   "chapter": 0,
-   "title": "Pas compris ?",
+   "anchor": "tout ça",
+   "title": "Tout ça grâce à…",
    "card": {
-    "type": "stat",
-    "icon": "🔁",
-    "label": "Remets au début",
-    "sub": "Si t'as pas compris"
-   }
-  },
-  {
-   "anchor": "abonne",
-   "title": "satisfayingmeplease",
-   "card": {
-    "type": "creator"
-   }
+    "type": "image",
+    "src": "neon/ext_portail/portal.jpg"
+   },
+   "chapter": 0
   }
  ],
  "thumb": {
@@ -415,5 +419,7 @@
    "text": "U-235 REACTOR2 19-06",
    "top": 700
   }
- }
+ },
+ "tail": 0.25,
+ "subscribe_at": 0.3
 }

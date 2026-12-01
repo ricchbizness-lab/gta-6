@@ -2116,13 +2116,14 @@
    "scenes": [
     {
      "chapter": 0,
-     "title": "Retour en 2002",
+     "title": "Portail Vice City 2002",
      "card": {
       "type": "image",
-      "src": "neon/ext_portail/malibu.jpg"
+      "src": "neon/ext_portail/portal.jpg"
      },
+     "instant": true,
      "start": 0.0,
-     "end": 3.2
+     "end": 2.82
     },
     {
      "chapter": 1,
@@ -2132,8 +2133,8 @@
       "type": "badge",
       "n": 1
      },
-     "start": 3.2,
-     "end": 4.747
+     "start": 2.82,
+     "end": 4.08
     },
     {
      "title": "Tour Badger",
@@ -2144,8 +2145,8 @@
       "sub": "Key Lento"
      },
      "chapter": 1,
-     "start": 4.747,
-     "end": 6.0
+     "start": 4.08,
+     "end": 5.08
     },
     {
      "title": "Le bouton",
@@ -2168,8 +2169,8 @@
       ]
      },
      "chapter": 1,
-     "start": 6.0,
-     "end": 9.6
+     "start": 5.08,
+     "end": 8.48
     },
     {
      "chapter": 2,
@@ -2179,8 +2180,8 @@
       "type": "badge",
       "n": 2
      },
-     "start": 9.6,
-     "end": 11.32
+     "start": 8.48,
+     "end": 9.96
     },
     {
      "title": "Le code",
@@ -2189,8 +2190,8 @@
       "src": "neon/ext_portail/code.jpg"
      },
      "chapter": 2,
-     "start": 11.32,
-     "end": 13.9
+     "start": 9.96,
+     "end": 12.7
     },
     {
      "title": "Le bon symbole",
@@ -2217,8 +2218,8 @@
       ]
      },
      "chapter": 2,
-     "start": 13.9,
-     "end": 16.08
+     "start": 12.7,
+     "end": 14.92
     },
     {
      "title": "Fais pause !",
@@ -2289,8 +2290,8 @@
       ]
      },
      "chapter": 2,
-     "start": 16.08,
-     "end": 20.62
+     "start": 14.92,
+     "end": 20.2
     },
     {
      "title": "Attention",
@@ -2302,7 +2303,7 @@
       "lock": true
      },
      "chapter": 2,
-     "start": 20.62,
+     "start": 20.2,
      "end": 22.58
     },
     {
@@ -2314,7 +2315,7 @@
       "n": 3
      },
      "start": 22.58,
-     "end": 23.36
+     "end": 23.52
     },
     {
      "title": "Réacteur 2",
@@ -2325,8 +2326,8 @@
       "sub": "SMS d'un inconnu"
      },
      "chapter": 3,
-     "start": 23.36,
-     "end": 24.64
+     "start": 23.52,
+     "end": 24.76
     },
     {
      "title": "La centrale",
@@ -2335,8 +2336,8 @@
       "src": "neon/ext_portail/centrale.jpg"
      },
      "chapter": 3,
-     "start": 24.64,
-     "end": 27.18
+     "start": 24.76,
+     "end": 26.92
     },
     {
      "title": "Avec Jason",
@@ -2345,8 +2346,8 @@
       "src": "neon/ext_portail/portal.jpg"
      },
      "chapter": 3,
-     "start": 27.18,
-     "end": 28.36
+     "start": 26.92,
+     "end": 27.92
     },
     {
      "title": "Le Malibu",
@@ -2355,8 +2356,8 @@
       "src": "neon/ext_portail/malibu_pink.jpg"
      },
      "chapter": 3,
-     "start": 28.36,
-     "end": 31.22
+     "start": 27.92,
+     "end": 30.44
     },
     {
      "title": "La récompense",
@@ -2375,63 +2376,48 @@
       ]
      },
      "chapter": 3,
-     "start": 31.22,
-     "end": 33.7
+     "start": 30.44,
+     "end": 32.56
     },
     {
-     "chapter": 0,
-     "title": "Pas compris ?",
+     "title": "Tout ça grâce à…",
      "card": {
-      "type": "stat",
-      "icon": "🔁",
-      "label": "Remets au début",
-      "sub": "Si t'as pas compris"
-     },
-     "start": 33.7,
-     "end": 35.58
-    },
-    {
-     "title": "satisfayingmeplease",
-     "card": {
-      "type": "creator"
+      "type": "image",
+      "src": "neon/ext_portail/portal.jpg"
      },
      "chapter": 0,
-     "start": 35.58,
-     "end": 37.876
+     "start": 32.56,
+     "end": 33.442
     }
    ],
    "backgrounds": [
     {
      "src": "neon/portail/bg0.mp4",
      "from": 0.0,
-     "to": 3.2
+     "to": 8.48
     },
     {
      "src": "neon/portail/bg1.mp4",
-     "from": 3.2,
-     "to": 9.6
-    },
-    {
-     "src": "neon/portail/bg2.mp4",
-     "from": 9.6,
+     "from": 8.48,
      "to": 22.58
     },
     {
-     "src": "neon/portail/bg3.mp4",
+     "src": "neon/portail/bg2.mp4",
      "from": 22.58,
-     "to": 28.36
+     "to": 27.92
     },
     {
-     "src": "neon/portail/bg4.mp4",
-     "from": 28.36,
-     "to": 37.876
+     "src": "neon/portail/bg3.mp4",
+     "from": 27.92,
+     "to": 33.442
     }
    ],
    "voice": "neon/portail/voice.wav",
    "captions": "neon/portail/captions.json",
    "sfx": true,
    "transition": "air",
-   "durationInSeconds": 37.876,
+   "subscribeAt": 0.3,
+   "durationInSeconds": 33.442,
    "thumb": {
     "style": "gps",
     "image": "neon/ext_portail/portal_tall.jpg",

@@ -84,7 +84,15 @@ On reproduit les **codes** (rythme, structure, mise en page), jamais les assets 
 - `gps` (notif telephone) valide par l'humain : a reutiliser sur une prochaine video.
 - Les styles editorial/cinema/minimal restent dispo mais ont ete juges "hors theme jeu".
 
-## CTA de fin (30/11, demande humaine)
+## Retention (01/12, stats TikTok : 28 % partent a 0:01, 3,9 % vont au bout)
+- Plus d'intro miniature dans la video publiee : on poste `out/neon/<id>.mp4` et on livre `<id>_miniature.png` a part
+  (l'humain la met en couverture sur TikTok). `intro.sh` sert seulement a rendre la miniature.
+- 1re scene `"instant": true` : titre + carte complets des l'image 0, zoom lent. Voix des 0,0 s, 1re phrase = promesse.
+- 1er titre = mots-cles de recherche (ex. "Portail Vice City 2002") ; idem en tete de description.
+- Pas de CTA vocal a la fin : la derniere phrase boucle sur la premiere ("Tout ca grace a..." -> "Ce portail..."), `tail` 0.25.
+- `"subscribe_at": 0.3` : bouton "Abonne-toi" a l'ecran (sans voix) a 30 % de la duree. Duree : on garde 30-40 s.
+
+## CTA de fin (30/11, remplace le 01/12 par la boucle ci-dessus)
 - Pour un tuto a etapes : finir par "Si t'as pas compris, remets la video au debut. Et abonne-toi pour plus de secrets de GTA 6."
   (carte stat 🔁 "Remets au debut" puis carte createur). La question binaire reste possible pour les sujets mystere/debat.
 
