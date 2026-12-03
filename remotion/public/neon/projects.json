@@ -2254,29 +2254,35 @@
    "transition": "air",
    "durationInSeconds": 30.505,
    "thumb": {
-    "style": "postcard",
-    "image": "neon/ext_bigfoot/thumb_poster.jpg",
-    "focus": "52% 40%",
-    "kicker": "Souvenir de Cottonmouth Lake",
-    "stamp": "LEONIDA",
-    "italic": [
-     1
-    ],
+    "style": "gps",
+    "image": "neon/ext_bigfoot/thumb_poster_safe.jpg",
+    "focus": "50% 50%",
+    "kicker": "GTA 6 · QUÊTE SECRÈTE",
     "lines": [
      {
       "text": "Bigfoot",
-      "size": 140
+      "size": 150
      },
      {
-      "text": "existe vraiment",
+      "text": "existe",
       "color": "primary",
-      "size": 118
+      "size": 150
      },
      {
-      "text": "dans GTA 6.",
-      "size": 132
+      "text": "dans GTA 6",
+      "size": 140
      }
-    ]
+    ],
+    "pin": {
+     "x": 690,
+     "y": 520,
+     "label": "Skunk Ape"
+    },
+    "notif": {
+     "app": "Kirk",
+     "text": "T'as vu le Skunk Ape ?? 🦶",
+     "top": 740
+    }
    },
    "music": "neon/bigfoot/music/mystere_01.mp3",
    "musicVolume": 0.095
