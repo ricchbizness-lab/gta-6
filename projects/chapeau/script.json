@@ -266,5 +266,7 @@
    }
   ]
  },
- "tail": 0.25
+ "tail": 0.25,
+ "music": "projects/_music/synthwave_01.mp3",
+ "music_volume": 0.12
 }

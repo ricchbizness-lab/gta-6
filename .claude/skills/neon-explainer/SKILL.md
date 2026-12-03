@@ -109,6 +109,10 @@ On reproduit les **codes** (rythme, structure, mise en page), jamais les assets 
 - Fonds : `backgrounds` accepte `{"image": "projects/<id>/img/x.jpg"}` (capture floutee) en plus de `{source, t}`.
 - `whisper_model: "medium"` si Whisper decroche sur la fin d'une voix acceleree (hallucination type "Sous-titrage ST'501").
 
+## Musique (03/12)
+- Piste maison : `projects/_music/synthwave_01.mp3` (ElevenLabs Music, instrumentale, 60 s, -15 LUFS), generee pour la chaine.
+  Dans script.json : `"music": "projects/_music/synthwave_01.mp3", "music_volume": 0.12` (~19 dB sous la voix).
+
 ## Voix (01/12)
 - Ne jamais faire DICTER une liste (touches, codes) : afficher la carte `sequence` 5-6 s complete et dire
   "Fais une capture d'ecran de ce tableau" (sert aussi de CTA du milieu).
