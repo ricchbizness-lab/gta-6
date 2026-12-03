@@ -110,8 +110,10 @@ On reproduit les **codes** (rythme, structure, mise en page), jamais les assets 
 - `whisper_model: "medium"` si Whisper decroche sur la fin d'une voix acceleree (hallucination type "Sous-titrage ST'501").
 
 ## Musique (03/12)
-- Piste maison : `projects/_music/synthwave_01.mp3` (ElevenLabs Music, instrumentale, 60 s, -15 LUFS), generee pour la chaine.
-  Dans script.json : `"music": "projects/_music/synthwave_01.mp3", "music_volume": 0.12` (~19 dB sous la voix).
+- Pistes maison (ElevenLabs Music, instrumentales, 60 s) dans `projects/_music/`, volumes calibres dans `volumes.json`
+  (meme niveau effectif ~ -37 LUFS, ~22 dB sous la voix) :
+  `synthwave_01` (neutre, easter eggs) 0.08 · `mystere_01` (enigmes, creatures, OVNI) 0.095 · `energie_01` (astuces, objets, argent) 0.07.
+- Alterner : jamais la meme piste 2 videos de suite. Dans script.json : `"music": "projects/_music/<piste>.mp3", "music_volume": <volumes.json>`.
 
 ## Voix (01/12)
 - Ne jamais faire DICTER une liste (touches, codes) : afficher la carte `sequence` 5-6 s complete et dire
