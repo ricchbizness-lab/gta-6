@@ -1,9 +1,12 @@
-FICHIERS : poster bigfoot.mp4 (sans intro) ; couverture = bigfoot_miniature.png (Modifier la couverture → importer).
+=== À COLLER DANS LA LÉGENDE TIKTOK (un seul bloc) ===
+Bigfoot GTA 6 : où trouver le Skunk Ape et réussir la quête de Kirk (10 000 $) 🦶 Sud-est de Cottonmouth Lake, sous Hamlet : il dévore un cerf. Suis-le jusqu'à l'effigie à la fumée verte, puis lis l'affiche du Skunk Ape dans un bar de Hamlet. À la fin, tire sur Mister Mangrove : c'est la seule fin qui rapporte 10 000 $ 💰 Toi, tu l'as tué ou épargné ? 👇 (GTA 6 Bigfoot location)
 
-TITRE : Bigfoot existe dans GTA 6 (et il cache une quête)
-DESCRIPTION TIKTOK :
-Bigfoot GTA 6 : où le trouver 🦶 Bigfoot est dans GTA 6 🦶 Sud-est de Cottonmouth Lake, il dévore un cerf… suis-le jusqu'à l'effigie à la fumée verte 😵 Puis l'affiche du Skunk Ape à Hamlet lance la quête de Kirk, et à la fin c'est toi qui choisis… mais pour le max d'argent, tire sur Mister Mangrove (seule fin à 10 000 $) 💰.
+#gta6 #gta6astuces #bigfoot #skunkape #gta6secrets
 
-#gta6 #gtavi #bigfoot #gta6secrets #eastereggs
-
-SOURCES (non affichées dans la vidéo) : captures Beebom ; infos Beebom, GamerBlurb, Game Rant, KeenGamer, MetaForge (+ VGC, Dexerto FR, PlayNews).
+=== INFOS (ne pas coller) ===
+Vidéo à poster : bigfoot.mp4 (sans intro)
+Couverture : bigfoot_miniature.png (Modifier la couverture → Importer)
+Titre interne : Bigfoot existe dans GTA 6 (et sa quête rapporte 10 000 $)
+Musique : mystere_01
+Longueur légende : 430 caractères
+Sources : Captures Beebom ; infos Beebom, GamerBlurb, Game Rant, KeenGamer, MetaForge (+ VGC, Dexerto FR, PlayNews).

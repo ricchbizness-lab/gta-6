@@ -1,9 +1,12 @@
-FICHIERS : poster chapeau.mp4 (sans intro) ; couverture = chapeau_miniature.png (Modifier la couverture → importer).
+=== À COLLER DANS LA LÉGENDE TIKTOK (un seul bloc) ===
+Chapeau d'Arthur Morgan dans GTA 6 : où le trouver (easter egg Red Dead Redemption 2) 🤠 Port Gellhorn, la maison aux ballons : le « Genuine Cowboy Hat » est posé sur le canapé du vide-grenier, pour 35 $. Même nœud sur la corde que celui d'Arthur 👀 Tu le mets sur Jason ou sur Lucia ? 👇 (GTA 6 Arthur Morgan hat location)
 
-TITRE : Le chapeau d'Arthur Morgan est dans GTA 6
-DESCRIPTION TIKTOK :
-Chapeau d'Arthur Morgan dans GTA 6 🤠 Le chapeau d'Arthur Morgan (Red Dead Redemption 2) est caché dans GTA 6 🤠 Port Gellhorn, une maison avec des ballons, un vide-grenier… et le « Genuine Cowboy Hat » sur le canapé pour 35 $. Même nœud sur la corde 👀 Simple chapeau ou vrai clin d'œil à Red Dead ? 👇
+#gta6 #gta6astuces #arthurmorgan #rdr2 #eastereggs
 
-#gta6 #gtavi #rdr2 #arthurmorgan #eastereggs #gaming
-
-SOURCES (non affichées dans la vidéo) : captures GamesHorizon (@MonkeyKingHero/YouTube) et Gfinity ; infos Gfinity, GamesHorizon.
+=== INFOS (ne pas coller) ===
+Vidéo à poster : chapeau.mp4 (sans intro)
+Couverture : chapeau_miniature.png (Modifier la couverture → Importer)
+Titre interne : Le chapeau d'Arthur Morgan est caché dans GTA 6
+Musique : energie_01
+Longueur légende : 372 caractères
+Sources : Captures GamesHorizon (@MonkeyKingHero/YouTube) et Gfinity ; infos Gfinity, GamesHorizon.
