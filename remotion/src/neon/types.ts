@@ -29,7 +29,7 @@ export type Card =
   | { type: "checklist"; title: string; items: ChecklistItem[] }
   | { type: "levels"; items: string[] }
   | { type: "gauge"; left: string; right: string; value: number; verdict?: string }
-  | { type: "image"; src: string; caption?: string }
+  | { type: "image"; src: string; caption?: string; focus?: string }
   | { type: "choice"; a: string; b: string }
   | { type: "icon"; glyph: string; color?: string }
   | { type: "phone"; app: string; steps: string[]; stepEvery?: number }
@@ -59,6 +59,7 @@ export type NeonProps = {
   musicVolume?: number;
   sfx: boolean;
   subscribeAt?: number; // fraction de la duree ou apparait le bouton "Abonne-toi" (sans voix), ex. 0.3
+  layout?: "card" | "full" | "wide"; // full = capture du jeu en plein ecran (zoom lent) + cartes en surimpression
   transition?: "air" | "synth" | "whoosh"; // son des transitions (defaut air ; whoosh = ancien bruit blanc)
   durationInSeconds: number;
   thumb?: Thumb;

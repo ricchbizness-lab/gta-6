@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from "react";
 import {
-  AbsoluteFill, Audio, OffthreadVideo, Sequence, continueRender, delayRender, interpolate,
+  AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, continueRender, delayRender, interpolate,
   staticFile, useCurrentFrame, useVideoConfig,
 } from "remotion";
 import { createTikTokStyleCaptions, type Caption, type TikTokPage } from "@remotion/captions";
@@ -89,7 +89,7 @@ const NeonCaptions: React.FC<{ src: string }> = ({ src }) => {
 };
 
 // --- Scene : pastille + titre + carte --------------------------------------------------
-const SceneView: React.FC<{ brand: Brand; scene: Scene }> = ({ brand, scene }) => {
+const SceneView: React.FC<{ brand: Brand; scene: Scene; full?: boolean }> = ({ brand, scene, full }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const total = (scene.end - scene.start) * fps;
@@ -101,10 +101,10 @@ const SceneView: React.FC<{ brand: Brand; scene: Scene }> = ({ brand, scene }) =
     <AbsoluteFill style={{ opacity: out }}>
       {scene.title && (
         <AbsoluteFill style={{ alignItems: "center", paddingTop: 470 }}>
-          <NeonTitle brand={brand} text={scene.title} localFrame={lf} />
+          <div style={full ? { filter: "drop-shadow(0 4px 18px rgba(0,0,0,0.9))" } : undefined}><NeonTitle brand={brand} text={scene.title} localFrame={lf} /></div>
         </AbsoluteFill>
       )}
-      {scene.card && (
+      {scene.card && !(full && scene.card.type === "image") && (
         <AbsoluteFill style={{ alignItems: "center", justifyContent: "flex-start", paddingTop: scene.card.type === "badge" ? 760 : 820 }}>
           <div style={{ transform: `scale(${zoom})` }}><CardView brand={brand} card={scene.card} localFrame={lf} /></div>
         </AbsoluteFill>
@@ -136,7 +136,30 @@ const Flash: React.FC<{ color: string }> = ({ color }) => {
   return <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 45%, ${color} 0%, rgba(0,0,0,0) 75%)`, opacity: o }} />;
 };
 
-export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voice, captions, music, musicVolume = 0.18, sfx, transition = "air", subscribeAt, durationInSeconds }) => {
+// --- Plein ecran : la capture du jeu remplit l'ecran (zoom lent), la derniere image reste sous les cartes non-image ---
+const FullImage: React.FC<{ src: string; focus?: string; frames: number; wide?: boolean }> = ({ src, focus, frames, wide }) => {
+  const frame = useCurrentFrame();
+  const z = interpolate(frame, [0, Math.max(1, frames)], [1.04, 1.14], { extrapolateRight: "clamp" });
+  if (wide) {
+    // Large : capture nette sur toute la largeur (peu recadree), meme image floutee en fond
+    return (
+      <AbsoluteFill style={{ overflow: "hidden", background: "#07070c" }}>
+        <Img src={staticFile(src)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", filter: "blur(28px) brightness(0.45) saturate(1.2)", transform: "scale(1.15)" }} />
+        <div style={{ position: "absolute", left: 0, right: 0, top: 640, height: 800, overflow: "hidden", boxShadow: "0 20px 60px rgba(0,0,0,0.6)" }}>
+          <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: focus ?? "50% 50%", transform: `scale(${z})` }} />
+        </div>
+      </AbsoluteFill>
+    );
+  }
+  return (
+    <AbsoluteFill style={{ overflow: "hidden" }}>
+      <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: focus ?? "50% 50%", transform: `scale(${z})` }} />
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(5,5,10,0.55) 0%, rgba(5,5,10,0) 30%, rgba(5,5,10,0) 58%, rgba(5,5,10,0.75) 80%, rgba(5,5,10,0.9) 100%)" }} />
+    </AbsoluteFill>
+  );
+};
+
+export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voice, captions, music, musicVolume = 0.18, sfx, transition = "air", subscribeAt, durationInSeconds, layout = "card" }) => {
   const { fps } = useVideoConfig();
   const frame = useCurrentFrame();
   const t = frame / fps;
@@ -146,13 +169,26 @@ export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voi
   const F = (s: number) => Math.round(s * fps);
   return (
     <AbsoluteFill style={{ background: "#0b0910" }}>
-      {backgrounds.map((b, i) => (
+      {layout === "card" && backgrounds.map((b, i) => (
         <Sequence key={i} from={F(b.from)} durationInFrames={Math.max(1, F(b.to - b.from))}>
           <OffthreadVideo src={staticFile(b.src)} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
         </Sequence>
       ))}
-      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 40%, rgba(10,8,16,0.25), rgba(10,8,16,0.7))" }} />
-      <SynthGrid color={brand.colors.grid} />
+      {layout === "card" && <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 40%, rgba(10,8,16,0.25), rgba(10,8,16,0.7))" }} />}
+      {layout === "card" && <SynthGrid color={brand.colors.grid} />}
+      {layout !== "card" && (() => {
+        let last: { src: string; focus?: string } | null = null;
+        return scenes.map((s, i) => {
+          if (s.card?.type === "image") last = { src: s.card.src, focus: s.card.focus };
+          if (!last) return null;
+          const cur = last;
+          return (
+            <Sequence key={"full" + i} from={F(s.start)} durationInFrames={Math.max(1, F(s.end - s.start))}>
+              <FullImage src={cur.src} focus={cur.focus} frames={F(s.end - s.start)} wide={layout === "wide"} />
+            </Sequence>
+          );
+        });
+      })()}
 
       {chap > 0 && (
         <AbsoluteFill style={{ alignItems: "center", paddingTop: 190 }}>
@@ -162,7 +198,7 @@ export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voi
 
       {scenes.map((s, i) => (
         <Sequence key={i} from={F(s.start)} durationInFrames={Math.max(1, F(s.end - s.start))}>
-          <SceneView brand={brand} scene={s} />
+          <SceneView brand={brand} scene={s} full={layout !== "card"} />
           {s.subscribe && <SubscribePill brand={brand} />}
           {sfx && s.card && !s.flash && <Audio src={staticFile(s.card.type === "badge" ? "neon/sfx/impact.wav" : "neon/sfx/pop.wav")} volume={s.card.type === "badge" ? 0.9 : 0.45} />}
           {s.flash && (
