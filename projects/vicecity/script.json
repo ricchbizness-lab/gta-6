@@ -1,0 +1,234 @@
+{
+ "lang": "fr",
+ "target_wpm": 290,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "wide",
+ "tail": 0.25,
+ "music": "projects/_music/synthwave_01.mp3",
+ "music_volume": 0.08,
+ "voice_text": "Vice City en 2002, et Vice City dans GTA six : regarde la différence. Un, Ocean Beach. L'Ocean View Hotel est toujours là. En 2002, une façade verte et de l'herbe. Aujourd'hui, une façade rose et blanche, des palmiers et des terrasses. Sur la route, la même voiture rouge, mais avec l'ombre des palmiers sur le bitume. Deux, Downtown. En 2002, de larges routes et des bâtiments bas. Dans GTA six, des tours partout. Et de nuit, toute la ville s'allume jusqu'à l'horizon. Abonne-toi, je compare d'autres lieux très bientôt. Trois, les lieux cultes. Le phare blanc est maintenant rayé noir et blanc. Le golf de Leaf Links s'est rempli de palmiers. Et Starfish Island a gagné un grand pont sur la baie. Vingt-quatre ans d'écart entre...",
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "GTA Six",
+   "GTA 6"
+  ],
+  [
+   "1.",
+   "Un,"
+  ],
+  [
+   "2.",
+   "Deux,"
+  ],
+  [
+   "3.",
+   "Trois,"
+  ],
+  [
+   "Leaf Link",
+   "Leaf Links"
+  ],
+  [
+   "24 ans des 40.",
+   "24 ans d'écart entre…"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "projects/vicecity/img/hotel_pair.jpg"
+  }
+ ],
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "Vice City 2002 vs 2026",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_vicecity/hotel_pair.jpg"
+   }
+  },
+  {
+   "anchor": "ocean beach",
+   "chapter": 1,
+   "flash": true,
+   "title": "Ocean Beach",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "façade verte",
+   "title": "2002",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_vicecity/hotel_02.jpg"
+   }
+  },
+  {
+   "anchor": "aujourd'hui",
+   "title": "2026",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_vicecity/hotel_26.jpg"
+   }
+  },
+  {
+   "anchor": "sur la route",
+   "title": "2002",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_vicecity/car_02.jpg"
+   }
+  },
+  {
+   "anchor": "mais avec",
+   "title": "2026",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_vicecity/car_26.jpg"
+   }
+  },
+  {
+   "anchor": "downtown",
+   "chapter": 2,
+   "flash": true,
+   "title": "Downtown",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "larges routes",
+   "title": "2002",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_vicecity/dtday_02.jpg"
+   }
+  },
+  {
+   "anchor": "des tours",
+   "title": "2026",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_vicecity/dtday_26.jpg"
+   }
+  },
+  {
+   "anchor": "de nuit",
+   "title": "La nuit · 2002",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_vicecity/dtnight_02.jpg"
+   }
+  },
+  {
+   "anchor": "jusqu",
+   "title": "2026",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_vicecity/dtnight_26.jpg"
+   }
+  },
+  {
+   "anchor": "abonne",
+   "title": "Abonne-toi !",
+   "subscribe": true,
+   "card": {
+    "type": "stat",
+    "icon": "📍",
+    "label": "Abonne-toi",
+    "sub": "D'autres lieux comparés bientôt"
+   }
+  },
+  {
+   "anchor": "lieux cultes",
+   "chapter": 3,
+   "flash": true,
+   "title": "Les lieux cultes",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "le phare",
+   "title": "Le phare · 2002",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_vicecity/light_02.jpg"
+   }
+  },
+  {
+   "anchor": "noir et",
+   "title": "2026",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_vicecity/light_26.jpg"
+   }
+  },
+  {
+   "anchor": "le golf",
+   "title": "Leaf Links",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_vicecity/leaf_pair.jpg"
+   }
+  },
+  {
+   "anchor": "starfish",
+   "title": "Starfish · 2002",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_vicecity/star_02.jpg"
+   }
+  },
+  {
+   "anchor": "sur la baie",
+   "title": "2026",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_vicecity/star_26.jpg"
+   }
+  },
+  {
+   "anchor": "24 ans",
+   "chapter": 0,
+   "title": "24 ans d'écart…",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_vicecity/hotel_pair.jpg"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "mission",
+  "image": "neon/ext_vicecity/thumb_stack.jpg",
+  "focus": "50% 50%",
+  "kicker": "2002 → 2026",
+  "lines": [
+   {
+    "text": "Vice City",
+    "size": 170
+   },
+   {
+    "text": "2002 vs 2026",
+    "color": "primary",
+    "size": 150
+   },
+   {
+    "text": "dans GTA 6",
+    "size": 140
+   }
+  ],
+  "objective": "Repère *les différences*."
+ }
+}

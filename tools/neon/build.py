@@ -199,7 +199,7 @@ def main(pid):
 
     # 7) props + registre des compositions
     props = {"brand": brand, "scenes": scenes, "backgrounds": backgrounds, "voice": f"neon/{pid}/voice.wav",
-             "captions": f"neon/{pid}/captions.json", "sfx": script.get("sfx", True), "transition": script.get("transition", "air"), **({"subscribeAt": script["subscribe_at"]} if "subscribe_at" in script else {}), "durationInSeconds": total}
+             "captions": f"neon/{pid}/captions.json", "sfx": script.get("sfx", True), "transition": script.get("transition", "air"), **({"subscribeAt": script["subscribe_at"]} if "subscribe_at" in script else {}), "layout": script.get("layout", "card"), "durationInSeconds": total}
     if script.get("thumb"):
         props["thumb"] = script["thumb"]
     if script.get("music"):

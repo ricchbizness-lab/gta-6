@@ -2530,5 +2530,269 @@
    "music": "neon/chapeau/music/energie_01.mp3",
    "musicVolume": 0.07
   }
+ },
+ {
+  "id": "neon-vicecity",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Vice City 2002 vs 2026",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_vicecity/hotel_pair.jpg"
+     },
+     "start": 0.0,
+     "end": 3.54
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "Ocean Beach",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 3.54,
+     "end": 6.6
+    },
+    {
+     "title": "2002",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_vicecity/hotel_02.jpg"
+     },
+     "chapter": 1,
+     "start": 6.6,
+     "end": 7.66
+    },
+    {
+     "title": "2026",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_vicecity/hotel_26.jpg"
+     },
+     "chapter": 1,
+     "start": 7.66,
+     "end": 10.1
+    },
+    {
+     "title": "2002",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_vicecity/car_02.jpg"
+     },
+     "chapter": 1,
+     "start": 10.1,
+     "end": 11.32
+    },
+    {
+     "title": "2026",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_vicecity/car_26.jpg"
+     },
+     "chapter": 1,
+     "start": 11.32,
+     "end": 13.34
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Downtown",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 13.34,
+     "end": 14.78
+    },
+    {
+     "title": "2002",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_vicecity/dtday_02.jpg"
+     },
+     "chapter": 2,
+     "start": 14.78,
+     "end": 16.82
+    },
+    {
+     "title": "2026",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_vicecity/dtday_26.jpg"
+     },
+     "chapter": 2,
+     "start": 16.82,
+     "end": 17.72
+    },
+    {
+     "title": "La nuit · 2002",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_vicecity/dtnight_02.jpg"
+     },
+     "chapter": 2,
+     "start": 17.72,
+     "end": 18.8
+    },
+    {
+     "title": "2026",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_vicecity/dtnight_26.jpg"
+     },
+     "chapter": 2,
+     "start": 18.8,
+     "end": 19.64
+    },
+    {
+     "title": "Abonne-toi !",
+     "subscribe": true,
+     "card": {
+      "type": "stat",
+      "icon": "📍",
+      "label": "Abonne-toi",
+      "sub": "D'autres lieux comparés bientôt"
+     },
+     "chapter": 2,
+     "start": 19.64,
+     "end": 22.2
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Les lieux cultes",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 22.2,
+     "end": 22.88
+    },
+    {
+     "title": "Le phare · 2002",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_vicecity/light_02.jpg"
+     },
+     "chapter": 3,
+     "start": 22.88,
+     "end": 23.88
+    },
+    {
+     "title": "2026",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_vicecity/light_26.jpg"
+     },
+     "chapter": 3,
+     "start": 23.88,
+     "end": 24.56
+    },
+    {
+     "title": "Leaf Links",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_vicecity/leaf_pair.jpg"
+     },
+     "chapter": 3,
+     "start": 24.56,
+     "end": 26.38
+    },
+    {
+     "title": "Starfish · 2002",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_vicecity/star_02.jpg"
+     },
+     "chapter": 3,
+     "start": 26.38,
+     "end": 27.42
+    },
+    {
+     "title": "2026",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_vicecity/star_26.jpg"
+     },
+     "chapter": 3,
+     "start": 27.42,
+     "end": 27.98
+    },
+    {
+     "chapter": 0,
+     "title": "24 ans d'écart…",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_vicecity/hotel_pair.jpg"
+     },
+     "start": 27.98,
+     "end": 29.165
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/vicecity/bg0.mp4",
+     "from": 0.0,
+     "to": 29.165
+    }
+   ],
+   "voice": "neon/vicecity/voice.wav",
+   "captions": "neon/vicecity/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 29.165,
+   "thumb": {
+    "style": "mission",
+    "image": "neon/ext_vicecity/thumb_stack.jpg",
+    "focus": "50% 50%",
+    "kicker": "2002 → 2026",
+    "lines": [
+     {
+      "text": "Vice City",
+      "size": 170
+     },
+     {
+      "text": "2002 vs 2026",
+      "color": "primary",
+      "size": 150
+     },
+     {
+      "text": "dans GTA 6",
+      "size": 140
+     }
+    ],
+    "objective": "Repère *les différences*."
+   },
+   "music": "neon/vicecity/music/synthwave_01.mp3",
+   "musicVolume": 0.08
+  }
  }
 ]
