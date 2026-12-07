@@ -2794,5 +2794,296 @@
    "music": "neon/vicecity/music/synthwave_01.mp3",
    "musicVolume": 0.08
   }
+ },
+ {
+  "id": "neon-glitch",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Argent infini GTA 6",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_glitch/payout.jpg",
+      "focus": "72% 50%"
+     },
+     "start": 0.0,
+     "end": 1.96
+    },
+    {
+     "title": "Toujours actif",
+     "card": {
+      "type": "stat",
+      "icon": "✅",
+      "label": "Marche encore",
+      "sub": "Après la mise à jour du 30 novembre"
+     },
+     "chapter": 0,
+     "start": 1.96,
+     "end": 3.48
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "La préparation",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 3.48,
+     "end": 4.52
+    },
+    {
+     "title": "Un sac de butin",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_glitch/vanstash.jpg",
+      "focus": "50% 40%"
+     },
+     "chapter": 1,
+     "start": 4.52,
+     "end": 5.98
+    },
+    {
+     "title": "Le butin",
+     "card": {
+      "type": "checklist",
+      "title": "DANS LE SAC",
+      "items": [
+       {
+        "label": "Billets marqués",
+        "state": "done"
+       },
+       {
+        "label": "Drogue",
+        "state": "done"
+       },
+       {
+        "label": "Bijoux",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 1,
+     "start": 5.98,
+     "end": 6.7
+    },
+    {
+     "title": "Sauvegarde avant !",
+     "card": {
+      "type": "stat",
+      "icon": "💾",
+      "label": "Sauvegarde avant",
+      "sub": "Au cas où le sac bug"
+     },
+     "chapter": 1,
+     "start": 6.7,
+     "end": 8.18
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Le glitch",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 8.18,
+     "end": 8.82
+    },
+    {
+     "title": "Accroupis-toi",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_glitch/crouch.jpg",
+      "focus": "45% 50%"
+     },
+     "chapter": 2,
+     "start": 8.82,
+     "end": 10.32
+    },
+    {
+     "title": "Objets → Lâcher",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_glitch/menu.jpg"
+     },
+     "chapter": 2,
+     "start": 10.32,
+     "end": 11.62
+    },
+    {
+     "title": "Ramasse-le",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_glitch/drop.jpg"
+     },
+     "chapter": 2,
+     "start": 11.62,
+     "end": 12.7
+    },
+    {
+     "title": "x2 !",
+     "card": {
+      "type": "stat",
+      "icon": "💰",
+      "label": "Valeur doublée",
+      "sub": "À chaque ramassage"
+     },
+     "chapter": 2,
+     "start": 12.7,
+     "end": 13.5
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "Tu vas la refaire en boucle"
+     },
+     "chapter": 2,
+     "start": 13.5,
+     "end": 15.7
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Le jackpot",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 15.7,
+     "end": 16.44
+    },
+    {
+     "title": "Répète",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_glitch/vanstash.jpg",
+      "focus": "50% 40%"
+     },
+     "chapter": 3,
+     "start": 16.44,
+     "end": 18.1
+    },
+    {
+     "title": "La camionnette",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_glitch/van.jpg",
+      "focus": "55% 50%"
+     },
+     "chapter": 3,
+     "start": 18.1,
+     "end": 19.42
+    },
+    {
+     "title": "Chez un receleur",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_glitch/payout.jpg",
+      "focus": "72% 50%"
+     },
+     "chapter": 3,
+     "start": 19.42,
+     "end": 20.58
+    },
+    {
+     "title": "Fais-le vite !",
+     "card": {
+      "type": "stat",
+      "icon": "⏳",
+      "label": "Avant le correctif",
+      "sub": "Rockstar peut le corriger"
+     },
+     "chapter": 3,
+     "start": 20.58,
+     "end": 22.52
+    },
+    {
+     "chapter": 0,
+     "title": "Tout ça grâce à…",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_glitch/payout.jpg",
+      "focus": "72% 50%"
+     },
+     "start": 22.52,
+     "end": 23.521
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/glitch/bg0.mp4",
+     "from": 0.0,
+     "to": 23.521
+    }
+   ],
+   "voice": "neon/glitch/voice.wav",
+   "captions": "neon/glitch/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 23.521,
+   "thumb": {
+    "style": "gps",
+    "image": "neon/ext_glitch/crouch.jpg",
+    "focus": "40% 50%",
+    "kicker": "GTA 6 · GLITCH ACTIF",
+    "lines": [
+     {
+      "text": "Argent",
+      "size": 160
+     },
+     {
+      "text": "infini",
+      "color": "primary",
+      "size": 160
+     },
+     {
+      "text": "dans GTA 6",
+      "size": 140
+     }
+    ],
+    "pin": {
+     "x": 560,
+     "y": 420,
+     "label": "x2"
+    },
+    "notif": {
+     "app": "BuckMe",
+     "text": "Virement en attente : +1 983 600 $",
+     "top": 700
+    }
+   },
+   "music": "neon/glitch/music/energie_01.mp3",
+   "musicVolume": 0.07
+  }
  }
 ]
