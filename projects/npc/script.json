@@ -1,0 +1,354 @@
+{
+ "lang": "fr",
+ "target_wpm": 290,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "wide",
+ "tail": 0.25,
+ "music": "projects/_music/mystere_01.mp3",
+ "music_volume": 0.095,
+ "voice_text": "Dans GTA six, il y a un passant que tu ne peux pas tuer de loin, et lui, il te tue en un seul coup de poing. Un, où le trouver. Va à Key Lento, à la tour radio Badger, juste à côté de chez Jason. Monte tout en haut : un sniper et un parachute t'attendent sur la plateforme. Deux, le déclencher. De jour, vise un passant seul, sans téléphone ni cigarette, et garde-le dans ta lunette quelques secondes. Souvent, c'est un homme en chemise bleu clair. Si tu entends un son bizarre, c'est lui : il se retourne, te fait le signe de l'égorgement, et il fonce vers la tour. Enregistre la vidéo : la partie trois t'explique comment le tuer. Trois, le tuer. Ne tire pas de loin : les balles ne lui font rien, et s'il sort de ton champ de vision, il se téléporte derrière toi. Colle-toi dos à un coin de la plateforme. Dès qu'il apparaît, balance-lui un cocktail Molotov, ou tire à bout portant. Certains l'ont même battu à mains nues. Quatre, le butin. Sur son corps, tu trouves deux mille dollars. Mais un petit diable violet apparaît : ça compte dans ton profil criminel. Et si tu préfères fuir, saute de la tour avec le parachute. Retiens bien une chose : de loin, ce passant...",
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "GTA Six",
+   "GTA 6"
+  ],
+  [
+   "1. Où le trouver ?",
+   "Un, où le trouver."
+  ],
+  [
+   "2. Le déclencher ?",
+   "Deux, le déclencher."
+  ],
+  [
+   "3. Le tuer ?",
+   "Trois, le tuer."
+  ],
+  [
+   "4. Le butin ?",
+   "Quatre, le butin."
+  ],
+  [
+   "1.",
+   "Un,"
+  ],
+  [
+   "2.",
+   "Deux,"
+  ],
+  [
+   "3.",
+   "Trois,"
+  ],
+  [
+   "4.",
+   "Quatre,"
+  ],
+  [
+   "Kylanto",
+   "Key Lento"
+  ],
+  [
+   "Montez",
+   "Monte"
+  ],
+  [
+   "Deux jours, vise",
+   "De jour, vise"
+  ],
+  [
+   "Radio Badger",
+   "radio Badger"
+  ],
+  [
+   "d'eau à un coin",
+   "dos à un coin"
+  ],
+  [
+   "molotov",
+   "Molotov"
+  ],
+  [
+   "ce passant.",
+   "ce passant…"
+  ],
+  [
+   "bleue claire.",
+   "bleu clair."
+  ],
+  [
+   "main nue.",
+   "mains nues."
+  ],
+  [
+   "2000 dollars.",
+   "2 000 dollars."
+  ],
+  [
+   "partie Trois,",
+   "partie 3"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "projects/npc/img/scope2.jpg"
+  }
+ ],
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "Le passant immortel",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_npc/scope2.jpg"
+   }
+  },
+  {
+   "anchor": "coup de poing",
+   "title": "1 coup = mort",
+   "card": {
+    "type": "stat",
+    "icon": "👊",
+    "label": "Un seul coup de poing",
+    "sub": "Et tu es mort"
+   }
+  },
+  {
+   "anchor": "où le",
+   "chapter": 1,
+   "flash": true,
+   "title": "Où le trouver",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "va à",
+   "title": "Key Lento",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_npc/map.jpg"
+   }
+  },
+  {
+   "anchor": "badger",
+   "title": "Tour radio Badger",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_npc/tower.jpg"
+   }
+  },
+  {
+   "anchor": "monte",
+   "title": "Tout en haut",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_npc/sniper.jpg",
+    "focus": "60% 50%"
+   }
+  },
+  {
+   "anchor": "déclencher",
+   "chapter": 2,
+   "flash": true,
+   "title": "Le déclencher",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "vise un",
+   "title": "Vise un passant seul",
+   "card": {
+    "type": "checklist",
+    "title": "LA BONNE CIBLE",
+    "items": [
+     {
+      "label": "De jour",
+      "state": "done"
+     },
+     {
+      "label": "Un passant seul",
+      "state": "done"
+     },
+     {
+      "label": "Sans téléphone ni cigarette",
+      "state": "done"
+     },
+     {
+      "label": "Quelques secondes dans la lunette",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "souvent",
+   "title": "Chemise bleu clair",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_npc/scope.jpg"
+   }
+  },
+  {
+   "anchor": "son bizarre",
+   "title": "C'est lui !",
+   "card": {
+    "type": "stat",
+    "icon": "🔊",
+    "label": "Un son bizarre",
+    "sub": "Puis le signe de l'égorgement"
+   }
+  },
+  {
+   "anchor": "fonce",
+   "title": "Il fonce vers toi",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_npc/top.jpg",
+    "focus": "50% 60%"
+   }
+  },
+  {
+   "anchor": "enregistre",
+   "title": "Enregistre la vidéo !",
+   "card": {
+    "type": "stat",
+    "icon": "📌",
+    "label": "Enregistre la vidéo",
+    "sub": "La partie 3 t'explique comment le tuer"
+   }
+  },
+  {
+   "anchor": "trois",
+   "chapter": 3,
+   "flash": true,
+   "title": "Le tuer",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "ne tire",
+   "title": "Pas de loin !",
+   "card": {
+    "type": "stat",
+    "icon": "🚫",
+    "label": "Les balles ne lui font rien",
+    "sub": "Et il se téléporte derrière toi"
+   }
+  },
+  {
+   "anchor": "colle",
+   "title": "Dos au coin",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_npc/stranger.jpg",
+    "focus": "55% 50%"
+   }
+  },
+  {
+   "anchor": "balance",
+   "title": "Ce qui marche",
+   "card": {
+    "type": "checklist",
+    "title": "POUR LE TUER",
+    "items": [
+     {
+      "label": "Cocktail Molotov",
+      "state": "done"
+     },
+     {
+      "label": "Tir à bout portant",
+      "state": "done"
+     },
+     {
+      "label": "À mains nues (pour les pros)",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "quatre",
+   "chapter": 4,
+   "flash": true,
+   "title": "Le butin",
+   "card": {
+    "type": "badge",
+    "n": 4
+   }
+  },
+  {
+   "anchor": "sur son",
+   "title": "2 000 $",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_npc/loot.jpg",
+    "focus": "45% 50%"
+   }
+  },
+  {
+   "anchor": "diable",
+   "title": "Attention",
+   "card": {
+    "type": "stat",
+    "icon": "😈",
+    "label": "Profil criminel",
+    "sub": "Un diable violet apparaît"
+   }
+  },
+  {
+   "anchor": "fuir",
+   "title": "Ou fuis",
+   "card": {
+    "type": "stat",
+    "icon": "🪂",
+    "label": "Saute avec le parachute",
+    "sub": "Pour lui échapper"
+   }
+  },
+  {
+   "anchor": "retiens",
+   "chapter": 0,
+   "title": "De loin, ce passant…",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_npc/scope2.jpg"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "mission",
+  "image": "neon/ext_npc/scope2.jpg",
+  "focus": "50% 50%",
+  "kicker": "GTA 6 · KEY LENTO",
+  "lines": [
+   {
+    "text": "Le passant",
+    "size": 160
+   },
+   {
+    "text": "immortel",
+    "color": "primary",
+    "size": 170
+   },
+   {
+    "text": "de GTA 6",
+    "size": 140
+   }
+  ],
+  "objective": "Survis au *Terminator*.",
+  "stars": 5
+ }
+}

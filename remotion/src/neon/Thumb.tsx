@@ -175,7 +175,7 @@ const GameThumb: React.FC<{ brand: Brand; thumb: Thumb }> = ({ brand, thumb }) =
 
       {st === "mission" && (<>
         {/* etoiles de recherche, en haut a droite comme dans un HUD */}
-        <div style={{ position: "absolute", top: 310, right: 50, display: "flex", gap: 4, filter: "drop-shadow(0 2px 4px rgba(0,0,0,.7))" }}>{[0, 1, 2, 3, 4].map((k) => <Star key={k} on={k < 3} color={c.badge} />)}</div>
+        <div style={{ position: "absolute", top: 310, right: 50, display: "flex", gap: 4, filter: "drop-shadow(0 2px 4px rgba(0,0,0,.7))" }}>{[0, 1, 2, 3, 4].map((k) => <Star key={k} on={k < (thumb.stars ?? 3)} color={c.badge} />)}</div>
         {/* minimap ronde, en bas a gauche de l'image */}
         <div style={{ position: "absolute", left: 50, top: 330, width: 230, height: 230, borderRadius: 115, overflow: "hidden", border: "6px solid rgba(0,0,0,0.75)", boxShadow: "0 0 0 2px rgba(255,255,255,0.35), 0 10px 30px rgba(0,0,0,.6)", background: "#1a2230" }}>
           <svg viewBox="0 0 100 100" width="230" height="230">

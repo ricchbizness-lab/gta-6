@@ -77,6 +77,7 @@ export type Thumb = {
   credit?: string; // credit de l'image (petit, en bas de l'image)
   style?: "neon" | "editorial" | "cinema" | "minimal" | "mission" | "postcard" | "gps"; // habillage (defaut neon)
   pin?: { x: number; y: number; label?: string }; // gps : repere pose sur l'image (px, cadre 1080x1260)
+  stars?: number; // mission : etoiles allumees (defaut 3)
   objective?: string; // mission : ligne d'objectif facon HUD (mot entre *etoiles* = surligne)
   stamp?: string; // postcard : texte du timbre
   notif?: { app: string; text: string; top?: number }; // gps : notification telephone en haut

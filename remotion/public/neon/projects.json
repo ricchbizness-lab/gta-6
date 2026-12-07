@@ -3168,5 +3168,336 @@
    "music": "neon/glitch/music/energie_01.mp3",
    "musicVolume": 0.07
   }
+ },
+ {
+  "id": "neon-npc",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Le passant immortel",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_npc/scope2.jpg"
+     },
+     "start": 0.0,
+     "end": 3.64
+    },
+    {
+     "title": "1 coup = mort",
+     "card": {
+      "type": "stat",
+      "icon": "👊",
+      "label": "Un seul coup de poing",
+      "sub": "Et tu es mort"
+     },
+     "chapter": 0,
+     "start": 3.64,
+     "end": 4.45
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "Où le trouver",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 4.45,
+     "end": 5.14
+    },
+    {
+     "title": "Key Lento",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_npc/map.jpg"
+     },
+     "chapter": 1,
+     "start": 5.14,
+     "end": 6.56
+    },
+    {
+     "title": "Tour radio Badger",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_npc/tower.jpg"
+     },
+     "chapter": 1,
+     "start": 6.56,
+     "end": 8.3
+    },
+    {
+     "title": "Tout en haut",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_npc/sniper.jpg",
+      "focus": "60% 50%"
+     },
+     "chapter": 1,
+     "start": 8.3,
+     "end": 11.76
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Le déclencher",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 11.76,
+     "end": 12.627
+    },
+    {
+     "title": "Vise un passant seul",
+     "card": {
+      "type": "checklist",
+      "title": "LA BONNE CIBLE",
+      "items": [
+       {
+        "label": "De jour",
+        "state": "done"
+       },
+       {
+        "label": "Un passant seul",
+        "state": "done"
+       },
+       {
+        "label": "Sans téléphone ni cigarette",
+        "state": "done"
+       },
+       {
+        "label": "Quelques secondes dans la lunette",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 2,
+     "start": 12.627,
+     "end": 16.7
+    },
+    {
+     "title": "Chemise bleu clair",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_npc/scope.jpg"
+     },
+     "chapter": 2,
+     "start": 16.7,
+     "end": 18.94
+    },
+    {
+     "title": "C'est lui !",
+     "card": {
+      "type": "stat",
+      "icon": "🔊",
+      "label": "Un son bizarre",
+      "sub": "Puis le signe de l'égorgement"
+     },
+     "chapter": 2,
+     "start": 18.94,
+     "end": 22.3
+    },
+    {
+     "title": "Il fonce vers toi",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_npc/top.jpg",
+      "focus": "50% 60%"
+     },
+     "chapter": 2,
+     "start": 22.3,
+     "end": 23.1
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "La partie 3 t'explique comment le tuer"
+     },
+     "chapter": 2,
+     "start": 23.1,
+     "end": 25.44
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Le tuer",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 25.44,
+     "end": 26.4
+    },
+    {
+     "title": "Pas de loin !",
+     "card": {
+      "type": "stat",
+      "icon": "🚫",
+      "label": "Les balles ne lui font rien",
+      "sub": "Et il se téléporte derrière toi"
+     },
+     "chapter": 3,
+     "start": 26.4,
+     "end": 30.5
+    },
+    {
+     "title": "Dos au coin",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_npc/stranger.jpg",
+      "focus": "55% 50%"
+     },
+     "chapter": 3,
+     "start": 30.5,
+     "end": 32.5
+    },
+    {
+     "title": "Ce qui marche",
+     "card": {
+      "type": "checklist",
+      "title": "POUR LE TUER",
+      "items": [
+       {
+        "label": "Cocktail Molotov",
+        "state": "done"
+       },
+       {
+        "label": "Tir à bout portant",
+        "state": "done"
+       },
+       {
+        "label": "À mains nues (pour les pros)",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 3,
+     "start": 32.5,
+     "end": 35.74
+    },
+    {
+     "chapter": 4,
+     "flash": true,
+     "title": "Le butin",
+     "card": {
+      "type": "badge",
+      "n": 4
+     },
+     "start": 35.74,
+     "end": 36.54
+    },
+    {
+     "title": "2 000 $",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_npc/loot.jpg",
+      "focus": "45% 50%"
+     },
+     "chapter": 4,
+     "start": 36.54,
+     "end": 38.46
+    },
+    {
+     "title": "Attention",
+     "card": {
+      "type": "stat",
+      "icon": "😈",
+      "label": "Profil criminel",
+      "sub": "Un diable violet apparaît"
+     },
+     "chapter": 4,
+     "start": 38.46,
+     "end": 41.1
+    },
+    {
+     "title": "Ou fuis",
+     "card": {
+      "type": "stat",
+      "icon": "🪂",
+      "label": "Saute avec le parachute",
+      "sub": "Pour lui échapper"
+     },
+     "chapter": 4,
+     "start": 41.1,
+     "end": 42.78
+    },
+    {
+     "chapter": 0,
+     "title": "De loin, ce passant…",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_npc/scope2.jpg"
+     },
+     "start": 42.78,
+     "end": 44.843
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/npc/bg0.mp4",
+     "from": 0.0,
+     "to": 44.843
+    }
+   ],
+   "voice": "neon/npc/voice.wav",
+   "captions": "neon/npc/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 44.843,
+   "thumb": {
+    "style": "mission",
+    "image": "neon/ext_npc/scope2.jpg",
+    "focus": "50% 50%",
+    "kicker": "GTA 6 · KEY LENTO",
+    "lines": [
+     {
+      "text": "Le passant",
+      "size": 160
+     },
+     {
+      "text": "immortel",
+      "color": "primary",
+      "size": 170
+     },
+     {
+      "text": "de GTA 6",
+      "size": 140
+     }
+    ],
+    "objective": "Survis au *Terminator*.",
+    "stars": 5
+   },
+   "music": "neon/npc/music/mystere_01.mp3",
+   "musicVolume": 0.095
+  }
  }
 ]
