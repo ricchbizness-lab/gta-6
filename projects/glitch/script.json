@@ -7,7 +7,7 @@
  "tail": 0.25,
  "music": "projects/_music/energie_01.mp3",
  "music_volume": 0.07,
- "voice_text": "Ce glitch de GTA six double ton argent à l'infini, et il marche encore après la mise à jour. Un, la préparation. Récupère un sac de butin : billets marqués, drogue ou bijoux. Et sauvegarde avant, au cas où. Deux, le glitch. Accroupis-toi. Ouvre la roue des armes, va dans Objets, et lâche le sac. Sans te relever, ramasse-le. Sa valeur double. Enregistre la vidéo, tu vas la refaire en boucle. Trois, le jackpot. Répète jusqu'à ce que la valeur arrête de monter. Range les sacs dans une camionnette, puis revends tout chez un receleur. Fais-le vite : Rockstar peut corriger ça à tout moment. Et tout ça grâce à...",
+ "voice_text": "Ce glitch de GTA six double ton argent à l'infini, et il marche encore après la mise à jour. Je t'explique tout, étape par étape. Un, trouve un sac de butin. Il te faut un sac rempli de billets marqués, de drogue ou de bijoux. Le plus simple : l'entrepôt à l'est de Hamlet, rempli de cocaïne. Sinon, n'importe quel braquage ou opération illégale fait l'affaire. Et surtout, sauvegarde avant de commencer. Deux, le glitch. Éloigne-toi des voitures et accroupis-toi. Ouvre la roue des armes avec L un, ou L B sur Xbox. Passe dans l'onglet Objets avec R un, ou R B. Sélectionne le sac, et maintiens rond, ou B, pour le lâcher. Maintenant, ne te relève pas et ne bouge pas : tourne juste la caméra vers le sac et ramasse-le. Sa valeur vient de doubler. Recommence : elle double encore, jusqu'à ce qu'elle arrête de monter. Enregistre la vidéo, tu vas en avoir besoin manette en main. Trois, si ça bugue. Parfois, le sac ne se ramasse plus, ou sa valeur chute. Dans ce cas, change de personnage pour refaire le glitch, ou recharge ta sauvegarde. Et ne force pas trop sur le même sac. Quatre, encaisse. Vole une camionnette : elle peut stocker dix sacs. Remplis-la, puis revends tout chez un receleur, comme Tyrone à Vice City. Fais-le vite : Rockstar peut corriger ça à tout moment. Et tout ça grâce à...",
  "caption_fixes": [
   [
    "GTA six",
@@ -30,24 +30,44 @@
    "Trois,"
   ],
   [
-   "billet marqué,",
-   "billets marqués,"
+   "4.",
+   "Quatre,"
   ],
   [
-   "ou bijou.",
-   "ou bijoux."
-  ],
-  [
-   "dans Objet,",
-   "dans Objets,"
-  ],
-  [
-   "reseleur.",
-   "receleur."
+   "reseleur",
+   "receleur"
   ],
   [
    "grâce à",
    "grâce à…"
+  ],
+  [
+   "L un",
+   "L1"
+  ],
+  [
+   "R un",
+   "R1"
+  ],
+  [
+   "En caisse.",
+   "encaisse."
+  ],
+  [
+   "de drogues",
+   "de drogue"
+  ],
+  [
+   "l'onglet Objet",
+   "l'onglet Objets"
+  ],
+  [
+   "Si ça bug.",
+   "si ça bugue."
+  ],
+  [
+   "moment et tout s'aggraça.",
+   "moment. Et tout ça grâce à…"
   ]
  ],
  "backgrounds": [
@@ -68,8 +88,8 @@
    }
   },
   {
-   "anchor": "il marche",
-   "title": "Toujours actif",
+   "anchor": "je t'explique",
+   "title": "Étape par étape",
    "card": {
     "type": "stat",
     "icon": "✅",
@@ -78,18 +98,18 @@
    }
   },
   {
-   "anchor": "la préparation",
+   "anchor": "trouve un",
    "chapter": 1,
    "flash": true,
-   "title": "La préparation",
+   "title": "Un sac de butin",
    "card": {
     "type": "badge",
     "n": 1
    }
   },
   {
-   "anchor": "un sac",
-   "title": "Un sac de butin",
+   "anchor": "il te faut",
+   "title": "Billets, drogue, bijoux",
    "card": {
     "type": "image",
     "src": "neon/ext_glitch/vanstash.jpg",
@@ -97,22 +117,27 @@
    }
   },
   {
-   "anchor": "drogue",
-   "title": "Le butin",
+   "anchor": "le plus simple",
+   "title": "Est de Hamlet",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_glitch/map.jpg",
+    "focus": "30% 50%"
+   }
+  },
+  {
+   "anchor": "sinon",
+   "title": "Ou ailleurs",
    "card": {
     "type": "checklist",
-    "title": "DANS LE SAC",
+    "title": "OÙ TROUVER UN SAC",
     "items": [
      {
-      "label": "Billets marqués",
+      "label": "Un braquage",
       "state": "done"
      },
      {
-      "label": "Drogue",
-      "state": "done"
-     },
-     {
-      "label": "Bijoux",
+      "label": "Une opération illégale",
       "state": "done"
      }
     ]
@@ -125,7 +150,7 @@
     "type": "stat",
     "icon": "💾",
     "label": "Sauvegarde avant",
-    "sub": "Au cas où le sac bug"
+    "sub": "Au cas où ça bugue"
    }
   },
   {
@@ -139,7 +164,7 @@
    }
   },
   {
-   "anchor": "accroupis",
+   "anchor": "éloigne",
    "title": "Accroupis-toi",
    "card": {
     "type": "image",
@@ -148,16 +173,42 @@
    }
   },
   {
-   "anchor": "va dans",
-   "title": "Objets → Lâcher",
+   "anchor": "ouvre la",
+   "title": "Les touches",
+   "card": {
+    "type": "checklist",
+    "title": "PS5 / XBOX",
+    "items": [
+     {
+      "label": "Roue : L1 / LB",
+      "state": "done"
+     },
+     {
+      "label": "Objets : R1 / RB",
+      "state": "done"
+     },
+     {
+      "label": "Lâcher : maintiens ○ / B",
+      "state": "done"
+     },
+     {
+      "label": "Ramasse sans bouger",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "maintiens",
+   "title": "Lâche le sac",
    "card": {
     "type": "image",
     "src": "neon/ext_glitch/menu.jpg"
    }
   },
   {
-   "anchor": "sans te",
-   "title": "Ramasse-le",
+   "anchor": "maintenant",
+   "title": "Ramasse-le sans bouger",
    "card": {
     "type": "image",
     "src": "neon/ext_glitch/drop.jpg"
@@ -174,36 +225,79 @@
    }
   },
   {
+   "anchor": "recommence",
+   "title": "Recommence",
+   "card": {
+    "type": "stat",
+    "icon": "🔁",
+    "label": "Encore x2",
+    "sub": "Jusqu'à ce que la valeur arrête de monter"
+   }
+  },
+  {
    "anchor": "enregistre",
    "title": "Enregistre la vidéo !",
    "card": {
     "type": "stat",
     "icon": "📌",
     "label": "Enregistre la vidéo",
-    "sub": "Tu vas la refaire en boucle"
+    "sub": "Tu en auras besoin manette en main"
    }
   },
   {
-   "anchor": "le jackpot",
+   "anchor": "si ça",
    "chapter": 3,
    "flash": true,
-   "title": "Le jackpot",
+   "title": "Si ça bugue",
    "card": {
     "type": "badge",
     "n": 3
    }
   },
   {
-   "anchor": "répète",
-   "title": "Répète",
+   "anchor": "parfois",
+   "title": "Le bug",
    "card": {
-    "type": "image",
-    "src": "neon/ext_glitch/vanstash.jpg",
-    "focus": "50% 40%"
+    "type": "stat",
+    "icon": "⚠️",
+    "label": "Sac bloqué ou valeur qui chute",
+    "sub": "Ça arrive parfois"
    }
   },
   {
-   "anchor": "range les",
+   "anchor": "dans ce cas",
+   "title": "La solution",
+   "card": {
+    "type": "checklist",
+    "title": "SI ÇA BUGUE",
+    "items": [
+     {
+      "label": "Change de personnage",
+      "state": "done"
+     },
+     {
+      "label": "Recharge ta sauvegarde",
+      "state": "done"
+     },
+     {
+      "label": "Ne force pas sur le même sac",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "quatre",
+   "chapter": 4,
+   "flash": true,
+   "title": "Encaisse",
+   "card": {
+    "type": "badge",
+    "n": 4
+   }
+  },
+  {
+   "anchor": "vole une",
    "title": "La camionnette",
    "card": {
     "type": "image",
@@ -213,7 +307,7 @@
   },
   {
    "anchor": "revends",
-   "title": "Chez un receleur",
+   "title": "Chez Tyrone",
    "card": {
     "type": "image",
     "src": "neon/ext_glitch/payout.jpg",

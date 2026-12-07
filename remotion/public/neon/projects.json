@@ -2832,10 +2832,10 @@
       "focus": "72% 50%"
      },
      "start": 0.0,
-     "end": 1.96
+     "end": 3.42
     },
     {
-     "title": "Toujours actif",
+     "title": "Étape par étape",
      "card": {
       "type": "stat",
       "icon": "✅",
@@ -2843,54 +2843,61 @@
       "sub": "Après la mise à jour du 30 novembre"
      },
      "chapter": 0,
-     "start": 1.96,
-     "end": 3.48
+     "start": 3.42,
+     "end": 5.22
     },
     {
      "chapter": 1,
      "flash": true,
-     "title": "La préparation",
+     "title": "Un sac de butin",
      "card": {
       "type": "badge",
       "n": 1
      },
-     "start": 3.48,
-     "end": 4.52
+     "start": 5.22,
+     "end": 6.16
     },
     {
-     "title": "Un sac de butin",
+     "title": "Billets, drogue, bijoux",
      "card": {
       "type": "image",
       "src": "neon/ext_glitch/vanstash.jpg",
       "focus": "50% 40%"
      },
      "chapter": 1,
-     "start": 4.52,
-     "end": 5.98
+     "start": 6.16,
+     "end": 8.52
     },
     {
-     "title": "Le butin",
+     "title": "Est de Hamlet",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_glitch/map.jpg",
+      "focus": "30% 50%"
+     },
+     "chapter": 1,
+     "start": 8.52,
+     "end": 11.24
+    },
+    {
+     "title": "Ou ailleurs",
      "card": {
       "type": "checklist",
-      "title": "DANS LE SAC",
+      "title": "OÙ TROUVER UN SAC",
       "items": [
        {
-        "label": "Billets marqués",
+        "label": "Un braquage",
         "state": "done"
        },
        {
-        "label": "Drogue",
-        "state": "done"
-       },
-       {
-        "label": "Bijoux",
+        "label": "Une opération illégale",
         "state": "done"
        }
       ]
      },
      "chapter": 1,
-     "start": 5.98,
-     "end": 6.7
+     "start": 11.24,
+     "end": 14.82
     },
     {
      "title": "Sauvegarde avant !",
@@ -2898,11 +2905,11 @@
       "type": "stat",
       "icon": "💾",
       "label": "Sauvegarde avant",
-      "sub": "Au cas où le sac bug"
+      "sub": "Au cas où ça bugue"
      },
      "chapter": 1,
-     "start": 6.7,
-     "end": 8.18
+     "start": 14.82,
+     "end": 16.46
     },
     {
      "chapter": 2,
@@ -2912,8 +2919,8 @@
       "type": "badge",
       "n": 2
      },
-     "start": 8.18,
-     "end": 8.82
+     "start": 16.46,
+     "end": 17.3
     },
     {
      "title": "Accroupis-toi",
@@ -2923,28 +2930,56 @@
       "focus": "45% 50%"
      },
      "chapter": 2,
-     "start": 8.82,
-     "end": 10.32
+     "start": 17.3,
+     "end": 19.12
     },
     {
-     "title": "Objets → Lâcher",
+     "title": "Les touches",
+     "card": {
+      "type": "checklist",
+      "title": "PS5 / XBOX",
+      "items": [
+       {
+        "label": "Roue : L1 / LB",
+        "state": "done"
+       },
+       {
+        "label": "Objets : R1 / RB",
+        "state": "done"
+       },
+       {
+        "label": "Lâcher : maintiens ○ / B",
+        "state": "done"
+       },
+       {
+        "label": "Ramasse sans bouger",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 2,
+     "start": 19.12,
+     "end": 25.02
+    },
+    {
+     "title": "Lâche le sac",
      "card": {
       "type": "image",
       "src": "neon/ext_glitch/menu.jpg"
      },
      "chapter": 2,
-     "start": 10.32,
-     "end": 11.62
+     "start": 25.02,
+     "end": 26.58
     },
     {
-     "title": "Ramasse-le",
+     "title": "Ramasse-le sans bouger",
      "card": {
       "type": "image",
       "src": "neon/ext_glitch/drop.jpg"
      },
      "chapter": 2,
-     "start": 11.62,
-     "end": 12.7
+     "start": 26.58,
+     "end": 30.28
     },
     {
      "title": "x2 !",
@@ -2955,8 +2990,20 @@
       "sub": "À chaque ramassage"
      },
      "chapter": 2,
-     "start": 12.7,
-     "end": 13.5
+     "start": 30.28,
+     "end": 31.36
+    },
+    {
+     "title": "Recommence",
+     "card": {
+      "type": "stat",
+      "icon": "🔁",
+      "label": "Encore x2",
+      "sub": "Jusqu'à ce que la valeur arrête de monter"
+     },
+     "chapter": 2,
+     "start": 31.36,
+     "end": 33.48
     },
     {
      "title": "Enregistre la vidéo !",
@@ -2964,33 +3011,69 @@
       "type": "stat",
       "icon": "📌",
       "label": "Enregistre la vidéo",
-      "sub": "Tu vas la refaire en boucle"
+      "sub": "Tu en auras besoin manette en main"
      },
      "chapter": 2,
-     "start": 13.5,
-     "end": 15.7
+     "start": 33.48,
+     "end": 35.88
     },
     {
      "chapter": 3,
      "flash": true,
-     "title": "Le jackpot",
+     "title": "Si ça bugue",
      "card": {
       "type": "badge",
       "n": 3
      },
-     "start": 15.7,
-     "end": 16.44
+     "start": 35.88,
+     "end": 36.62
     },
     {
-     "title": "Répète",
+     "title": "Le bug",
      "card": {
-      "type": "image",
-      "src": "neon/ext_glitch/vanstash.jpg",
-      "focus": "50% 40%"
+      "type": "stat",
+      "icon": "⚠️",
+      "label": "Sac bloqué ou valeur qui chute",
+      "sub": "Ça arrive parfois"
      },
      "chapter": 3,
-     "start": 16.44,
-     "end": 18.1
+     "start": 36.62,
+     "end": 38.66
+    },
+    {
+     "title": "La solution",
+     "card": {
+      "type": "checklist",
+      "title": "SI ÇA BUGUE",
+      "items": [
+       {
+        "label": "Change de personnage",
+        "state": "done"
+       },
+       {
+        "label": "Recharge ta sauvegarde",
+        "state": "done"
+       },
+       {
+        "label": "Ne force pas sur le même sac",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 3,
+     "start": 38.66,
+     "end": 43.2
+    },
+    {
+     "chapter": 4,
+     "flash": true,
+     "title": "Encaisse",
+     "card": {
+      "type": "badge",
+      "n": 4
+     },
+     "start": 43.2,
+     "end": 44.24
     },
     {
      "title": "La camionnette",
@@ -2999,20 +3082,20 @@
       "src": "neon/ext_glitch/van.jpg",
       "focus": "55% 50%"
      },
-     "chapter": 3,
-     "start": 18.1,
-     "end": 19.42
+     "chapter": 4,
+     "start": 44.24,
+     "end": 47.0
     },
     {
-     "title": "Chez un receleur",
+     "title": "Chez Tyrone",
      "card": {
       "type": "image",
       "src": "neon/ext_glitch/payout.jpg",
       "focus": "72% 50%"
      },
-     "chapter": 3,
-     "start": 19.42,
-     "end": 20.58
+     "chapter": 4,
+     "start": 47.0,
+     "end": 49.28
     },
     {
      "title": "Fais-le vite !",
@@ -3022,9 +3105,9 @@
       "label": "Avant le correctif",
       "sub": "Rockstar peut le corriger"
      },
-     "chapter": 3,
-     "start": 20.58,
-     "end": 22.52
+     "chapter": 4,
+     "start": 49.28,
+     "end": 51.093
     },
     {
      "chapter": 0,
@@ -3034,15 +3117,15 @@
       "src": "neon/ext_glitch/payout.jpg",
       "focus": "72% 50%"
      },
-     "start": 22.52,
-     "end": 23.521
+     "start": 51.093,
+     "end": 52.484
     }
    ],
    "backgrounds": [
     {
      "src": "neon/glitch/bg0.mp4",
      "from": 0.0,
-     "to": 23.521
+     "to": 52.484
     }
    ],
    "voice": "neon/glitch/voice.wav",
@@ -3050,7 +3133,7 @@
    "sfx": true,
    "transition": "air",
    "layout": "wide",
-   "durationInSeconds": 23.521,
+   "durationInSeconds": 52.484,
    "thumb": {
     "style": "gps",
     "image": "neon/ext_glitch/crouch.jpg",
