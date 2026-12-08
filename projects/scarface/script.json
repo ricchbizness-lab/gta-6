@@ -1,0 +1,300 @@
+{
+ "lang": "fr",
+ "target_wpm": 290,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "wide",
+ "tail": 0.25,
+ "music": "projects/_music/mystere_01.mp3",
+ "music_volume": 0.095,
+ "voice_text": "La scène de la tronçonneuse de Scarface est cachée dans GTA six, et elle te donne une arme unique. Un, où et quand. Va au Sunlite Motel, à Ocean Beach, en face de la salle de sport. Arrive juste après midi, heure du jeu, pas avant. Deux, la scène. Monte l'escalier près des parasols rouges du café. Essaie d'ouvrir la première porte à droite : elle est fermée, c'est normal. Longe la coursive, descends par l'escalier du fond, et reviens dans la rue. Une voiture rouge s'enfuit et laisse un homme en chemise jaune sur la route : c'est Hector, comme dans le film. Enregistre la vidéo : l'arme est dans la partie trois. Trois, l'arme. Remonte par le premier escalier. La porte est ouverte : par terre, la Little Friend, la mitraillette du film. Et ouvre la salle de bain, si t'as le cœur bien accroché. Et comme dirait Tony : dis bonjour à mon...",
+ "caption_fixes": [
+  [
+   "une harmonique.",
+   "une arme unique."
+  ],
+  [
+   "1. Où et quand ?",
+   "Un, où et quand."
+  ],
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "GTA VI",
+   "GTA 6"
+  ],
+  [
+   "1. Où est Kan ?",
+   "Un, où et quand."
+  ],
+  [
+   "2. La scène.",
+   "Deux, la scène."
+  ],
+  [
+   "3. L'arme.",
+   "Trois, l'arme."
+  ],
+  [
+   "Sunlight",
+   "Sunlite"
+  ],
+  [
+   "après-midi,",
+   "après midi,"
+  ],
+  [
+   "Montez l'escalier",
+   "Monte l'escalier"
+  ],
+  [
+   "descend par",
+   "descends par"
+  ],
+  [
+   "little friend",
+   "Little Friend"
+  ],
+  [
+   "à Mont.",
+   "à mon…"
+  ],
+  [
+   "à mon.",
+   "à mon…"
+  ],
+  [
+   "dit bonjour",
+   "dis bonjour"
+  ],
+  [
+   "3. L'arme.",
+   "Trois, l'arme."
+  ],
+  [
+   "remonte par le premier escalier la porte",
+   "Remonte par le premier escalier. La porte"
+  ],
+  [
+   "est ouverte par terre la",
+   "est ouverte : par terre, la"
+  ],
+  [
+   "Friend la mitraillette du film et ouvre",
+   "Friend, la mitraillette du film. Et ouvre"
+  ],
+  [
+   "de bain si t'as le coeur bien accrochés,",
+   "de bain, si t'as le cœur bien accroché."
+  ],
+  [
+   "et comme dirait",
+   "Et comme dirait"
+  ],
+  [
+   "mon… !",
+   "mon…"
+  ],
+  [
+   "Essaye",
+   "Essaie"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "projects/scarface/img/jason.jpg"
+  }
+ ],
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "Scarface dans GTA 6",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_scarface/jason.jpg",
+    "focus": "55% 50%"
+   }
+  },
+  {
+   "anchor": "donne",
+   "title": "Une arme unique",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_scarface/gun.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "va au",
+   "chapter": 1,
+   "flash": true,
+   "title": "Où et quand",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "ocean",
+   "title": "Sunlite Motel",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_scarface/hotel.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "arrive",
+   "title": "Juste après midi",
+   "card": {
+    "type": "stat",
+    "icon": "🕛",
+    "label": "Après midi (heure du jeu)",
+    "sub": "Pas avant"
+   }
+  },
+  {
+   "anchor": "la scène",
+   "chapter": 2,
+   "flash": true,
+   "title": "La scène",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "monte",
+   "title": "L'escalier du café",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_scarface/cafe.jpg",
+    "focus": "40% 50%"
+   }
+  },
+  {
+   "anchor": "première porte",
+   "title": "La porte fermée",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_scarface/door.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "longe",
+   "title": "Le tour du motel",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_scarface/walkway.jpg",
+    "focus": "45% 50%"
+   }
+  },
+  {
+   "anchor": "voiture rouge",
+   "title": "La voiture rouge",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_scarface/redcar.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "hector",
+   "title": "Hector !",
+   "card": {
+    "type": "stat",
+    "icon": "🎬",
+    "label": "Comme dans le film",
+    "sub": "Scarface, 1983"
+   }
+  },
+  {
+   "anchor": "enregistre la",
+   "title": "Enregistre la vidéo !",
+   "card": {
+    "type": "stat",
+    "icon": "📌",
+    "label": "Enregistre la vidéo",
+    "sub": "L'arme est dans la partie 3"
+   }
+  },
+  {
+   "anchor": "l'arme.",
+   "chapter": 3,
+   "flash": true,
+   "title": "L'arme",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "remonte",
+   "title": "La porte est ouverte",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_scarface/pickup.jpg",
+    "focus": "55% 50%"
+   }
+  },
+  {
+   "anchor": "little",
+   "title": "Little Friend W-10",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_scarface/gun.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "salle de bain",
+   "title": "La salle de bain…",
+   "card": {
+    "type": "stat",
+    "icon": "🪚",
+    "label": "La salle de bain",
+    "sub": "Cœurs sensibles s'abstenir"
+   }
+  },
+  {
+   "anchor": "comme dirait",
+   "chapter": 0,
+   "title": "Dis bonjour à mon…",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_scarface/jason.jpg",
+    "focus": "55% 50%"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "postcard",
+  "image": "neon/ext_scarface/hotel.jpg",
+  "focus": "50% 50%",
+  "kicker": "GTA 6 · Souvenir d'Ocean Beach",
+  "stamp": "LEONIDA",
+  "italic": [
+   1
+  ],
+  "lines": [
+   {
+    "text": "Scarface",
+    "size": 150
+   },
+   {
+    "text": "au Sunlite Motel",
+    "color": "primary",
+    "size": 110
+   },
+   {
+    "text": "dans GTA 6.",
+    "size": 130
+   }
+  ]
+ }
+}

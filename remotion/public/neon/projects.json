@@ -4026,5 +4026,1231 @@
    "music": "neon/blindees/music/energie_01.mp3",
    "musicVolume": 0.07
   }
+ },
+ {
+  "id": "neon-dom",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Les voitures de Dom",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_dom/vamos.jpg",
+      "focus": "60% 50%"
+     },
+     "start": 0.0,
+     "end": 2.26
+    },
+    {
+     "title": "Les deux !",
+     "card": {
+      "type": "checklist",
+      "title": "FAST & FURIOUS",
+      "items": [
+       {
+        "label": "La Charger (Gauntlet)",
+        "state": "done"
+       },
+       {
+        "label": "La Chevelle (Vamos)",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 0,
+     "start": 2.26,
+     "end": 3.013
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "La Charger",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 3.013,
+     "end": 3.92
+    },
+    {
+     "title": "Grayson",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_dom/map.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 1,
+     "start": 3.92,
+     "end": 4.98
+    },
+    {
+     "title": "La Gauntlet rouillée",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_dom/rusty.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 1,
+     "start": 4.98,
+     "end": 8.82
+    },
+    {
+     "title": "Monte et pars",
+     "card": {
+      "type": "stat",
+      "icon": "🔑",
+      "label": "Pas besoin d'outil",
+      "sub": "Elle est ouverte"
+     },
+     "chapter": 1,
+     "start": 8.82,
+     "end": 10.22
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "La Chevelle",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 10.22,
+     "end": 10.81
+    },
+    {
+     "title": "Capri, côté ouest",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_dom/villa.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 2,
+     "start": 10.81,
+     "end": 13.66
+    },
+    {
+     "title": "Dans le garage",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_dom/vamos.jpg",
+      "focus": "60% 50%"
+     },
+     "chapter": 2,
+     "start": 13.66,
+     "end": 17.14
+    },
+    {
+     "title": "Slim Jim",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_dom/steal.jpg",
+      "focus": "40% 50%"
+     },
+     "chapter": 2,
+     "start": 17.14,
+     "end": 19.16
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "Sans la partie 3, tu les perds"
+     },
+     "chapter": 2,
+     "start": 19.16,
+     "end": 21.507
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Les garder",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 21.507,
+     "end": 22.28
+    },
+    {
+     "title": "Moses ou Pay 'n' Spray",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_dom/register.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 3,
+     "start": 22.28,
+     "end": 24.88
+    },
+    {
+     "title": "En noir !",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_dom/black.jpg",
+      "focus": "40% 50%"
+     },
+     "chapter": 3,
+     "start": 24.88,
+     "end": 27.66
+    },
+    {
+     "chapter": 0,
+     "title": "Une histoire de…",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_dom/vamos.jpg",
+      "focus": "60% 50%"
+     },
+     "start": 27.66,
+     "end": 28.373
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/dom/bg0.mp4",
+     "from": 0.0,
+     "to": 28.373
+    }
+   ],
+   "voice": "neon/dom/voice.wav",
+   "captions": "neon/dom/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 28.373,
+   "thumb": {
+    "style": "mission",
+    "image": "neon/ext_dom/vamos.jpg",
+    "focus": "60% 50%",
+    "kicker": "GTA 6 · FAST & FURIOUS",
+    "stars": 2,
+    "lines": [
+     {
+      "text": "Les 2 voitures",
+      "size": 140
+     },
+     {
+      "text": "de Dom",
+      "color": "primary",
+      "size": 180
+     },
+     {
+      "text": "dans GTA 6",
+      "size": 140
+     }
+    ],
+    "objective": "Récupère *les deux*."
+   },
+   "music": "neon/dom/music/synthwave_01.mp3",
+   "musicVolume": 0.08
+  }
+ },
+ {
+  "id": "neon-scarface",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Scarface dans GTA 6",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_scarface/jason.jpg",
+      "focus": "55% 50%"
+     },
+     "start": 0.0,
+     "end": 2.66
+    },
+    {
+     "title": "Une arme unique",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_scarface/gun.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 0,
+     "start": 2.66,
+     "end": 4.18
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "Où et quand",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 4.18,
+     "end": 5.24
+    },
+    {
+     "title": "Sunlite Motel",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_scarface/hotel.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 1,
+     "start": 5.24,
+     "end": 6.88
+    },
+    {
+     "title": "Juste après midi",
+     "card": {
+      "type": "stat",
+      "icon": "🕛",
+      "label": "Après midi (heure du jeu)",
+      "sub": "Pas avant"
+     },
+     "chapter": 1,
+     "start": 6.88,
+     "end": 9.02
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "La scène",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 9.02,
+     "end": 9.68
+    },
+    {
+     "title": "L'escalier du café",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_scarface/cafe.jpg",
+      "focus": "40% 50%"
+     },
+     "chapter": 2,
+     "start": 9.68,
+     "end": 11.9
+    },
+    {
+     "title": "La porte fermée",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_scarface/door.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 2,
+     "start": 11.9,
+     "end": 13.92
+    },
+    {
+     "title": "Le tour du motel",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_scarface/walkway.jpg",
+      "focus": "45% 50%"
+     },
+     "chapter": 2,
+     "start": 13.92,
+     "end": 16.74
+    },
+    {
+     "title": "La voiture rouge",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_scarface/redcar.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 2,
+     "start": 16.74,
+     "end": 19.24
+    },
+    {
+     "title": "Hector !",
+     "card": {
+      "type": "stat",
+      "icon": "🎬",
+      "label": "Comme dans le film",
+      "sub": "Scarface, 1983"
+     },
+     "chapter": 2,
+     "start": 19.24,
+     "end": 20.58
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "L'arme est dans la partie 3"
+     },
+     "chapter": 2,
+     "start": 20.58,
+     "end": 21.46
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "L'arme",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 21.46,
+     "end": 23.83
+    },
+    {
+     "title": "La porte est ouverte",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_scarface/pickup.jpg",
+      "focus": "55% 50%"
+     },
+     "chapter": 3,
+     "start": 23.83,
+     "end": 26.37
+    },
+    {
+     "title": "Little Friend W-10",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_scarface/gun.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 3,
+     "start": 26.37,
+     "end": 28.71
+    },
+    {
+     "title": "La salle de bain…",
+     "card": {
+      "type": "stat",
+      "icon": "🪚",
+      "label": "La salle de bain",
+      "sub": "Cœurs sensibles s'abstenir"
+     },
+     "chapter": 3,
+     "start": 28.71,
+     "end": 30.913
+    },
+    {
+     "chapter": 0,
+     "title": "Dis bonjour à mon…",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_scarface/jason.jpg",
+      "focus": "55% 50%"
+     },
+     "start": 30.913,
+     "end": 32.847
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/scarface/bg0.mp4",
+     "from": 0.0,
+     "to": 32.847
+    }
+   ],
+   "voice": "neon/scarface/voice.wav",
+   "captions": "neon/scarface/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 32.847,
+   "thumb": {
+    "style": "postcard",
+    "image": "neon/ext_scarface/hotel.jpg",
+    "focus": "50% 50%",
+    "kicker": "GTA 6 · Souvenir d'Ocean Beach",
+    "stamp": "LEONIDA",
+    "italic": [
+     1
+    ],
+    "lines": [
+     {
+      "text": "Scarface",
+      "size": 150
+     },
+     {
+      "text": "au Sunlite Motel",
+      "color": "primary",
+      "size": 110
+     },
+     {
+      "text": "dans GTA 6.",
+      "size": 130
+     }
+    ]
+   },
+   "music": "neon/scarface/music/mystere_01.mp3",
+   "musicVolume": 0.095
+  }
+ },
+ {
+  "id": "neon-blindees1",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Voiture blindée #1",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/shot.jpg",
+      "focus": "55% 50%"
+     },
+     "start": 0.0,
+     "end": 1.5
+    },
+    {
+     "title": "Vitres pare-balles",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/bullets.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 0,
+     "start": 1.5,
+     "end": 2.605
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "Où la trouver",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 2.605,
+     "end": 3.24
+    },
+    {
+     "title": "Devil's Rope Gauntlet",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/gauntlet_front.jpg",
+      "focus": "45% 50%"
+     },
+     "chapter": 1,
+     "start": 3.24,
+     "end": 6.52
+    },
+    {
+     "title": "Hog Stars Garage",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/hogmap.jpg",
+      "focus": "60% 50%"
+     },
+     "chapter": 1,
+     "start": 6.52,
+     "end": 7.24
+    },
+    {
+     "title": "Gang The Final Chapter",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/gauntlet.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 1,
+     "start": 7.24,
+     "end": 8.6
+    },
+    {
+     "title": "Dispo très tôt",
+     "card": {
+      "type": "stat",
+      "icon": "✅",
+      "label": "Très tôt dans l'histoire",
+      "sub": "Pas besoin d'avancer loin"
+     },
+     "chapter": 1,
+     "start": 8.6,
+     "end": 10.62
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Comment entrer",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 10.62,
+     "end": 11.66
+    },
+    {
+     "title": "Par la verrière",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/garage.jpg",
+      "focus": "45% 50%"
+     },
+     "chapter": 2,
+     "start": 11.66,
+     "end": 14.74
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "La partie 3 : ce qui n'est pas blindé"
+     },
+     "chapter": 2,
+     "start": 14.74,
+     "end": 17.293
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "La garder",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 17.293,
+     "end": 17.94
+    },
+    {
+     "title": "8 500 $",
+     "card": {
+      "type": "stat",
+      "icon": "🧾",
+      "label": "Pay 'n' Spray : 8 500 $",
+      "sub": "Pour l'enregistrer"
+     },
+     "chapter": 3,
+     "start": 17.94,
+     "end": 20.22
+    },
+    {
+     "title": "Les pneus éclatent",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/bullets2.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 3,
+     "start": 20.22,
+     "end": 23.36
+    },
+    {
+     "chapter": 0,
+     "title": "Partie 2 →",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/windsor.jpg",
+      "focus": "60% 50%"
+     },
+     "start": 23.36,
+     "end": 25.743
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/blindees1/bg0.mp4",
+     "from": 0.0,
+     "to": 25.743
+    }
+   ],
+   "voice": "neon/blindees1/voice.wav",
+   "captions": "neon/blindees1/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 25.743,
+   "thumb": {
+    "style": "gps",
+    "image": "neon/ext_blindees/bullets.jpg",
+    "focus": "40% 50%",
+    "kicker": "GTA 6 · PARTIE 1",
+    "lines": [
+     {
+      "text": "Voiture",
+      "size": 160
+     },
+     {
+      "text": "blindée #1",
+      "color": "primary",
+      "size": 160
+     },
+     {
+      "text": "dans GTA 6",
+      "size": 140
+     }
+    ],
+    "pin": {
+     "x": 600,
+     "y": 430,
+     "label": "Ambrosia"
+    },
+    "notif": {
+     "app": "Pay 'n' Spray",
+     "text": "Véhicule enregistré : 8 500 $",
+     "top": 720
+    }
+   },
+   "music": "neon/blindees1/music/energie_01.mp3",
+   "musicVolume": 0.07
+  }
+ },
+ {
+  "id": "neon-blindees2",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Voiture blindée #2",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/windsor.jpg",
+      "focus": "60% 50%"
+     },
+     "start": 0.0,
+     "end": 1.7
+    },
+    {
+     "title": "22 150 $",
+     "card": {
+      "type": "stat",
+      "icon": "💰",
+      "label": "Valeur : 22 150 $",
+      "sub": "Et blindé"
+     },
+     "chapter": 0,
+     "start": 1.7,
+     "end": 3.055
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "Où le trouver",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 3.055,
+     "end": 3.74
+    },
+    {
+     "title": "Stockyard, Vice City",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/windsor_map.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 1,
+     "start": 3.74,
+     "end": 6.7
+    },
+    {
+     "title": "Studio Sound4Sound",
+     "card": {
+      "type": "stat",
+      "icon": "🎬",
+      "label": "Studio Sound4Sound",
+      "sub": "La planque du gang San4San"
+     },
+     "chapter": 1,
+     "start": 6.7,
+     "end": 7.92
+    },
+    {
+     "title": "Sur le plateau",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/windsor_set.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 1,
+     "start": 7.92,
+     "end": 10.453
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Le piège",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 10.453,
+     "end": 11.2
+    },
+    {
+     "title": "Toit ouvert = danger",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/windsor.jpg",
+      "focus": "60% 50%"
+     },
+     "chapter": 2,
+     "start": 11.2,
+     "end": 13.16
+    },
+    {
+     "title": "Ferme le toit",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/roof.jpg",
+      "focus": "70% 50%"
+     },
+     "chapter": 2,
+     "start": 13.16,
+     "end": 15.6
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "La partie 3 t'évite de la perdre"
+     },
+     "chapter": 2,
+     "start": 15.6,
+     "end": 18.187
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "La garder",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 18.187,
+     "end": 18.88
+    },
+    {
+     "title": "9 500 $",
+     "card": {
+      "type": "stat",
+      "icon": "🧾",
+      "label": "Pay 'n' Spray : 9 500 $",
+      "sub": "Pour l'enregistrer"
+     },
+     "chapter": 3,
+     "start": 18.88,
+     "end": 21.22
+    },
+    {
+     "chapter": 0,
+     "title": "← Partie 1",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/gauntlet_front.jpg",
+      "focus": "45% 50%"
+     },
+     "start": 21.22,
+     "end": 23.198
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/blindees2/bg0.mp4",
+     "from": 0.0,
+     "to": 23.198
+    }
+   ],
+   "voice": "neon/blindees2/voice.wav",
+   "captions": "neon/blindees2/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 23.198,
+   "thumb": {
+    "style": "mission",
+    "image": "neon/ext_blindees/windsor.jpg",
+    "focus": "60% 50%",
+    "kicker": "GTA 6 · PARTIE 2",
+    "stars": 3,
+    "lines": [
+     {
+      "text": "Voiture",
+      "size": 160
+     },
+     {
+      "text": "blindée #2",
+      "color": "primary",
+      "size": 160
+     },
+     {
+      "text": "dans GTA 6",
+      "size": 140
+     }
+    ],
+    "objective": "Ferme *le toit*."
+   },
+   "music": "neon/blindees2/music/energie_01.mp3",
+   "musicVolume": 0.07
+  }
+ },
+ {
+  "id": "neon-fantome",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "La femme fantôme",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_fantome/full.jpg",
+      "focus": "50% 40%"
+     },
+     "start": 0.0,
+     "end": 2.62
+    },
+    {
+     "title": "Voiture maudite",
+     "card": {
+      "type": "stat",
+      "icon": "👻",
+      "label": "Maudite pour toujours",
+      "sub": "Si elle te trouve"
+     },
+     "chapter": 0,
+     "start": 2.62,
+     "end": 3.615
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "Où et quand",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 3.615,
+     "end": 4.44
+    },
+    {
+     "title": "Comté de Lummox",
+     "card": {
+      "type": "checklist",
+      "title": "LES CONDITIONS",
+      "items": [
+       {
+        "label": "Tout au nord : comté de Lummox",
+        "state": "done"
+       },
+       {
+        "label": "Petites routes de campagne",
+        "state": "done"
+       },
+       {
+        "label": "Entre 1 h et 4 h du matin",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 1,
+     "start": 4.44,
+     "end": 7.68
+    },
+    {
+     "title": "Sois seul",
+     "card": {
+      "type": "stat",
+      "icon": "🚫",
+      "label": "Pas de partenaire",
+      "sub": "Sinon elle ne vient pas"
+     },
+     "chapter": 1,
+     "start": 7.68,
+     "end": 9.807
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "La rencontre",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 9.807,
+     "end": 10.66
+    },
+    {
+     "title": "Brouillard vert",
+     "card": {
+      "type": "stat",
+      "icon": "🌫️",
+      "label": "Brouillard vert",
+      "sub": "Puis ta voiture cale"
+     },
+     "chapter": 2,
+     "start": 10.66,
+     "end": 13.86
+    },
+    {
+     "title": "Elle rampe vers toi",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_fantome/hands.jpg",
+      "focus": "40% 50%"
+     },
+     "chapter": 2,
+     "start": 13.86,
+     "end": 15.06
+    },
+    {
+     "title": "Sur le pare-brise",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_fantome/face.jpg",
+      "focus": "50% 40%"
+     },
+     "chapter": 2,
+     "start": 15.06,
+     "end": 16.88
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "La partie 3 : ce qu'elle fait à ta voiture"
+     },
+     "chapter": 2,
+     "start": 16.88,
+     "end": 20.6
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "La malédiction",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 20.6,
+     "end": 21.56
+    },
+    {
+     "title": "Des pleurs à la radio",
+     "card": {
+      "type": "stat",
+      "icon": "📻",
+      "label": "Ses pleurs dans ta radio",
+      "sub": "Appelle-la, et écoute"
+     },
+     "chapter": 3,
+     "start": 21.56,
+     "end": 23.18
+    },
+    {
+     "title": "Hantée pour de bon",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_fantome/hair.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 3,
+     "start": 23.18,
+     "end": 26.773
+    },
+    {
+     "title": "S'en débarrasser",
+     "card": {
+      "type": "checklist",
+      "title": "LA SEULE SOLUTION",
+      "items": [
+       {
+        "label": "Vendre la voiture",
+        "state": "done"
+       },
+       {
+        "label": "Ou la détruire",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 3,
+     "start": 26.773,
+     "end": 29.34
+    },
+    {
+     "chapter": 0,
+     "title": "Elle attend toujours…",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_fantome/full.jpg",
+      "focus": "50% 40%"
+     },
+     "start": 29.34,
+     "end": 31.052
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/fantome/bg0.mp4",
+     "from": 0.0,
+     "to": 31.052
+    }
+   ],
+   "voice": "neon/fantome/voice.wav",
+   "captions": "neon/fantome/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 31.052,
+   "thumb": {
+    "style": "gps",
+    "image": "neon/ext_fantome/thumb.jpg",
+    "focus": "50% 30%",
+    "kicker": "GTA 6 · LUMMOX · 3 H DU MATIN",
+    "lines": [
+     {
+      "text": "La femme",
+      "size": 160
+     },
+     {
+      "text": "fantôme",
+      "color": "primary",
+      "size": 170
+     },
+     {
+      "text": "de GTA 6",
+      "size": 140
+     }
+    ],
+    "pin": {
+     "x": 780,
+     "y": 470,
+     "label": "Lummox"
+    },
+    "notif": {
+     "app": "Radio",
+     "text": "… des pleurs sur toutes les stations",
+     "top": 320
+    }
+   },
+   "music": "neon/fantome/music/mystere_01.mp3",
+   "musicVolume": 0.095
+  }
  }
 ]

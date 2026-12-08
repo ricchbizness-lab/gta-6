@@ -1,0 +1,271 @@
+{
+ "lang": "fr",
+ "target_wpm": 290,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "wide",
+ "tail": 0.25,
+ "music": "projects/_music/mystere_01.mp3",
+ "music_volume": 0.095,
+ "voice_text": "Une femme fantôme hante les routes de GTA six, et si elle te trouve, ta voiture est maudite pour toujours. Un, où et quand. Tout au nord, dans le comté de Lummox, sur les petites routes, entre une heure et quatre heures du matin. Et sois seul : avec ton partenaire, elle ne vient pas. Deux, la rencontre. Roule doucement. Un brouillard vert tombe, ta voiture cale, et une femme aux longs cheveux noirs rampe vers toi. Elle colle son visage au pare-brise, et elle disparaît. Enregistre la vidéo : la partie trois, c'est ce qu'elle fait à ta voiture. Trois, la malédiction. Sors et appelle-la : ses pleurs passent dans ta radio. Ta voiture est hantée pour de bon. La nuit, elle surgit du coffre, ou sur le siège passager. Le seul moyen de t'en débarrasser : vendre ou détruire la voiture. Et elle attend toujours, quelque part sur...",
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "fantomante",
+   "fantôme hante"
+  ],
+  [
+   "1. Où et quand ?",
+   "Un, où et quand."
+  ],
+  [
+   "2. La rencontre ?",
+   "Deux, la rencontre."
+  ],
+  [
+   "3. La malédiction.",
+   "Trois, la malédiction."
+  ],
+  [
+   "Lumox",
+   "Lummox"
+  ],
+  [
+   "1h et 4h",
+   "1 h et 4 h"
+  ],
+  [
+   "vertombe",
+   "vert tombe"
+  ],
+  [
+   "au long cheveux noir",
+   "aux longs cheveux noirs"
+  ],
+  [
+   "passager,",
+   "passager."
+  ],
+  [
+   "le seul moyen",
+   "Le seul moyen"
+  ],
+  [
+   "débarrasser,",
+   "débarrasser :"
+  ],
+  [
+   "quelque part sûr.",
+   "quelque part sur…"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "projects/fantome/img/full.jpg"
+  }
+ ],
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "La femme fantôme",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_fantome/full.jpg",
+    "focus": "50% 40%"
+   }
+  },
+  {
+   "anchor": "maudite",
+   "title": "Voiture maudite",
+   "card": {
+    "type": "stat",
+    "icon": "👻",
+    "label": "Maudite pour toujours",
+    "sub": "Si elle te trouve"
+   }
+  },
+  {
+   "anchor": "où et",
+   "chapter": 1,
+   "flash": true,
+   "title": "Où et quand",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "nord",
+   "title": "Comté de Lummox",
+   "card": {
+    "type": "checklist",
+    "title": "LES CONDITIONS",
+    "items": [
+     {
+      "label": "Tout au nord : comté de Lummox",
+      "state": "done"
+     },
+     {
+      "label": "Petites routes de campagne",
+      "state": "done"
+     },
+     {
+      "label": "Entre 1 h et 4 h du matin",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "seul",
+   "title": "Sois seul",
+   "card": {
+    "type": "stat",
+    "icon": "🚫",
+    "label": "Pas de partenaire",
+    "sub": "Sinon elle ne vient pas"
+   }
+  },
+  {
+   "anchor": "la rencontre",
+   "chapter": 2,
+   "flash": true,
+   "title": "La rencontre",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "roule",
+   "title": "Brouillard vert",
+   "card": {
+    "type": "stat",
+    "icon": "🌫️",
+    "label": "Brouillard vert",
+    "sub": "Puis ta voiture cale"
+   }
+  },
+  {
+   "anchor": "rampe",
+   "title": "Elle rampe vers toi",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_fantome/hands.jpg",
+    "focus": "40% 50%"
+   }
+  },
+  {
+   "anchor": "visage",
+   "title": "Sur le pare-brise",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_fantome/face.jpg",
+    "focus": "50% 40%"
+   }
+  },
+  {
+   "anchor": "enregistre la",
+   "title": "Enregistre la vidéo !",
+   "card": {
+    "type": "stat",
+    "icon": "📌",
+    "label": "Enregistre la vidéo",
+    "sub": "La partie 3 : ce qu'elle fait à ta voiture"
+   }
+  },
+  {
+   "anchor": "sors",
+   "chapter": 3,
+   "flash": true,
+   "title": "La malédiction",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "pleurs",
+   "title": "Des pleurs à la radio",
+   "card": {
+    "type": "stat",
+    "icon": "📻",
+    "label": "Ses pleurs dans ta radio",
+    "sub": "Appelle-la, et écoute"
+   }
+  },
+  {
+   "anchor": "hantée",
+   "title": "Hantée pour de bon",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_fantome/hair.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "seul moyen",
+   "title": "S'en débarrasser",
+   "card": {
+    "type": "checklist",
+    "title": "LA SEULE SOLUTION",
+    "items": [
+     {
+      "label": "Vendre la voiture",
+      "state": "done"
+     },
+     {
+      "label": "Ou la détruire",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "attend",
+   "chapter": 0,
+   "title": "Elle attend toujours…",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_fantome/full.jpg",
+    "focus": "50% 40%"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "gps",
+  "image": "neon/ext_fantome/thumb.jpg",
+  "focus": "50% 30%",
+  "kicker": "GTA 6 · LUMMOX · 3 H DU MATIN",
+  "lines": [
+   {
+    "text": "La femme",
+    "size": 160
+   },
+   {
+    "text": "fantôme",
+    "color": "primary",
+    "size": 170
+   },
+   {
+    "text": "de GTA 6",
+    "size": 140
+   }
+  ],
+  "pin": {
+   "x": 780,
+   "y": 470,
+   "label": "Lummox"
+  },
+  "notif": {
+   "app": "Radio",
+   "text": "… des pleurs sur toutes les stations",
+   "top": 320
+  }
+ }
+}

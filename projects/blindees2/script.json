@@ -1,0 +1,214 @@
+{
+ "lang": "fr",
+ "target_wpm": 290,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "wide",
+ "tail": 0.25,
+ "music": "projects/_music/energie_01.mp3",
+ "music_volume": 0.07,
+ "voice_text": "Ce S U V doré de GTA six est blindé, et il vaut plus de vingt-deux mille dollars. Un, où le trouver. La Bourbon Windsor est à Vice City, dans le studio Sound4Sound, à Stockyard : la planque du gang San4San. Entre dans le studio : elle t'attend sur un plateau de tournage. Deux, le piège. C'est une décapotable : toit ouvert, tu prends les balles. Maintiens gauche sur la croix, va dans Véhicule, et ferme le toit. Enregistre la vidéo : la partie trois t'évite de perdre ta voiture. Trois, la garder. Fais-la enregistrer au Pay 'n' Spray pour neuf mille cinq cents dollars. Et si t'as raté la première voiture blindée, elle est dans la partie un.",
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "1. Où le trouver ?",
+   "Un, où le trouver."
+  ],
+  [
+   "2. Le piège ?",
+   "Deux, le piège."
+  ],
+  [
+   "3. La garder.",
+   "Trois, la garder."
+  ],
+  [
+   "Sand 4 Sand",
+   "Sound4Sound"
+  ],
+  [
+   "Gang 100 400.",
+   "gang San4San."
+  ],
+  [
+   "toi ouvert",
+   "toit ouvert"
+  ],
+  [
+   "véhicule",
+   "Véhicule"
+  ],
+  [
+   "Pay and Spray",
+   "Pay 'n' Spray"
+  ],
+  [
+   "Stockard. La planque",
+   "Stockyard, la planque"
+  ],
+  [
+   "Stockard",
+   "Stockyard"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "projects/blindees/img/windsor.jpg"
+  }
+ ],
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "Voiture blindée #2",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/windsor.jpg",
+    "focus": "60% 50%"
+   }
+  },
+  {
+   "anchor": "vaut",
+   "title": "22 150 $",
+   "card": {
+    "type": "stat",
+    "icon": "💰",
+    "label": "Valeur : 22 150 $",
+    "sub": "Et blindé"
+   }
+  },
+  {
+   "anchor": "où le",
+   "chapter": 1,
+   "flash": true,
+   "title": "Où le trouver",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "bourbon",
+   "title": "Stockyard, Vice City",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/windsor_map.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "planque",
+   "title": "Studio Sound4Sound",
+   "card": {
+    "type": "stat",
+    "icon": "🎬",
+    "label": "Studio Sound4Sound",
+    "sub": "La planque du gang San4San"
+   }
+  },
+  {
+   "anchor": "entre",
+   "title": "Sur le plateau",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/windsor_set.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "le piège",
+   "chapter": 2,
+   "flash": true,
+   "title": "Le piège",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "décapotable",
+   "title": "Toit ouvert = danger",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/windsor.jpg",
+    "focus": "60% 50%"
+   }
+  },
+  {
+   "anchor": "maintiens",
+   "title": "Ferme le toit",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/roof.jpg",
+    "focus": "70% 50%"
+   }
+  },
+  {
+   "anchor": "enregistre la",
+   "title": "Enregistre la vidéo !",
+   "card": {
+    "type": "stat",
+    "icon": "📌",
+    "label": "Enregistre la vidéo",
+    "sub": "La partie 3 t'évite de la perdre"
+   }
+  },
+  {
+   "anchor": "la garder",
+   "chapter": 3,
+   "flash": true,
+   "title": "La garder",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "fais-la",
+   "title": "9 500 $",
+   "card": {
+    "type": "stat",
+    "icon": "🧾",
+    "label": "Pay 'n' Spray : 9 500 $",
+    "sub": "Pour l'enregistrer"
+   }
+  },
+  {
+   "anchor": "raté",
+   "chapter": 0,
+   "title": "← Partie 1",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/gauntlet_front.jpg",
+    "focus": "45% 50%"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "mission",
+  "image": "neon/ext_blindees/windsor.jpg",
+  "focus": "60% 50%",
+  "kicker": "GTA 6 · PARTIE 2",
+  "stars": 3,
+  "lines": [
+   {
+    "text": "Voiture",
+    "size": 160
+   },
+   {
+    "text": "blindée #2",
+    "color": "primary",
+    "size": 160
+   },
+   {
+    "text": "dans GTA 6",
+    "size": 140
+   }
+  ],
+  "objective": "Ferme *le toit*."
+ }
+}

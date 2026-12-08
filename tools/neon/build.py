@@ -34,7 +34,43 @@ def transcribe(audio, out, lang, model="small"):
     run([sys.executable, "-I", ROOT / "clip_pipeline.py", "transcribe", audio, "--out", out,
          "--model", model, "--lang", lang, "--device", "cpu", "--compute", "int8"])
     segs = json.loads((out / "transcript.json").read_text())
-    return [w for s in segs for w in s["words"] if w["w"]]
+    words = [w for s in segs for w in s["words"] if w["w"]]
+    # Whisper perd parfois un passage entier a la frontiere de ses fenetres de 30 s : tout trou > 2,5 s
+    # entre deux mots (la voix off n'a pas de vrais silences aussi longs) est retranscrit seul puis reinsere.
+    total = duration(audio)
+    for w in words:  # un mot "etire" sur plusieurs secondes cache souvent le trou : on le raccourcit
+        if w["end"] - w["start"] > 1.5:
+            w["end"] = round(w["start"] + 0.35, 3)
+    bounds =[0.0] + [x for w in words for x in (w["start"], w["end"])] + [total]
+    holes = [(bounds[i], bounds[i + 1]) for i in range(0, len(bounds) - 1, 2) if bounds[i + 1] - bounds[i] > 2.5]
+    for k, (a, b) in enumerate(holes):
+        a0 = max(0.0, a - 1.0)  # un peu de contexte avant le trou aide whisper
+        clip = out / f"hole{k}.wav"
+        run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-ss", f"{a0:.3f}", "-to", f"{b + 0.05:.3f}", "-i", audio, clip])
+        sub = out / f"hole{k}"
+        run([sys.executable, "-I", ROOT / "clip_pipeline.py", "transcribe", clip, "--out", sub,
+             "--model", model, "--lang", lang, "--device", "cpu", "--compute", "int8"])
+        extra = [dict(w, start=round(w["start"] + a0, 3), end=round(w["end"] + a0, 3))
+                 for s in json.loads((sub / "transcript.json").read_text()) for w in s["words"] if w["w"]]
+        # On garde ce qui tombe dans le trou, en retirant les mots deja presents juste avant / juste apres
+        # (le contexte ajoute fait souvent re-entendre le dernier mot connu).
+        norm = lambda t: re.sub(r"[^\w]", "", t.lower())
+        before = [norm(w["w"]) for w in words if w["end"] <= a + 0.01][-3:]
+        after = [norm(w["w"]) for w in words if w["start"] >= b - 0.01][:2]
+        extra = [w for w in extra if w["end"] > a - 0.3 and w["start"] < b - 0.05]
+        prev = a - 0.02
+        for w in extra:  # ordre strictement croissant et jamais avant le trou, sinon les sous-titres se melangent
+            if w["start"] <= prev:
+                w["start"] = round(prev + 0.02, 3); w["end"] = max(w["end"], round(w["start"] + 0.08, 3))
+            prev = w["start"]
+        while extra and norm(extra[0]["w"]) in before:
+            extra.pop(0)
+        while extra and norm(extra[-1]["w"]) in after:
+            extra.pop()
+        if extra:
+            print(f"trou {a:.1f}-{b:.1f}s retranscrit : {' '.join(w['w'] for w in extra)[:80]}")
+            words += extra
+    return sorted(words, key=lambda w: w["start"])
 
 
 def shorten_pauses(path, max_pause, keep=0.2, thresh_db=-45.0):

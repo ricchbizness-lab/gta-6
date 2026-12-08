@@ -1,0 +1,267 @@
+{
+ "lang": "fr",
+ "target_wpm": 290,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "wide",
+ "tail": 0.25,
+ "music": "projects/_music/synthwave_01.mp3",
+ "music_volume": 0.08,
+ "voice_text": "Les deux voitures de Dom Toretto sont cachées dans GTA six, et tu peux garder les deux. Un, la Charger. Monte tout au nord, à Grayson. Derrière la maison en bois de Sid Thompson, il y a une vieille Gauntlet rouillée avec un énorme compresseur sur le capot. Pas besoin d'outil : monte et pars. Deux, la Chevelle. Direction Capri, côté ouest : une villa avec une supercar dans l'allée. Force la porte du garage : une Vamos rouge et noire, la Chevelle de Dom à la fin du premier film. Ouvre-la avec le Slim Jim, ou casse la vitre. Enregistre la vidéo : sans la partie trois, tu les perds. Trois, les garder. Enregistre-les chez Moses ou au Pay 'n' Spray. Et repeins la Gauntlet en noir : là, c'est vraiment la voiture de Dom. Parce qu'ici, c'est une histoire de...",
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "1. La charger.",
+   "Un, la Charger."
+  ],
+  [
+   "2. La chevelle.",
+   "Deux, la Chevelle."
+  ],
+  [
+   "3. Les garder.",
+   "Trois, les garder."
+  ],
+  [
+   "Mont tout",
+   "Monte tout"
+  ],
+  [
+   "gantelette",
+   "Gauntlet"
+  ],
+  [
+   "chevelle",
+   "Chevelle"
+  ],
+  [
+   "vamos",
+   "Vamos"
+  ],
+  [
+   "rouge et noir,",
+   "rouge et noire,"
+  ],
+  [
+   "côté Ouest,",
+   "côté ouest :"
+  ],
+  [
+   "Enregistre les",
+   "Enregistre-les"
+  ],
+  [
+   "PN Spray.",
+   "Pay 'n' Spray."
+  ],
+  [
+   "histoire de...",
+   "histoire de…"
+  ],
+  [
+   "repeint la",
+   "repeins la"
+  ],
+  [
+   "dôme.",
+   "Dom."
+  ],
+  [
+   "d'outils, montez pas.",
+   "d'outil, monte et pars."
+  ],
+  [
+   "Chevelle Direction",
+   "Chevelle. Direction"
+  ],
+  [
+   "et repeins",
+   "Et repeins"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "projects/dom/img/vamos.jpg"
+  }
+ ],
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "Les voitures de Dom",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_dom/vamos.jpg",
+    "focus": "60% 50%"
+   }
+  },
+  {
+   "anchor": "garder les",
+   "title": "Les deux !",
+   "card": {
+    "type": "checklist",
+    "title": "FAST & FURIOUS",
+    "items": [
+     {
+      "label": "La Charger (Gauntlet)",
+      "state": "done"
+     },
+     {
+      "label": "La Chevelle (Vamos)",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "la charger",
+   "chapter": 1,
+   "flash": true,
+   "title": "La Charger",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "au nord",
+   "title": "Grayson",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_dom/map.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "derrière",
+   "title": "La Gauntlet rouillée",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_dom/rusty.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "besoin",
+   "title": "Monte et pars",
+   "card": {
+    "type": "stat",
+    "icon": "🔑",
+    "label": "Pas besoin d'outil",
+    "sub": "Elle est ouverte"
+   }
+  },
+  {
+   "anchor": "la chevelle",
+   "chapter": 2,
+   "flash": true,
+   "title": "La Chevelle",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "direction",
+   "title": "Capri, côté ouest",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_dom/villa.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "force",
+   "title": "Dans le garage",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_dom/vamos.jpg",
+    "focus": "60% 50%"
+   }
+  },
+  {
+   "anchor": "ouvre-la",
+   "title": "Slim Jim",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_dom/steal.jpg",
+    "focus": "40% 50%"
+   }
+  },
+  {
+   "anchor": "enregistre la",
+   "title": "Enregistre la vidéo !",
+   "card": {
+    "type": "stat",
+    "icon": "📌",
+    "label": "Enregistre la vidéo",
+    "sub": "Sans la partie 3, tu les perds"
+   }
+  },
+  {
+   "anchor": "les garder",
+   "chapter": 3,
+   "flash": true,
+   "title": "Les garder",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "enregistre-les",
+   "title": "Moses ou Pay 'n' Spray",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_dom/register.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "noir",
+   "title": "En noir !",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_dom/black.jpg",
+    "focus": "40% 50%"
+   }
+  },
+  {
+   "anchor": "histoire",
+   "chapter": 0,
+   "title": "Une histoire de…",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_dom/vamos.jpg",
+    "focus": "60% 50%"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "mission",
+  "image": "neon/ext_dom/vamos.jpg",
+  "focus": "60% 50%",
+  "kicker": "GTA 6 · FAST & FURIOUS",
+  "stars": 2,
+  "lines": [
+   {
+    "text": "Les 2 voitures",
+    "size": 140
+   },
+   {
+    "text": "de Dom",
+    "color": "primary",
+    "size": 180
+   },
+   {
+    "text": "dans GTA 6",
+    "size": 140
+   }
+  ],
+  "objective": "Récupère *les deux*."
+ }
+}

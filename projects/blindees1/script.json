@@ -1,0 +1,230 @@
+{
+ "lang": "fr",
+ "target_wpm": 290,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "wide",
+ "tail": 0.25,
+ "music": "projects/_music/energie_01.mp3",
+ "music_volume": 0.07,
+ "voice_text": "Cette voiture de GTA six est blindée : les balles rebondissent sur ses vitres. Un, où la trouver. La Devil's Rope Gauntlet est cachée dans le Hog Stars Garage, à Ambrosia, juste derrière le Big Joe's Car Wash. C'est la planque du gang The Final Chapter. Et bonne nouvelle : elle est dispo très tôt dans l'histoire. Deux, comment entrer. Monte sur le toit et passe par la verrière : tu tombes direct dans le garage, à côté de la voiture. Enregistre la vidéo : la partie trois te dit ce qui n'est pas blindé. Trois, la garder. Fais-la enregistrer au Pay 'n' Spray pour huit mille cinq cents dollars. Mais attention : seules les vitres sont blindées. Les pneus, eux, éclatent. La deuxième voiture blindée, encore plus classe, est dans la partie deux.",
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "1. Où la trouver ?",
+   "Un, où la trouver."
+  ],
+  [
+   "2. Comment entrer ?",
+   "Deux, comment entrer."
+  ],
+  [
+   "3. La garder.",
+   "Trois, la garder."
+  ],
+  [
+   "Rogue",
+   "Rope"
+  ],
+  [
+   "Hawkstar's",
+   "Hog Stars"
+  ],
+  [
+   "Gang",
+   "gang"
+  ],
+  [
+   "Pay and Spray",
+   "Pay 'n' Spray"
+  ],
+  [
+   "pour 1 500 $.",
+   "pour 8 500 $."
+  ],
+  [
+   "seuls les vitres",
+   "seules les vitres"
+  ],
+  [
+   "Les pneus E éclatent.",
+   "Les pneus, eux, éclatent."
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "projects/blindees/img/shot.jpg"
+  }
+ ],
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "Voiture blindée #1",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/shot.jpg",
+    "focus": "55% 50%"
+   }
+  },
+  {
+   "anchor": "rebondissent",
+   "title": "Vitres pare-balles",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/bullets.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "où la",
+   "chapter": 1,
+   "flash": true,
+   "title": "Où la trouver",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "devil",
+   "title": "Devil's Rope Gauntlet",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/gauntlet_front.jpg",
+    "focus": "45% 50%"
+   }
+  },
+  {
+   "anchor": "car wash",
+   "title": "Hog Stars Garage",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/hogmap.jpg",
+    "focus": "60% 50%"
+   }
+  },
+  {
+   "anchor": "planque",
+   "title": "Gang The Final Chapter",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/gauntlet.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "bonne nouvelle",
+   "title": "Dispo très tôt",
+   "card": {
+    "type": "stat",
+    "icon": "✅",
+    "label": "Très tôt dans l'histoire",
+    "sub": "Pas besoin d'avancer loin"
+   }
+  },
+  {
+   "anchor": "comment",
+   "chapter": 2,
+   "flash": true,
+   "title": "Comment entrer",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "toit",
+   "title": "Par la verrière",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/garage.jpg",
+    "focus": "45% 50%"
+   }
+  },
+  {
+   "anchor": "enregistre la",
+   "title": "Enregistre la vidéo !",
+   "card": {
+    "type": "stat",
+    "icon": "📌",
+    "label": "Enregistre la vidéo",
+    "sub": "La partie 3 : ce qui n'est pas blindé"
+   }
+  },
+  {
+   "anchor": "la garder",
+   "chapter": 3,
+   "flash": true,
+   "title": "La garder",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "fais-la",
+   "title": "8 500 $",
+   "card": {
+    "type": "stat",
+    "icon": "🧾",
+    "label": "Pay 'n' Spray : 8 500 $",
+    "sub": "Pour l'enregistrer"
+   }
+  },
+  {
+   "anchor": "attention",
+   "title": "Les pneus éclatent",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/bullets2.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "deuxième",
+   "chapter": 0,
+   "title": "Partie 2 →",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/windsor.jpg",
+    "focus": "60% 50%"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "gps",
+  "image": "neon/ext_blindees/bullets.jpg",
+  "focus": "40% 50%",
+  "kicker": "GTA 6 · PARTIE 1",
+  "lines": [
+   {
+    "text": "Voiture",
+    "size": 160
+   },
+   {
+    "text": "blindée #1",
+    "color": "primary",
+    "size": 160
+   },
+   {
+    "text": "dans GTA 6",
+    "size": 140
+   }
+  ],
+  "pin": {
+   "x": 600,
+   "y": 430,
+   "label": "Ambrosia"
+  },
+  "notif": {
+   "app": "Pay 'n' Spray",
+   "text": "Véhicule enregistré : 8 500 $",
+   "top": 720
+  }
+ }
+}

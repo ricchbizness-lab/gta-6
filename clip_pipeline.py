@@ -112,7 +112,8 @@ def cmd_transcribe(a):
     model = WhisperModel(a.model, device=a.device, compute_type=a.compute)
     segments, info = model.transcribe(
         decode_audio_ffmpeg(audio), language=a.lang,
-        word_timestamps=True, vad_filter=True
+        word_timestamps=True, vad_filter=True,
+        condition_on_previous_text=False  # evite les passages sautes (boucles/oublis de whisper)
     )
     print(f"Langue : {info.language} (p={info.language_probability:.2f}), durée {hms(info.duration)}", flush=True)
 
