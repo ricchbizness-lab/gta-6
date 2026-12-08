@@ -7,30 +7,26 @@
  "tail": 0.25,
  "music": "projects/_music/energie_01.mp3",
  "music_volume": 0.07,
- "voice_text": "Cette voiture de GTA six est blindée : les balles rebondissent sur ses vitres. Un, où la trouver. La Devil's Rope Gauntlet est cachée dans le Hog Stars Garage, à Ambrosia, juste derrière le Big Joe's Car Wash. C'est la planque du gang The Final Chapter. Et bonne nouvelle : elle est dispo très tôt dans l'histoire. Deux, comment entrer. Monte sur le toit et passe par la verrière : tu tombes direct dans le garage, à côté de la voiture. Enregistre la vidéo : la partie trois te dit ce qui n'est pas blindé. Trois, la garder. Fais-la enregistrer au Pay 'n' Spray pour huit mille cinq cents dollars. Mais attention : seules les vitres sont blindées. Les pneus, eux, éclatent. La deuxième voiture blindée, encore plus classe, est dans la partie deux.",
+ "voice_text": "Cette voiture de GTA six se prend des balles... et elle s'en fiche complètement. Un, où la trouver. La Devil's Rope Gauntlet dort dans le Hog Stars Garage, à Ambrosia, derrière le Big Joe's Car Wash. C'est la planque du gang The Final Chapter. Bonne nouvelle : elle est dispo très tôt dans l'histoire. Mauvaise nouvelle... pour le gang. Deux, comment entrer. Pas besoin de frapper. Monte sur le toit, passe par la verrière, et tu tombes direct à côté de la voiture. Mission Impossible, version Floride. Enregistre la vidéo : la partie trois te dit ce qui n'est pas blindé. Ça peut te sauver la vie. Trois, la garder. Pay 'n' Spray, huit mille cinq cents dollars, et elle est à toi. Mais attention : seules les vitres sont blindées. Les pneus, eux, éclatent comme des ballons d'anniversaire. La deuxième voiture blindée, encore plus classe, est dans la partie deux.",
  "caption_fixes": [
   [
    "GTA six",
    "GTA 6"
   ],
   [
-   "1. Où la trouver ?",
+   "balles et elle",
+   "balles… et elle"
+  ],
+  [
+   "1. Où l'a trouvé ?",
    "Un, où la trouver."
   ],
   [
-   "2. Comment entrer ?",
-   "Deux, comment entrer."
-  ],
-  [
-   "3. La garder.",
-   "Trois, la garder."
-  ],
-  [
-   "Rogue",
+   "Robe",
    "Rope"
   ],
   [
-   "Hawkstar's",
+   "Hoxtar's",
    "Hog Stars"
   ],
   [
@@ -38,20 +34,32 @@
    "gang"
   ],
   [
-   "Pay and Spray",
-   "Pay 'n' Spray"
+   "Mauvaise nouvelle, pour",
+   "Mauvaise nouvelle… pour"
   ],
   [
-   "pour 1 500 $.",
-   "pour 8 500 $."
+   "2. Comment entrer ?",
+   "Deux, comment entrer."
   ],
   [
-   "seuls les vitres",
-   "seules les vitres"
+   "Monté",
+   "Monte"
   ],
   [
-   "Les pneus E éclatent.",
-   "Les pneus, eux, éclatent."
+   "Mission impossible, version floride.",
+   "Mission Impossible, version Floride."
+  ],
+  [
+   "3. La garder.",
+   "Trois, la garder."
+  ],
+  [
+   "Pay and spray,",
+   "Pay 'n' Spray,"
+  ],
+  [
+   "8500 dollars",
+   "8 500 dollars"
   ]
  ],
  "backgrounds": [
@@ -72,8 +80,8 @@
    }
   },
   {
-   "anchor": "rebondissent",
-   "title": "Vitres pare-balles",
+   "anchor": "fiche",
+   "title": "Même pas mal",
    "card": {
     "type": "image",
     "src": "neon/ext_blindees/bullets.jpg",
@@ -128,6 +136,16 @@
    }
   },
   {
+   "anchor": "mauvaise",
+   "title": "Désolé le gang",
+   "card": {
+    "type": "stat",
+    "icon": "😬",
+    "label": "Mauvaise nouvelle…",
+    "sub": "…pour le gang"
+   }
+  },
+  {
    "anchor": "comment",
    "chapter": 2,
    "flash": true,
@@ -138,12 +156,22 @@
    }
   },
   {
-   "anchor": "toit",
+   "anchor": "monte",
    "title": "Par la verrière",
    "card": {
     "type": "image",
     "src": "neon/ext_blindees/garage.jpg",
     "focus": "45% 50%"
+   }
+  },
+  {
+   "anchor": "mission",
+   "title": "Mission Impossible",
+   "card": {
+    "type": "stat",
+    "icon": "🕶️",
+    "label": "Mission Impossible",
+    "sub": "Version Floride"
    }
   },
   {
@@ -153,7 +181,7 @@
     "type": "stat",
     "icon": "📌",
     "label": "Enregistre la vidéo",
-    "sub": "La partie 3 : ce qui n'est pas blindé"
+    "sub": "La partie 3 : ce qui n'est PAS blindé"
    }
   },
   {
@@ -167,13 +195,13 @@
    }
   },
   {
-   "anchor": "fais-la",
+   "anchor": "pay",
    "title": "8 500 $",
    "card": {
     "type": "stat",
     "icon": "🧾",
     "label": "Pay 'n' Spray : 8 500 $",
-    "sub": "Pour l'enregistrer"
+    "sub": "Et elle est à toi"
    }
   },
   {
@@ -183,6 +211,16 @@
     "type": "image",
     "src": "neon/ext_blindees/bullets2.jpg",
     "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "ballons",
+   "title": "🎈 Pop",
+   "card": {
+    "type": "stat",
+    "icon": "🎈",
+    "label": "Comme des ballons",
+    "sub": "d'anniversaire"
    }
   },
   {
@@ -226,5 +264,6 @@
    "text": "Véhicule enregistré : 8 500 $",
    "top": 720
   }
- }
+ },
+ "max_pause": 0.55
 }
