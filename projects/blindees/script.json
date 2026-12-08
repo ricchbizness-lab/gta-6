@@ -1,0 +1,259 @@
+{
+ "lang": "fr",
+ "target_wpm": 290,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "wide",
+ "tail": 0.25,
+ "music": "projects/_music/energie_01.mp3",
+ "music_volume": 0.07,
+ "voice_text": "Il y a deux voitures blindées cachées dans GTA six, et les balles rebondissent sur leurs vitres. Un, la Gauntlet du diable. La Devil's Rope Gauntlet est dans le Hog Stars Garage, la planque d'un gang à Ambrosia, juste derrière le Big Joe's Car Wash. Monte sur le toit, passe par la verrière, et tu tombes direct dans le garage. Deux, la Bourbon Windsor. Ce gros S U V doré est à Vice City, dans le studio Sound4Sound, à Stockyard. Il t'attend sur un plateau de tournage. Enregistre la vidéo : la partie trois t'évite de te faire avoir. Trois, les garder. Fais-les enregistrer au Pay 'n' Spray : huit mille cinq cents dollars pour la Gauntlet, neuf mille cinq cents pour la Windsor. Attention : seules les vitres sont blindées, les pneus de la Gauntlet, eux, éclatent. Et la Windsor est décapotable : ferme le toit, sinon tu prends les balles. Et la meilleure des deux, c'est...",
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "1. La gantelette du diable.",
+   "Un, la Gauntlet du diable."
+  ],
+  [
+   "2. La Bourbon Windsor.",
+   "Deux, la Bourbon Windsor."
+  ],
+  [
+   "3. Les garder.",
+   "Trois, les garder."
+  ],
+  [
+   "Robe Gantelette",
+   "Rope Gauntlet"
+  ],
+  [
+   "gantelette",
+   "Gauntlet"
+  ],
+  [
+   "Hoxtar's",
+   "Hog Stars"
+  ],
+  [
+   "Monté",
+   "Monte"
+  ],
+  [
+   "Sand 4 Sand",
+   "Sound4Sound"
+  ],
+  [
+   "Pay and Spray.",
+   "Pay 'n' Spray."
+  ],
+  [
+   "seuls les vitres",
+   "seules les vitres"
+  ],
+  [
+   "c'est...",
+   "c'est…"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "projects/blindees/img/shot.jpg"
+  }
+ ],
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "2 voitures blindées",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/shot.jpg",
+    "focus": "55% 50%"
+   }
+  },
+  {
+   "anchor": "rebondissent",
+   "title": "Vitres pare-balles",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/bullets.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "du diable",
+   "chapter": 1,
+   "flash": true,
+   "title": "La Gauntlet du diable",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "devil",
+   "title": "Devil's Rope Gauntlet",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/gauntlet_front.jpg",
+    "focus": "45% 50%"
+   }
+  },
+  {
+   "anchor": "planque",
+   "title": "Hog Stars Garage",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/hogmap.jpg",
+    "focus": "60% 50%"
+   }
+  },
+  {
+   "anchor": "monte",
+   "title": "Par la verrière",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/garage.jpg",
+    "focus": "45% 50%"
+   }
+  },
+  {
+   "anchor": "bourbon",
+   "chapter": 2,
+   "flash": true,
+   "title": "La Bourbon Windsor",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "ce gros",
+   "title": "Le SUV doré",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/windsor.jpg",
+    "focus": "60% 50%"
+   }
+  },
+  {
+   "anchor": "stockyard",
+   "title": "Stockyard, Vice City",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/windsor_map.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "plateau",
+   "title": "Sur le plateau",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/windsor_set.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "enregistre la",
+   "title": "Enregistre la vidéo !",
+   "card": {
+    "type": "stat",
+    "icon": "📌",
+    "label": "Enregistre la vidéo",
+    "sub": "La partie 3 t'évite de te faire avoir"
+   }
+  },
+  {
+   "anchor": "les garder",
+   "chapter": 3,
+   "flash": true,
+   "title": "Les garder",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "fais-les",
+   "title": "Pay 'n' Spray",
+   "card": {
+    "type": "checklist",
+    "title": "ENREGISTREMENT",
+    "items": [
+     {
+      "label": "Gauntlet : 8 500 $",
+      "state": "done"
+     },
+     {
+      "label": "Windsor : 9 500 $",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "attention",
+   "title": "Les pneus",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/bullets2.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "décapotable",
+   "title": "Ferme le toit !",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/roof.jpg",
+    "focus": "70% 50%"
+   }
+  },
+  {
+   "anchor": "et la meilleure",
+   "chapter": 0,
+   "title": "La meilleure des deux…",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_blindees/shot.jpg",
+    "focus": "55% 50%"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "gps",
+  "image": "neon/ext_blindees/bullets.jpg",
+  "focus": "40% 50%",
+  "kicker": "GTA 6 · PARE-BALLES",
+  "lines": [
+   {
+    "text": "2 voitures",
+    "size": 150
+   },
+   {
+    "text": "blindées",
+    "color": "primary",
+    "size": 170
+   },
+   {
+    "text": "dans GTA 6",
+    "size": 140
+   }
+  ],
+  "pin": {
+   "x": 600,
+   "y": 430,
+   "label": "Ambrosia"
+  },
+  "notif": {
+   "app": "Pay 'n' Spray",
+   "text": "Véhicule enregistré : 8 500 $",
+   "top": 720
+  }
+ }
+}
