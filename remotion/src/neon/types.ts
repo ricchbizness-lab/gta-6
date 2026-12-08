@@ -36,8 +36,12 @@ export type Card =
   | { type: "sequence"; title: string; steps: { n?: number; label: string; key: "circle" | "square" | "triangle" | "L1"; place?: string }[] }
   | { type: "creator" };
 
+// Vanne visuelle : tampon qui claque sur l'image + secousse + bruitage dedie (remplace le "pop" de la scene).
+export type Gag = { text: string; emoji?: string; sfx?: string; volume?: number; color?: string; rotate?: number; hold?: number };
+
 export type Scene = {
   start: number; // secondes
+  gag?: Gag;
   end: number;
   chapter?: number; // 0 = pas de pastille
   title?: string;

@@ -166,6 +166,35 @@ def main(pid):
 
     # 2) mots horodates de la voix finale
     raw_words = transcribe(voice, work / "final", lang, script.get("whisper_model", "small"))
+    # 2b) "temps de rire" : silence insere apres une chute ({"after": "moins", "pause": 0.9}), cherche dans l'ordre
+    beats = script.get("beats", [])
+    if beats:
+        import wave
+        import numpy as np
+        with wave.open(str(voice)) as w:
+            sr, ch = w.getframerate(), w.getnchannels()
+            x = np.frombuffer(w.readframes(w.getnframes()), np.int16).reshape(-1, ch)
+        cuts, pos = [], 0
+        for b in beats:
+            key = norm(b["after"])
+            k = next((i for i in range(pos, len(raw_words)) if norm(raw_words[i]["w"]).startswith(key)), None)
+            if k is None:
+                sys.exit(f"beat introuvable : '{b['after']}'")
+            cuts.append((raw_words[k]["end"] + 0.04, b.get("pause", 0.8)))
+            pos = k + 1
+        parts, last, shift = [], 0, 0.0
+        for t, p in cuts:
+            i = int((t + 0) * sr)
+            parts += [x[last:i], np.zeros((int(p * sr), ch), np.int16)]
+            last = i
+        parts.append(x[last:])
+        with wave.open(str(voice), "wb") as w:
+            w.setnchannels(ch); w.setsampwidth(2); w.setframerate(sr)
+            w.writeframes(np.concatenate(parts).tobytes())
+        for wd in raw_words:  # decale les mots qui suivent chaque silence
+            d = sum(p for t, p in cuts if wd["start"] >= t)
+            wd["start"] = round(wd["start"] + d, 3); wd["end"] = round(wd["end"] + d, 3)
+        print(f"temps de rire : {len(cuts)} silence(s), +{sum(p for _, p in cuts):.1f} s")
     items = [{"w": w["w"], "s": w["start"] * 1000, "e": max(w["end"], w["start"] + 0.07) * 1000} for w in raw_words]
     items = apply_fixes(bmd.merge_elisions(items), script.get("caption_fixes", []))
     words = [{"w": it["w"], "start": it["s"] / 1000, "end": it["e"] / 1000} for it in items]

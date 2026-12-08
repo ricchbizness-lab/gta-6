@@ -7,26 +7,26 @@
  "tail": 0.25,
  "music": "projects/_music/energie_01.mp3",
  "music_volume": 0.07,
- "voice_text": "Cette voiture de GTA six se prend des balles... et elle s'en fiche complètement. Un, où la trouver. La Devil's Rope Gauntlet dort dans le Hog Stars Garage, à Ambrosia, derrière le Big Joe's Car Wash. C'est la planque du gang The Final Chapter. Bonne nouvelle : elle est dispo très tôt dans l'histoire. Mauvaise nouvelle... pour le gang. Deux, comment entrer. Pas besoin de frapper. Monte sur le toit, passe par la verrière, et tu tombes direct à côté de la voiture. Mission Impossible, version Floride. Enregistre la vidéo : la partie trois te dit ce qui n'est pas blindé. Ça peut te sauver la vie. Trois, la garder. Pay 'n' Spray, huit mille cinq cents dollars, et elle est à toi. Mais attention : seules les vitres sont blindées. Les pneus, eux, éclatent comme des ballons d'anniversaire. La deuxième voiture blindée, encore plus classe, est dans la partie deux.",
+ "voice_text": "Cette voiture de GTA six se prend des balles... et elle s'en fiche. Un, où la trouver. La Devil's Rope Gauntlet dort dans le Hog Stars Garage, à Ambrosia, derrière le Big Joe's Car Wash. C'est la planque du gang The Final Chapter. Bonne nouvelle : elle est dispo très tôt dans l'histoire. Pour le gang... beaucoup moins. Deux, comment entrer. Pas besoin de frapper. Monte sur le toit, passe par la verrière, et tu tombes direct à côté de la voiture. Mission Impossible, version Floride. Enregistre la vidéo : la partie trois te dit ce qui n'est pas blindé. Ça peut te sauver la vie. Trois, la garder. Pay 'n' Spray, huit mille cinq cents dollars, et elle est à toi. Mais attention : seules les vitres sont blindées. Les pneus, eux... éclatent. La deuxième voiture blindée, encore plus classe, est dans la partie deux.",
  "caption_fixes": [
   [
    "GTA six",
    "GTA 6"
   ],
   [
-   "balles et elle",
+   "balles, et elle",
    "balles… et elle"
   ],
   [
-   "1. Où l'a trouvé ?",
+   "1. Où la trouver ?",
    "Un, où la trouver."
   ],
   [
-   "Robe",
-   "Rope"
+   "Robe Ganglette",
+   "Rope Gauntlet"
   ],
   [
-   "Hoxtar's",
+   "Hawkstar's",
    "Hog Stars"
   ],
   [
@@ -34,8 +34,8 @@
    "gang"
   ],
   [
-   "Mauvaise nouvelle, pour",
-   "Mauvaise nouvelle… pour"
+   "gang, beaucoup",
+   "gang… beaucoup"
   ],
   [
    "2. Comment entrer ?",
@@ -50,16 +50,20 @@
    "Mission Impossible, version Floride."
   ],
   [
-   "3. La garder.",
+   "3. La garder ?",
    "Trois, la garder."
   ],
   [
-   "Pay and spray,",
+   "Pay in spray,",
    "Pay 'n' Spray,"
   ],
   [
-   "8500 dollars",
-   "8 500 dollars"
+   "seuls les vitres",
+   "seules les vitres"
+  ],
+  [
+   "eux, éclatent.",
+   "eux… éclatent."
   ]
  ],
  "backgrounds": [
@@ -81,11 +85,19 @@
   },
   {
    "anchor": "fiche",
-   "title": "Même pas mal",
+   "title": "Les balles ?",
    "card": {
     "type": "image",
     "src": "neon/ext_blindees/bullets.jpg",
     "focus": "50% 50%"
+   },
+   "gag": {
+    "text": "Même pas mal",
+    "emoji": "😎",
+    "sfx": "neon/ext_blindees/sfx/ricochet.mp3",
+    "volume": 0.55,
+    "color": "#22D3EE",
+    "hold": 1.4
    }
   },
   {
@@ -136,13 +148,19 @@
    }
   },
   {
-   "anchor": "mauvaise",
-   "title": "Désolé le gang",
+   "anchor": "beaucoup",
+   "title": "Pour le gang…",
    "card": {
-    "type": "stat",
-    "icon": "😬",
-    "label": "Mauvaise nouvelle…",
-    "sub": "…pour le gang"
+    "type": "image",
+    "src": "neon/ext_blindees/gauntlet.jpg",
+    "focus": "50% 50%"
+   },
+   "gag": {
+    "text": "RIP The Final Chapter",
+    "emoji": "💀",
+    "sfx": "neon/ext_blindees/sfx/scratch.mp3",
+    "volume": 0.6,
+    "hold": 1.4
    }
   },
   {
@@ -166,12 +184,20 @@
   },
   {
    "anchor": "mission",
-   "title": "Mission Impossible",
+   "title": "Version Floride",
    "card": {
-    "type": "stat",
-    "icon": "🕶️",
-    "label": "Mission Impossible",
-    "sub": "Version Floride"
+    "type": "image",
+    "src": "neon/ext_blindees/garage.jpg",
+    "focus": "45% 50%"
+   },
+   "gag": {
+    "text": "Mission Impossible",
+    "emoji": "🕶️",
+    "sfx": "neon/ext_blindees/sfx/spy.mp3",
+    "volume": 0.8,
+    "color": "#7C3AED",
+    "rotate": 5,
+    "hold": 1.4
    }
   },
   {
@@ -206,7 +232,7 @@
   },
   {
    "anchor": "attention",
-   "title": "Les pneus éclatent",
+   "title": "Seules les vitres",
    "card": {
     "type": "image",
     "src": "neon/ext_blindees/bullets2.jpg",
@@ -214,13 +240,21 @@
    }
   },
   {
-   "anchor": "ballons",
-   "title": "🎈 Pop",
+   "anchor": "éclatent",
+   "title": "Les pneus…",
    "card": {
-    "type": "stat",
-    "icon": "🎈",
-    "label": "Comme des ballons",
-    "sub": "d'anniversaire"
+    "type": "image",
+    "src": "neon/ext_blindees/bullets2.jpg",
+    "focus": "50% 50%"
+   },
+   "gag": {
+    "text": "Pop",
+    "emoji": "🎈",
+    "sfx": "neon/ext_blindees/sfx/pop.mp3",
+    "volume": 0.6,
+    "color": "#FACC15",
+    "rotate": -4,
+    "hold": 1.4
    }
   },
   {
@@ -265,5 +299,23 @@
    "top": 720
   }
  },
- "max_pause": 0.55
+ "max_pause": 0.45,
+ "beats": [
+  {
+   "after": "fiche",
+   "pause": 0.9
+  },
+  {
+   "after": "moins",
+   "pause": 1.0
+  },
+  {
+   "after": "floride",
+   "pause": 1.0
+  },
+  {
+   "after": "éclatent",
+   "pause": 1.0
+  }
+ ]
 }

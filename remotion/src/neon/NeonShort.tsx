@@ -1,10 +1,10 @@
 import React, { useEffect, useMemo, useState } from "react";
 import {
-  AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, continueRender, delayRender, interpolate,
+  AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, continueRender, delayRender, interpolate, spring,
   staticFile, useCurrentFrame, useVideoConfig,
 } from "remotion";
 import { createTikTokStyleCaptions, type Caption, type TikTokPage } from "@remotion/captions";
-import type { Brand, NeonProps, Scene } from "./types";
+import type { Brand, Gag, NeonProps, Scene } from "./types";
 import { CardView } from "./Cards";
 import { pop } from "./anim";
 import { TITLE_FONTS, UI_FONT } from "./fonts";
@@ -86,6 +86,34 @@ const NeonCaptions: React.FC<{ src: string }> = ({ src }) => {
         {page.tokens.map((t, i) => (
           <span key={i} style={{ opacity: t.fromMs <= ms ? 1 : 0.35 }}>{t.text}</span>
         ))}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// --- Vanne : secousse courte + tampon qui claque -----------------------------------------
+const Shake: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const frame = useCurrentFrame();
+  const amp = interpolate(frame, [0, 2, 10], [0, 18, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const dx = Math.sin(frame * 2.7) * amp, dy = Math.cos(frame * 3.3) * amp * 0.6;
+  return <AbsoluteFill style={{ transform: `translate(${dx}px, ${dy}px)` }}>{children}</AbsoluteFill>;
+};
+
+const GagStamp: React.FC<{ brand: Brand; gag: Gag; top: number }> = ({ brand, gag, top }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const s = spring({ frame, fps, config: { damping: 11, stiffness: 260, mass: 0.6 } });
+  const scale = interpolate(s, [0, 1], [2.4, 1]);
+  const op = interpolate(frame, [0, 2], [0, 1], { extrapolateRight: "clamp" });
+  const col = gag.color ?? brand.colors.negative;
+  return (
+    <AbsoluteFill style={{ alignItems: "center", justifyContent: "flex-start", paddingTop: top - 110, pointerEvents: "none" }}>
+      <div style={{ opacity: op, transform: `rotate(${gag.rotate ?? -7}deg) scale(${scale})`, display: "flex", alignItems: "center", gap: 22,
+        padding: "22px 40px", borderRadius: 26, background: "rgba(8,8,14,0.82)", border: `7px solid ${col}`,
+        boxShadow: `0 0 30px ${col}aa, 0 18px 40px rgba(0,0,0,0.6)`, maxWidth: 980 }}>
+        {gag.emoji && <span style={{ fontSize: 110, lineHeight: 1 }}>{gag.emoji}</span>}
+        <span style={{ fontFamily: UI_FONT, fontWeight: 900, fontSize: gag.text.length > 16 ? 62 : 84, lineHeight: 1.02, color: "#fff",
+          textTransform: "uppercase", letterSpacing: 1, textAlign: "center", textShadow: `0 0 14px ${col}` }}>{gag.text}</span>
       </div>
     </AbsoluteFill>
   );
@@ -201,9 +229,9 @@ export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voi
 
       {scenes.map((s, i) => (
         <Sequence key={i} from={F(s.start)} durationInFrames={Math.max(1, F(s.end - s.start))}>
-          <SceneView brand={brand} scene={s} full={layout !== "card"} />
+          {s.gag ? <Shake><SceneView brand={brand} scene={s} full={layout !== "card"} /></Shake> : <SceneView brand={brand} scene={s} full={layout !== "card"} />}
           {s.subscribe && <SubscribePill brand={brand} />}
-          {sfx && s.card && !s.flash && <Audio src={staticFile(s.card.type === "badge" ? "neon/sfx/impact.wav" : "neon/sfx/pop.wav")} volume={s.card.type === "badge" ? 0.9 : 0.45} />}
+          {sfx && s.card && !s.flash && !s.gag?.sfx && <Audio src={staticFile(s.card.type === "badge" ? "neon/sfx/impact.wav" : "neon/sfx/pop.wav")} volume={s.card.type === "badge" ? 0.9 : 0.45} />}
           {s.flash && (
             <Sequence durationInFrames={7}>
               <Flash color={brand.colors.primary} />
@@ -218,6 +246,14 @@ export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voi
           <SubscribePill brand={brand} />
         </Sequence>
       )}
+      {/* Vannes : le tampon reste ~1,6 s meme si la scene suivante commence avant (lisible sans le son) */}
+      {scenes.map((s, i) => s.gag && (
+        <Sequence key={`gag${i}`} from={F(s.start)} durationInFrames={F(s.gag.hold ?? 1.6)}>
+          <GagStamp brand={brand} gag={s.gag} top={layout === "wide" ? 1040 : 980} />
+          {s.gag.sfx && <Audio src={staticFile(s.gag.sfx)} volume={s.gag.volume ?? 0.6} />}
+        </Sequence>
+      ))}
+
       <NeonCaptions src={captions} />
       <Audio src={staticFile(voice)} />
       {music && <Audio src={staticFile(music)} volume={musicVolume} loop />}

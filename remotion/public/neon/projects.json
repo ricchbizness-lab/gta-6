@@ -5056,18 +5056,26 @@
       "focus": "55% 50%"
      },
      "start": 0.0,
-     "end": 1.92
+     "end": 2.2
     },
     {
-     "title": "Même pas mal",
+     "title": "Les balles ?",
      "card": {
       "type": "image",
       "src": "neon/ext_blindees/bullets.jpg",
       "focus": "50% 50%"
      },
+     "gag": {
+      "text": "Même pas mal",
+      "emoji": "😎",
+      "sfx": "neon/ext_blindees/sfx/ricochet.mp3",
+      "volume": 0.55,
+      "color": "#22D3EE",
+      "hold": 1.4
+     },
      "chapter": 0,
-     "start": 1.92,
-     "end": 2.805
+     "start": 2.2,
+     "end": 3.855
     },
     {
      "chapter": 1,
@@ -5077,8 +5085,8 @@
       "type": "badge",
       "n": 1
      },
-     "start": 2.805,
-     "end": 3.54
+     "start": 3.855,
+     "end": 4.68
     },
     {
      "title": "Devil's Rope Gauntlet",
@@ -5088,8 +5096,8 @@
       "focus": "45% 50%"
      },
      "chapter": 1,
-     "start": 3.54,
-     "end": 6.66
+     "start": 4.68,
+     "end": 8.18
     },
     {
      "title": "Hog Stars Garage",
@@ -5099,8 +5107,8 @@
       "focus": "60% 50%"
      },
      "chapter": 1,
-     "start": 6.66,
-     "end": 7.52
+     "start": 8.18,
+     "end": 9.06
     },
     {
      "title": "Gang The Final Chapter",
@@ -5110,8 +5118,8 @@
       "focus": "50% 50%"
      },
      "chapter": 1,
-     "start": 7.52,
-     "end": 8.84
+     "start": 9.06,
+     "end": 10.6
     },
     {
      "title": "Dispo très tôt",
@@ -5122,20 +5130,26 @@
       "sub": "Pas besoin d'avancer loin"
      },
      "chapter": 1,
-     "start": 8.84,
-     "end": 10.68
+     "start": 10.6,
+     "end": 12.94
     },
     {
-     "title": "Désolé le gang",
+     "title": "Pour le gang…",
      "card": {
-      "type": "stat",
-      "icon": "😬",
-      "label": "Mauvaise nouvelle…",
-      "sub": "…pour le gang"
+      "type": "image",
+      "src": "neon/ext_blindees/gauntlet.jpg",
+      "focus": "50% 50%"
+     },
+     "gag": {
+      "text": "RIP The Final Chapter",
+      "emoji": "💀",
+      "sfx": "neon/ext_blindees/sfx/scratch.mp3",
+      "volume": 0.6,
+      "hold": 1.4
      },
      "chapter": 1,
-     "start": 10.68,
-     "end": 12.867
+     "start": 12.94,
+     "end": 14.667
     },
     {
      "chapter": 2,
@@ -5145,8 +5159,8 @@
       "type": "badge",
       "n": 2
      },
-     "start": 12.867,
-     "end": 14.94
+     "start": 14.667,
+     "end": 15.84
     },
     {
      "title": "Par la verrière",
@@ -5156,20 +5170,28 @@
       "focus": "45% 50%"
      },
      "chapter": 2,
-     "start": 14.94,
-     "end": 18.66
+     "start": 15.84,
+     "end": 18.36
     },
     {
-     "title": "Mission Impossible",
+     "title": "Version Floride",
      "card": {
-      "type": "stat",
-      "icon": "🕶️",
-      "label": "Mission Impossible",
-      "sub": "Version Floride"
+      "type": "image",
+      "src": "neon/ext_blindees/garage.jpg",
+      "focus": "45% 50%"
+     },
+     "gag": {
+      "text": "Mission Impossible",
+      "emoji": "🕶️",
+      "sfx": "neon/ext_blindees/sfx/spy.mp3",
+      "volume": 0.8,
+      "color": "#7C3AED",
+      "rotate": 5,
+      "hold": 1.4
      },
      "chapter": 2,
-     "start": 18.66,
-     "end": 20.88
+     "start": 18.36,
+     "end": 20.76
     },
     {
      "title": "Enregistre la vidéo !",
@@ -5180,8 +5202,8 @@
       "sub": "La partie 3 : ce qui n'est PAS blindé"
      },
      "chapter": 2,
-     "start": 20.88,
-     "end": 24.973
+     "start": 20.76,
+     "end": 23.813
     },
     {
      "chapter": 3,
@@ -5191,8 +5213,8 @@
       "type": "badge",
       "n": 3
      },
-     "start": 24.973,
-     "end": 25.9
+     "start": 23.813,
+     "end": 24.36
     },
     {
      "title": "8 500 $",
@@ -5203,31 +5225,39 @@
       "sub": "Et elle est à toi"
      },
      "chapter": 3,
-     "start": 25.9,
-     "end": 28.64
+     "start": 24.36,
+     "end": 26.66
     },
     {
-     "title": "Les pneus éclatent",
+     "title": "Seules les vitres",
      "card": {
       "type": "image",
       "src": "neon/ext_blindees/bullets2.jpg",
       "focus": "50% 50%"
      },
      "chapter": 3,
-     "start": 28.64,
-     "end": 31.76
+     "start": 26.66,
+     "end": 29.28
     },
     {
-     "title": "🎈 Pop",
+     "title": "Les pneus…",
      "card": {
-      "type": "stat",
-      "icon": "🎈",
-      "label": "Comme des ballons",
-      "sub": "d'anniversaire"
+      "type": "image",
+      "src": "neon/ext_blindees/bullets2.jpg",
+      "focus": "50% 50%"
+     },
+     "gag": {
+      "text": "Pop",
+      "emoji": "🎈",
+      "sfx": "neon/ext_blindees/sfx/pop.mp3",
+      "volume": 0.6,
+      "color": "#FACC15",
+      "rotate": -4,
+      "hold": 1.4
      },
      "chapter": 3,
-     "start": 31.76,
-     "end": 32.98
+     "start": 29.28,
+     "end": 30.8
     },
     {
      "chapter": 0,
@@ -5237,15 +5267,15 @@
       "src": "neon/ext_blindees/windsor.jpg",
       "focus": "60% 50%"
      },
-     "start": 32.98,
-     "end": 35.831
+     "start": 30.8,
+     "end": 33.498
     }
    ],
    "backgrounds": [
     {
      "src": "neon/blindees1/bg0.mp4",
      "from": 0.0,
-     "to": 35.831
+     "to": 33.498
     }
    ],
    "voice": "neon/blindees1/voice.wav",
@@ -5253,7 +5283,7 @@
    "sfx": true,
    "transition": "air",
    "layout": "wide",
-   "durationInSeconds": 35.831,
+   "durationInSeconds": 33.498,
    "thumb": {
     "style": "gps",
     "image": "neon/ext_blindees/bullets.jpg",
