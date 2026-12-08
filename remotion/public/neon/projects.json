@@ -3499,5 +3499,269 @@
    "music": "neon/npc/music/mystere_01.mp3",
    "musicVolume": 0.095
   }
+ },
+ {
+  "id": "neon-paulwalker",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "La voiture de Paul Walker",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_paulwalker/bridge.jpg",
+      "focus": "55% 50%"
+     },
+     "start": 0.0,
+     "end": 3.34
+    },
+    {
+     "title": "Gratuite !",
+     "card": {
+      "type": "stat",
+      "icon": "🏁",
+      "label": "Tu peux la garder",
+      "sub": "Gratuitement"
+     },
+     "chapter": 0,
+     "start": 3.34,
+     "end": 4.35
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "Où elle est",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 4.35,
+     "end": 5.38
+    },
+    {
+     "title": "Penumbra FF",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_paulwalker/garage2.jpg",
+      "focus": "45% 50%"
+     },
+     "chapter": 1,
+     "start": 5.38,
+     "end": 8.72
+    },
+    {
+     "title": "Dans un garage",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_paulwalker/garage.jpg",
+      "focus": "40% 50%"
+     },
+     "chapter": 1,
+     "start": 8.72,
+     "end": 10.48
+    },
+    {
+     "title": "Vespucci Island",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_paulwalker/map3.jpg",
+      "focus": "45% 50%"
+     },
+     "chapter": 1,
+     "start": 10.48,
+     "end": 13.24
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "La voler",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 13.24,
+     "end": 13.86
+    },
+    {
+     "title": "Entre dans le garage",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_paulwalker/door.jpg",
+      "focus": "40% 50%"
+     },
+     "chapter": 2,
+     "start": 13.86,
+     "end": 15.96
+    },
+    {
+     "title": "Coupe l'alarme",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_paulwalker/alarm.jpg",
+      "focus": "55% 50%"
+     },
+     "chapter": 2,
+     "start": 15.96,
+     "end": 18.1
+    },
+    {
+     "title": "Le Slim Jim",
+     "card": {
+      "type": "stat",
+      "icon": "🔓",
+      "label": "Slim Jim de Moses",
+      "sub": "Chapitre 2 : pas d'alarme sur la voiture"
+     },
+     "chapter": 2,
+     "start": 18.1,
+     "end": 21.36
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "Sans la partie 3, tu la perds"
+     },
+     "chapter": 2,
+     "start": 21.36,
+     "end": 23.4
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "La garder",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 23.4,
+     "end": 25.16
+    },
+    {
+     "title": "Enregistre-la",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_paulwalker/drive.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 3,
+     "start": 25.16,
+     "end": 28.74
+    },
+    {
+     "title": "L'astuce",
+     "card": {
+      "type": "checklist",
+      "title": "GRATUIT CHEZ MOSES",
+      "items": [
+       {
+        "label": "Vole-la au début du chapitre 2",
+        "state": "done"
+       },
+       {
+        "label": "Avant ta 1re visite chez Moses",
+        "state": "done"
+       },
+       {
+        "label": "Il l'enregistre gratuitement",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 3,
+     "start": 28.74,
+     "end": 33.18
+    },
+    {
+     "title": "La peinture",
+     "card": {
+      "type": "stat",
+      "icon": "🎨",
+      "label": "Vice Auto Customs",
+      "sub": "Remets la déco d'origine"
+     },
+     "chapter": 3,
+     "start": 33.18,
+     "end": 36.26
+    },
+    {
+     "chapter": 0,
+     "title": "Pour rouler dans…",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_paulwalker/side.jpg",
+      "focus": "50% 50%"
+     },
+     "start": 36.26,
+     "end": 37.523
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/paulwalker/bg0.mp4",
+     "from": 0.0,
+     "to": 37.523
+    }
+   ],
+   "voice": "neon/paulwalker/voice.wav",
+   "captions": "neon/paulwalker/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 37.523,
+   "thumb": {
+    "style": "postcard",
+    "image": "neon/ext_paulwalker/garage2.jpg",
+    "focus": "40% 50%",
+    "kicker": "GTA 6 · Souvenir de Vespucci Island",
+    "stamp": "LEONIDA",
+    "italic": [
+     1
+    ],
+    "lines": [
+     {
+      "text": "La voiture",
+      "size": 138
+     },
+     {
+      "text": "de Paul Walker",
+      "color": "primary",
+      "size": 120
+     },
+     {
+      "text": "t'attend.",
+      "size": 138
+     }
+    ]
+   },
+   "music": "neon/paulwalker/music/synthwave_01.mp3",
+   "musicVolume": 0.08
+  }
  }
 ]

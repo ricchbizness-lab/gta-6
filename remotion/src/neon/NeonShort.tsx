@@ -77,9 +77,12 @@ const NeonCaptions: React.FC<{ src: string }> = ({ src }) => {
   if (!page) return null;
   const last = page.tokens[page.tokens.length - 1];
   if (ms > last.toMs + 250) return null;
+  // Pas de retour a la ligne : on reduit la police si la page est trop longue pour 1080 px (~24 car. a 68 px)
+  const len = page.tokens.map((t) => t.text).join("").trim().length;
+  const fs = len > 24 ? Math.max(44, Math.floor((68 * 24) / len)) : 68;
   return (
     <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 430 }}>
-      <div style={{ fontFamily: UI_FONT, fontWeight: 800, fontSize: 68, color: "#fff", whiteSpace: "pre", textShadow: "0 4px 14px rgba(0,0,0,0.8), 0 0 2px #000" }}>
+      <div style={{ fontFamily: UI_FONT, fontWeight: 800, fontSize: fs, color: "#fff", whiteSpace: "pre", textShadow: "0 4px 14px rgba(0,0,0,0.8), 0 0 2px #000" }}>
         {page.tokens.map((t, i) => (
           <span key={i} style={{ opacity: t.fromMs <= ms ? 1 : 0.35 }}>{t.text}</span>
         ))}

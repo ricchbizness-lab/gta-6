@@ -1,0 +1,252 @@
+{
+ "lang": "fr",
+ "target_wpm": 290,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "wide",
+ "tail": 0.25,
+ "music": "projects/_music/synthwave_01.mp3",
+ "music_volume": 0.08,
+ "voice_text": "La voiture de Paul Walker dans Fast and Furious est cachée dans GTA six, et tu peux la garder gratuitement. Un, où elle est. Elle s'appelle la Penumbra F F : c'est l'Eclipse verte de Brian O'Conner dans le premier film. Elle est enfermée dans le garage d'une villa, au centre de Vespucci Island, une des îles entre Vice City et Vice Beach. Deux, la voler. Entre dans le garage. L'alarme de la maison se déclenche, mais tu la coupes vite sur le boîtier au mur, à ta gauche. Avec le Slim Jim que Moses te donne au chapitre deux, tu ouvres la voiture sans faire sonner son alarme. Enregistre la vidéo : sans la partie trois, tu ne pourras pas la garder. Trois, la garder. Pour qu'elle soit à toi, il faut l'enregistrer, possible à partir du chapitre deux. L'astuce : vole-la juste avant ta première visite chez Moses, et il te l'enregistre gratuitement. Mais l'enregistrement change la peinture : va chez Vice Auto Customs pour remettre la déco d'origine. Et tout ça pour rouler dans...",
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "1. Où elle est ?",
+   "Un, où elle est."
+  ],
+  [
+   "2. La voler.",
+   "Deux, la voler."
+  ],
+  [
+   "3. La garder.",
+   "Trois, la garder."
+  ],
+  [
+   "chapitre 2.",
+   "chapitre 2."
+  ],
+  [
+   "chapitre 2,",
+   "chapitre 2,"
+  ],
+  [
+   "partie 3,",
+   "partie 3,"
+  ],
+  [
+   "l'éclipse",
+   "l'Eclipse"
+  ],
+  [
+   "rouler dans.",
+   "rouler dans…"
+  ],
+  [
+   "chapitre 2, L'astuce,",
+   "chapitre 2. L'astuce :"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "projects/paulwalker/img/bridge.jpg"
+  }
+ ],
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "La voiture de Paul Walker",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_paulwalker/bridge.jpg",
+    "focus": "55% 50%"
+   }
+  },
+  {
+   "anchor": "garder",
+   "title": "Gratuite !",
+   "card": {
+    "type": "stat",
+    "icon": "🏁",
+    "label": "Tu peux la garder",
+    "sub": "Gratuitement"
+   }
+  },
+  {
+   "anchor": "où elle",
+   "chapter": 1,
+   "flash": true,
+   "title": "Où elle est",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "penumbra",
+   "title": "Penumbra FF",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_paulwalker/garage2.jpg",
+    "focus": "45% 50%"
+   }
+  },
+  {
+   "anchor": "enfermée",
+   "title": "Dans un garage",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_paulwalker/garage.jpg",
+    "focus": "40% 50%"
+   }
+  },
+  {
+   "anchor": "vespucci",
+   "title": "Vespucci Island",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_paulwalker/map3.jpg",
+    "focus": "45% 50%"
+   }
+  },
+  {
+   "anchor": "la voler",
+   "chapter": 2,
+   "flash": true,
+   "title": "La voler",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "entre dans",
+   "title": "Entre dans le garage",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_paulwalker/door.jpg",
+    "focus": "40% 50%"
+   }
+  },
+  {
+   "anchor": "tu la coupes",
+   "title": "Coupe l'alarme",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_paulwalker/alarm.jpg",
+    "focus": "55% 50%"
+   }
+  },
+  {
+   "anchor": "slim",
+   "title": "Le Slim Jim",
+   "card": {
+    "type": "stat",
+    "icon": "🔓",
+    "label": "Slim Jim de Moses",
+    "sub": "Chapitre 2 : pas d'alarme sur la voiture"
+   }
+  },
+  {
+   "anchor": "enregistre la",
+   "title": "Enregistre la vidéo !",
+   "card": {
+    "type": "stat",
+    "icon": "📌",
+    "label": "Enregistre la vidéo",
+    "sub": "Sans la partie 3, tu la perds"
+   }
+  },
+  {
+   "anchor": "la garder",
+   "chapter": 3,
+   "flash": true,
+   "title": "La garder",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "soit à",
+   "title": "Enregistre-la",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_paulwalker/drive.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "vole-la",
+   "title": "L'astuce",
+   "card": {
+    "type": "checklist",
+    "title": "GRATUIT CHEZ MOSES",
+    "items": [
+     {
+      "label": "Vole-la au début du chapitre 2",
+      "state": "done"
+     },
+     {
+      "label": "Avant ta 1re visite chez Moses",
+      "state": "done"
+     },
+     {
+      "label": "Il l'enregistre gratuitement",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "peinture",
+   "title": "La peinture",
+   "card": {
+    "type": "stat",
+    "icon": "🎨",
+    "label": "Vice Auto Customs",
+    "sub": "Remets la déco d'origine"
+   }
+  },
+  {
+   "anchor": "et tout",
+   "chapter": 0,
+   "title": "Pour rouler dans…",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_paulwalker/side.jpg",
+    "focus": "50% 50%"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "postcard",
+  "image": "neon/ext_paulwalker/garage2.jpg",
+  "focus": "40% 50%",
+  "kicker": "GTA 6 · Souvenir de Vespucci Island",
+  "stamp": "LEONIDA",
+  "italic": [
+   1
+  ],
+  "lines": [
+   {
+    "text": "La voiture",
+    "size": 138
+   },
+   {
+    "text": "de Paul Walker",
+    "color": "primary",
+    "size": 120
+   },
+   {
+    "text": "t'attend.",
+    "size": 138
+   }
+  ]
+ }
+}
