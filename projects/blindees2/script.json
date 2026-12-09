@@ -1,6 +1,6 @@
 {
  "lang": "fr",
- "target_wpm": 290,
+ "target_wpm": 100,
  "whisper_model": "medium",
  "transition": "air",
  "layout": "wide",
@@ -52,6 +52,14 @@
   [
    "Stockard",
    "Stockyard"
+  ],
+  [
+   "la garder. ?",
+   "la garder."
+  ],
+  [
+   "3. La garder ?",
+   "Trois, la garder."
   ]
  ],
  "backgrounds": [
@@ -210,5 +218,6 @@
    }
   ],
   "objective": "Ferme *le toit*."
- }
+ },
+ "max_pause": 0.6
 }

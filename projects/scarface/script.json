@@ -1,6 +1,6 @@
 {
  "lang": "fr",
- "target_wpm": 290,
+ "target_wpm": 100,
  "whisper_model": "medium",
  "transition": "air",
  "layout": "wide",
@@ -100,6 +100,14 @@
   [
    "Essaye",
    "Essaie"
+  ],
+  [
+   "Essayez",
+   "Essaie"
+  ],
+  [
+   "course Yves,",
+   "coursive,"
   ]
  ],
  "backgrounds": [
@@ -296,5 +304,6 @@
     "size": 130
    }
   ]
- }
+ },
+ "max_pause": 0.6
 }

@@ -1,6 +1,6 @@
 {
  "lang": "fr",
- "target_wpm": 290,
+ "target_wpm": 100,
  "whisper_model": "medium",
  "transition": "air",
  "layout": "wide",
@@ -46,10 +46,6 @@
    "rouge et noire,"
   ],
   [
-   "côté Ouest,",
-   "côté ouest :"
-  ],
-  [
    "Enregistre les",
    "Enregistre-les"
   ],
@@ -80,6 +76,26 @@
   [
    "et repeins",
    "Et repeins"
+  ],
+  [
+   "d'outils, montez par.",
+   "d'outil, monte et pars."
+  ],
+  [
+   "côté ouest :",
+   "côté ouest,"
+  ],
+  [
+   "P &Spray.",
+   "Pay 'n' Spray."
+  ],
+  [
+   "P & Spray.",
+   "Pay 'n' Spray."
+  ],
+  [
+   "histoire d'eux.",
+   "histoire de…"
   ]
  ],
  "backgrounds": [
@@ -263,5 +279,6 @@
    }
   ],
   "objective": "Récupère *les deux*."
- }
+ },
+ "max_pause": 0.6
 }

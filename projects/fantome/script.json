@@ -1,6 +1,6 @@
 {
  "lang": "fr",
- "target_wpm": 290,
+ "target_wpm": 100,
  "whisper_model": "medium",
  "transition": "air",
  "layout": "wide",
@@ -60,6 +60,42 @@
   [
    "quelque part sûr.",
    "quelque part sur…"
+  ],
+  [
+   "sois seule",
+   "sois seul"
+  ],
+  [
+   "Et sois seule,",
+   "Et sois seul :"
+  ],
+  [
+   "2. La rencontre ?",
+   "Deux, la rencontre."
+  ],
+  [
+   "3. La malédiction ?",
+   "Trois, la malédiction."
+  ],
+  [
+   "Ces pleurs",
+   "ses pleurs"
+  ],
+  [
+   "sois seul avec",
+   "sois seul. Avec"
+  ],
+  [
+   "malédiction. ?",
+   "malédiction."
+  ],
+  [
+   "appelle-la :",
+   "appelle-la,"
+  ],
+  [
+   "débarrasser :",
+   "débarrasser,"
   ]
  ],
  "backgrounds": [
@@ -122,7 +158,7 @@
    }
   },
   {
-   "anchor": "seul",
+   "anchor": "sois",
    "title": "Sois seul",
    "card": {
     "type": "stat",
@@ -180,7 +216,7 @@
    }
   },
   {
-   "anchor": "sors",
+   "anchor": "appelle",
    "chapter": 3,
    "flash": true,
    "title": "La malédiction",
@@ -267,5 +303,6 @@
    "text": "… des pleurs sur toutes les stations",
    "top": 320
   }
- }
+ },
+ "max_pause": 0.6
 }

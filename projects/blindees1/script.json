@@ -1,6 +1,6 @@
 {
  "lang": "fr",
- "target_wpm": 290,
+ "target_wpm": 100,
  "whisper_model": "medium",
  "transition": "air",
  "layout": "wide",
@@ -52,6 +52,18 @@
   [
    "Les pneus E éclatent.",
    "Les pneus, eux, éclatent."
+  ],
+  [
+   "Robe",
+   "Rope"
+  ],
+  [
+   "blindées, Les pneus",
+   "blindées. Les pneus"
+  ],
+  [
+   "éclatent. la deuxième voiture blindée encore plus classe est",
+   "éclatent. La deuxième voiture blindée, encore plus classe, est"
   ]
  ],
  "backgrounds": [
@@ -226,5 +238,6 @@
    "text": "Véhicule enregistré : 8 500 $",
    "top": 720
   }
- }
+ },
+ "max_pause": 0.6
 }
