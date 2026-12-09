@@ -4751,6 +4751,240 @@
   }
  },
  {
+  "id": "neon-blindees1",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Voiture blindée #1",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/shot.jpg",
+      "focus": "55% 50%"
+     },
+     "start": 0.0,
+     "end": 1.5
+    },
+    {
+     "title": "Vitres pare-balles",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/bullets.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 0,
+     "start": 1.5,
+     "end": 2.605
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "Où la trouver",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 2.605,
+     "end": 3.24
+    },
+    {
+     "title": "Devil's Rope Gauntlet",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/gauntlet_front.jpg",
+      "focus": "45% 50%"
+     },
+     "chapter": 1,
+     "start": 3.24,
+     "end": 6.52
+    },
+    {
+     "title": "Hog Stars Garage",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/hogmap.jpg",
+      "focus": "60% 50%"
+     },
+     "chapter": 1,
+     "start": 6.52,
+     "end": 7.24
+    },
+    {
+     "title": "Gang The Final Chapter",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/gauntlet.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 1,
+     "start": 7.24,
+     "end": 8.6
+    },
+    {
+     "title": "Dispo très tôt",
+     "card": {
+      "type": "stat",
+      "icon": "✅",
+      "label": "Très tôt dans l'histoire",
+      "sub": "Pas besoin d'avancer loin"
+     },
+     "chapter": 1,
+     "start": 8.6,
+     "end": 10.62
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Comment entrer",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 10.62,
+     "end": 11.66
+    },
+    {
+     "title": "Par la verrière",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/garage.jpg",
+      "focus": "45% 50%"
+     },
+     "chapter": 2,
+     "start": 11.66,
+     "end": 14.74
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "La partie 3 : ce qui n'est pas blindé"
+     },
+     "chapter": 2,
+     "start": 14.74,
+     "end": 17.293
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "La garder",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 17.293,
+     "end": 17.94
+    },
+    {
+     "title": "8 500 $",
+     "card": {
+      "type": "stat",
+      "icon": "🧾",
+      "label": "Pay 'n' Spray : 8 500 $",
+      "sub": "Pour l'enregistrer"
+     },
+     "chapter": 3,
+     "start": 17.94,
+     "end": 20.22
+    },
+    {
+     "title": "Les pneus éclatent",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/bullets2.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 3,
+     "start": 20.22,
+     "end": 23.36
+    },
+    {
+     "chapter": 0,
+     "title": "Partie 2 →",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/windsor.jpg",
+      "focus": "60% 50%"
+     },
+     "start": 23.36,
+     "end": 25.743
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/blindees1/bg0.mp4",
+     "from": 0.0,
+     "to": 25.743
+    }
+   ],
+   "voice": "neon/blindees1/voice.wav",
+   "captions": "neon/blindees1/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 25.743,
+   "thumb": {
+    "style": "gps",
+    "image": "neon/ext_blindees/bullets.jpg",
+    "focus": "40% 50%",
+    "kicker": "GTA 6 · PARTIE 1",
+    "lines": [
+     {
+      "text": "Voiture",
+      "size": 160
+     },
+     {
+      "text": "blindée #1",
+      "color": "primary",
+      "size": 160
+     },
+     {
+      "text": "dans GTA 6",
+      "size": 140
+     }
+    ],
+    "pin": {
+     "x": 600,
+     "y": 430,
+     "label": "Ambrosia"
+    },
+    "notif": {
+     "app": "Pay 'n' Spray",
+     "text": "Véhicule enregistré : 8 500 $",
+     "top": 720
+    }
+   },
+   "music": "neon/blindees1/music/energie_01.mp3",
+   "musicVolume": 0.07
+  }
+ },
+ {
   "id": "neon-fantome",
   "props": {
    "brand": {
@@ -5017,306 +5251,6 @@
    },
    "music": "neon/fantome/music/mystere_01.mp3",
    "musicVolume": 0.095
-  }
- },
- {
-  "id": "neon-blindees1",
-  "props": {
-   "brand": {
-    "name": "satisfayingmeplease",
-    "tagline": "GTA 6 & gaming",
-    "tags": [
-     "GTA 6",
-     "ASTUCES"
-    ],
-    "chapterLabel": "PARTIE",
-    "colors": {
-     "primary": "#22D3EE",
-     "secondary": "#7C3AED",
-     "badge": "#FACC15",
-     "positive": "#4ADE80",
-     "negative": "#F43F5E",
-     "panel": "rgba(8,14,30,0.94)",
-     "text": "#FFFFFF",
-     "grid": "#22D3EE"
-    },
-    "fonts": {
-     "title": "pacifico",
-     "ui": "montserrat"
-    }
-   },
-   "scenes": [
-    {
-     "chapter": 0,
-     "instant": true,
-     "title": "Voiture blindée #1",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/shot.jpg",
-      "focus": "55% 50%"
-     },
-     "start": 0.0,
-     "end": 2.2
-    },
-    {
-     "title": "Les balles ?",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/bullets.jpg",
-      "focus": "50% 50%"
-     },
-     "gag": {
-      "text": "Même pas mal",
-      "emoji": "😎",
-      "sfx": "neon/ext_blindees/sfx/ricochet.mp3",
-      "volume": 0.55,
-      "color": "#22D3EE",
-      "hold": 1.4
-     },
-     "chapter": 0,
-     "start": 2.2,
-     "end": 3.855
-    },
-    {
-     "chapter": 1,
-     "flash": true,
-     "title": "Où la trouver",
-     "card": {
-      "type": "badge",
-      "n": 1
-     },
-     "start": 3.855,
-     "end": 4.68
-    },
-    {
-     "title": "Devil's Rope Gauntlet",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/gauntlet_front.jpg",
-      "focus": "45% 50%"
-     },
-     "chapter": 1,
-     "start": 4.68,
-     "end": 8.18
-    },
-    {
-     "title": "Hog Stars Garage",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/hogmap.jpg",
-      "focus": "60% 50%"
-     },
-     "chapter": 1,
-     "start": 8.18,
-     "end": 9.06
-    },
-    {
-     "title": "Gang The Final Chapter",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/gauntlet.jpg",
-      "focus": "50% 50%"
-     },
-     "chapter": 1,
-     "start": 9.06,
-     "end": 10.6
-    },
-    {
-     "title": "Dispo très tôt",
-     "card": {
-      "type": "stat",
-      "icon": "✅",
-      "label": "Très tôt dans l'histoire",
-      "sub": "Pas besoin d'avancer loin"
-     },
-     "chapter": 1,
-     "start": 10.6,
-     "end": 12.94
-    },
-    {
-     "title": "Pour le gang…",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/gauntlet.jpg",
-      "focus": "50% 50%"
-     },
-     "gag": {
-      "text": "RIP The Final Chapter",
-      "emoji": "💀",
-      "sfx": "neon/ext_blindees/sfx/scratch.mp3",
-      "volume": 0.6,
-      "hold": 1.4
-     },
-     "chapter": 1,
-     "start": 12.94,
-     "end": 14.667
-    },
-    {
-     "chapter": 2,
-     "flash": true,
-     "title": "Comment entrer",
-     "card": {
-      "type": "badge",
-      "n": 2
-     },
-     "start": 14.667,
-     "end": 15.84
-    },
-    {
-     "title": "Par la verrière",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/garage.jpg",
-      "focus": "45% 50%"
-     },
-     "chapter": 2,
-     "start": 15.84,
-     "end": 18.36
-    },
-    {
-     "title": "Version Floride",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/garage.jpg",
-      "focus": "45% 50%"
-     },
-     "gag": {
-      "text": "Mission Impossible",
-      "emoji": "🕶️",
-      "sfx": "neon/ext_blindees/sfx/spy.mp3",
-      "volume": 0.8,
-      "color": "#7C3AED",
-      "rotate": 5,
-      "hold": 1.4
-     },
-     "chapter": 2,
-     "start": 18.36,
-     "end": 20.76
-    },
-    {
-     "title": "Enregistre la vidéo !",
-     "card": {
-      "type": "stat",
-      "icon": "📌",
-      "label": "Enregistre la vidéo",
-      "sub": "La partie 3 : ce qui n'est PAS blindé"
-     },
-     "chapter": 2,
-     "start": 20.76,
-     "end": 23.813
-    },
-    {
-     "chapter": 3,
-     "flash": true,
-     "title": "La garder",
-     "card": {
-      "type": "badge",
-      "n": 3
-     },
-     "start": 23.813,
-     "end": 24.36
-    },
-    {
-     "title": "8 500 $",
-     "card": {
-      "type": "stat",
-      "icon": "🧾",
-      "label": "Pay 'n' Spray : 8 500 $",
-      "sub": "Et elle est à toi"
-     },
-     "chapter": 3,
-     "start": 24.36,
-     "end": 26.66
-    },
-    {
-     "title": "Seules les vitres",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/bullets2.jpg",
-      "focus": "50% 50%"
-     },
-     "chapter": 3,
-     "start": 26.66,
-     "end": 29.28
-    },
-    {
-     "title": "Les pneus…",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/bullets2.jpg",
-      "focus": "50% 50%"
-     },
-     "gag": {
-      "text": "Pop",
-      "emoji": "🎈",
-      "sfx": "neon/ext_blindees/sfx/pop.mp3",
-      "volume": 0.6,
-      "color": "#FACC15",
-      "rotate": -4,
-      "hold": 1.4
-     },
-     "chapter": 3,
-     "start": 29.28,
-     "end": 30.8
-    },
-    {
-     "chapter": 0,
-     "title": "Partie 2 →",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/windsor.jpg",
-      "focus": "60% 50%"
-     },
-     "start": 30.8,
-     "end": 33.498
-    }
-   ],
-   "backgrounds": [
-    {
-     "src": "neon/blindees1/bg0.mp4",
-     "from": 0.0,
-     "to": 33.498
-    }
-   ],
-   "voice": "neon/blindees1/voice.wav",
-   "captions": "neon/blindees1/captions.json",
-   "sfx": true,
-   "transition": "air",
-   "layout": "wide",
-   "durationInSeconds": 33.498,
-   "thumb": {
-    "style": "gps",
-    "image": "neon/ext_blindees/bullets.jpg",
-    "focus": "40% 50%",
-    "kicker": "GTA 6 · PARTIE 1",
-    "lines": [
-     {
-      "text": "Voiture",
-      "size": 160
-     },
-     {
-      "text": "blindée #1",
-      "color": "primary",
-      "size": 160
-     },
-     {
-      "text": "dans GTA 6",
-      "size": 140
-     }
-    ],
-    "pin": {
-     "x": 600,
-     "y": 430,
-     "label": "Ambrosia"
-    },
-    "notif": {
-     "app": "Pay 'n' Spray",
-     "text": "Véhicule enregistré : 8 500 $",
-     "top": 720
-    }
-   },
-   "music": "neon/blindees1/music/energie_01.mp3",
-   "musicVolume": 0.07
   }
  }
 ]

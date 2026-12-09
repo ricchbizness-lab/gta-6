@@ -7,23 +7,27 @@
  "tail": 0.25,
  "music": "projects/_music/energie_01.mp3",
  "music_volume": 0.07,
- "voice_text": "Cette voiture de GTA six se prend des balles... et elle s'en fiche. Un, où la trouver. La Devil's Rope Gauntlet dort dans le Hog Stars Garage, à Ambrosia, derrière le Big Joe's Car Wash. C'est la planque du gang The Final Chapter. Bonne nouvelle : elle est dispo très tôt dans l'histoire. Pour le gang... beaucoup moins. Deux, comment entrer. Pas besoin de frapper. Monte sur le toit, passe par la verrière, et tu tombes direct à côté de la voiture. Mission Impossible, version Floride. Enregistre la vidéo : la partie trois te dit ce qui n'est pas blindé. Ça peut te sauver la vie. Trois, la garder. Pay 'n' Spray, huit mille cinq cents dollars, et elle est à toi. Mais attention : seules les vitres sont blindées. Les pneus, eux... éclatent. La deuxième voiture blindée, encore plus classe, est dans la partie deux.",
+ "voice_text": "Cette voiture de GTA six est blindée : les balles rebondissent sur ses vitres. Un, où la trouver. La Devil's Rope Gauntlet est cachée dans le Hog Stars Garage, à Ambrosia, juste derrière le Big Joe's Car Wash. C'est la planque du gang The Final Chapter. Et bonne nouvelle : elle est dispo très tôt dans l'histoire. Deux, comment entrer. Monte sur le toit et passe par la verrière : tu tombes direct dans le garage, à côté de la voiture. Enregistre la vidéo : la partie trois te dit ce qui n'est pas blindé. Trois, la garder. Fais-la enregistrer au Pay 'n' Spray pour huit mille cinq cents dollars. Mais attention : seules les vitres sont blindées. Les pneus, eux, éclatent. La deuxième voiture blindée, encore plus classe, est dans la partie deux.",
  "caption_fixes": [
   [
    "GTA six",
    "GTA 6"
   ],
   [
-   "balles, et elle",
-   "balles… et elle"
-  ],
-  [
    "1. Où la trouver ?",
    "Un, où la trouver."
   ],
   [
-   "Robe Ganglette",
-   "Rope Gauntlet"
+   "2. Comment entrer ?",
+   "Deux, comment entrer."
+  ],
+  [
+   "3. La garder.",
+   "Trois, la garder."
+  ],
+  [
+   "Rogue",
+   "Rope"
   ],
   [
    "Hawkstar's",
@@ -34,36 +38,20 @@
    "gang"
   ],
   [
-   "gang, beaucoup",
-   "gang… beaucoup"
+   "Pay and Spray",
+   "Pay 'n' Spray"
   ],
   [
-   "2. Comment entrer ?",
-   "Deux, comment entrer."
-  ],
-  [
-   "Monté",
-   "Monte"
-  ],
-  [
-   "Mission impossible, version floride.",
-   "Mission Impossible, version Floride."
-  ],
-  [
-   "3. La garder ?",
-   "Trois, la garder."
-  ],
-  [
-   "Pay in spray,",
-   "Pay 'n' Spray,"
+   "pour 1 500 $.",
+   "pour 8 500 $."
   ],
   [
    "seuls les vitres",
    "seules les vitres"
   ],
   [
-   "eux, éclatent.",
-   "eux… éclatent."
+   "Les pneus E éclatent.",
+   "Les pneus, eux, éclatent."
   ]
  ],
  "backgrounds": [
@@ -84,20 +72,12 @@
    }
   },
   {
-   "anchor": "fiche",
-   "title": "Les balles ?",
+   "anchor": "rebondissent",
+   "title": "Vitres pare-balles",
    "card": {
     "type": "image",
     "src": "neon/ext_blindees/bullets.jpg",
     "focus": "50% 50%"
-   },
-   "gag": {
-    "text": "Même pas mal",
-    "emoji": "😎",
-    "sfx": "neon/ext_blindees/sfx/ricochet.mp3",
-    "volume": 0.55,
-    "color": "#22D3EE",
-    "hold": 1.4
    }
   },
   {
@@ -148,22 +128,6 @@
    }
   },
   {
-   "anchor": "beaucoup",
-   "title": "Pour le gang…",
-   "card": {
-    "type": "image",
-    "src": "neon/ext_blindees/gauntlet.jpg",
-    "focus": "50% 50%"
-   },
-   "gag": {
-    "text": "RIP The Final Chapter",
-    "emoji": "💀",
-    "sfx": "neon/ext_blindees/sfx/scratch.mp3",
-    "volume": 0.6,
-    "hold": 1.4
-   }
-  },
-  {
    "anchor": "comment",
    "chapter": 2,
    "flash": true,
@@ -174,30 +138,12 @@
    }
   },
   {
-   "anchor": "monte",
+   "anchor": "toit",
    "title": "Par la verrière",
    "card": {
     "type": "image",
     "src": "neon/ext_blindees/garage.jpg",
     "focus": "45% 50%"
-   }
-  },
-  {
-   "anchor": "mission",
-   "title": "Version Floride",
-   "card": {
-    "type": "image",
-    "src": "neon/ext_blindees/garage.jpg",
-    "focus": "45% 50%"
-   },
-   "gag": {
-    "text": "Mission Impossible",
-    "emoji": "🕶️",
-    "sfx": "neon/ext_blindees/sfx/spy.mp3",
-    "volume": 0.8,
-    "color": "#7C3AED",
-    "rotate": 5,
-    "hold": 1.4
    }
   },
   {
@@ -207,7 +153,7 @@
     "type": "stat",
     "icon": "📌",
     "label": "Enregistre la vidéo",
-    "sub": "La partie 3 : ce qui n'est PAS blindé"
+    "sub": "La partie 3 : ce qui n'est pas blindé"
    }
   },
   {
@@ -221,40 +167,22 @@
    }
   },
   {
-   "anchor": "pay",
+   "anchor": "fais-la",
    "title": "8 500 $",
    "card": {
     "type": "stat",
     "icon": "🧾",
     "label": "Pay 'n' Spray : 8 500 $",
-    "sub": "Et elle est à toi"
+    "sub": "Pour l'enregistrer"
    }
   },
   {
    "anchor": "attention",
-   "title": "Seules les vitres",
+   "title": "Les pneus éclatent",
    "card": {
     "type": "image",
     "src": "neon/ext_blindees/bullets2.jpg",
     "focus": "50% 50%"
-   }
-  },
-  {
-   "anchor": "éclatent",
-   "title": "Les pneus…",
-   "card": {
-    "type": "image",
-    "src": "neon/ext_blindees/bullets2.jpg",
-    "focus": "50% 50%"
-   },
-   "gag": {
-    "text": "Pop",
-    "emoji": "🎈",
-    "sfx": "neon/ext_blindees/sfx/pop.mp3",
-    "volume": 0.6,
-    "color": "#FACC15",
-    "rotate": -4,
-    "hold": 1.4
    }
   },
   {
@@ -298,24 +226,5 @@
    "text": "Véhicule enregistré : 8 500 $",
    "top": 720
   }
- },
- "max_pause": 0.45,
- "beats": [
-  {
-   "after": "fiche",
-   "pause": 0.9
-  },
-  {
-   "after": "moins",
-   "pause": 1.0
-  },
-  {
-   "after": "floride",
-   "pause": 1.0
-  },
-  {
-   "after": "éclatent",
-   "pause": 1.0
-  }
- ]
+ }
 }
