@@ -1,10 +1,10 @@
 {
  "lang": "fr",
- "target_wpm": 100,
+ "target_wpm": 190,
  "whisper_model": "medium",
  "transition": "air",
  "layout": "wide",
- "tail": 0.25,
+ "tail": 1.0,
  "music": "projects/_music/energie_01.mp3",
  "music_volume": 0.07,
  "voice_text": "Ce S U V doré de GTA six est blindé, et il vaut plus de vingt-deux mille dollars. Un, où le trouver. La Bourbon Windsor est à Vice City, dans le studio Sound4Sound, à Stockyard : la planque du gang San4San. Entre dans le studio : elle t'attend sur un plateau de tournage. Deux, le piège. C'est une décapotable : toit ouvert, tu prends les balles. Maintiens gauche sur la croix, va dans Véhicule, et ferme le toit. Enregistre la vidéo : la partie trois t'évite de perdre ta voiture. Trois, la garder. Fais-la enregistrer au Pay 'n' Spray pour neuf mille cinq cents dollars. Et si t'as raté la première voiture blindée, elle est dans la partie un.",
@@ -219,5 +219,5 @@
   ],
   "objective": "Ferme *le toit*."
  },
- "max_pause": 0.6
+ "max_pause": 0.45
 }

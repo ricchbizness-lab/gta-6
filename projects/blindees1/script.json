@@ -1,10 +1,10 @@
 {
  "lang": "fr",
- "target_wpm": 100,
+ "target_wpm": 190,
  "whisper_model": "medium",
  "transition": "air",
  "layout": "wide",
- "tail": 0.25,
+ "tail": 1.0,
  "music": "projects/_music/energie_01.mp3",
  "music_volume": 0.07,
  "voice_text": "Cette voiture de GTA six est blindée : les balles rebondissent sur ses vitres. Un, où la trouver. La Devil's Rope Gauntlet est cachée dans le Hog Stars Garage, à Ambrosia, juste derrière le Big Joe's Car Wash. C'est la planque du gang The Final Chapter. Et bonne nouvelle : elle est dispo très tôt dans l'histoire. Deux, comment entrer. Monte sur le toit et passe par la verrière : tu tombes direct dans le garage, à côté de la voiture. Enregistre la vidéo : la partie trois te dit ce qui n'est pas blindé. Trois, la garder. Fais-la enregistrer au Pay 'n' Spray pour huit mille cinq cents dollars. Mais attention : seules les vitres sont blindées. Les pneus, eux, éclatent. La deuxième voiture blindée, encore plus classe, est dans la partie deux.",
@@ -64,6 +64,50 @@
   [
    "éclatent. la deuxième voiture blindée encore plus classe est",
    "éclatent. La deuxième voiture blindée, encore plus classe, est"
+  ],
+  [
+   "Fela enregistré",
+   "Fais-la enregistrer"
+  ],
+  [
+   "Pay & Spray",
+   "Pay 'n' Spray"
+  ],
+  [
+   "1. Où la trouver ?",
+   "Un, où la trouver."
+  ],
+  [
+   "2. Comment entrer ?",
+   "Deux, comment entrer."
+  ],
+  [
+   "3. La garder.",
+   "Trois, la garder."
+  ],
+  [
+   "Hawkstar's",
+   "Hog Stars"
+  ],
+  [
+   "Gang",
+   "gang"
+  ],
+  [
+   "Montez",
+   "Monte"
+  ],
+  [
+   "seuls les vitres",
+   "seules les vitres"
+  ],
+  [
+   "Gang's",
+   "gang"
+  ],
+  [
+   "Les pneus eux,",
+   "Les pneus, eux,"
   ]
  ],
  "backgrounds": [
@@ -179,7 +223,7 @@
    }
   },
   {
-   "anchor": "fais-la",
+   "anchor": "pour 8",
    "title": "8 500 $",
    "card": {
     "type": "stat",
@@ -239,5 +283,5 @@
    "top": 720
   }
  },
- "max_pause": 0.6
+ "max_pause": 0.45
 }

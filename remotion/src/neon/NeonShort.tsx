@@ -256,7 +256,7 @@ export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voi
 
       <NeonCaptions src={captions} />
       <Audio src={staticFile(voice)} />
-      {music && <Audio src={staticFile(music)} volume={musicVolume} loop />}
+      {music && <Audio src={staticFile(music)} loop volume={(f) => musicVolume * interpolate(f, [F(durationInSeconds) - F(1.5), F(durationInSeconds)], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />}
     </AbsoluteFill>
   );
 };

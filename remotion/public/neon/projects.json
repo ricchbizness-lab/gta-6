@@ -4028,240 +4028,6 @@
   }
  },
  {
-  "id": "neon-blindees1",
-  "props": {
-   "brand": {
-    "name": "satisfayingmeplease",
-    "tagline": "GTA 6 & gaming",
-    "tags": [
-     "GTA 6",
-     "ASTUCES"
-    ],
-    "chapterLabel": "PARTIE",
-    "colors": {
-     "primary": "#22D3EE",
-     "secondary": "#7C3AED",
-     "badge": "#FACC15",
-     "positive": "#4ADE80",
-     "negative": "#F43F5E",
-     "panel": "rgba(8,14,30,0.94)",
-     "text": "#FFFFFF",
-     "grid": "#22D3EE"
-    },
-    "fonts": {
-     "title": "pacifico",
-     "ui": "montserrat"
-    }
-   },
-   "scenes": [
-    {
-     "chapter": 0,
-     "instant": true,
-     "title": "Voiture blindée #1",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/shot.jpg",
-      "focus": "55% 50%"
-     },
-     "start": 0.0,
-     "end": 2.18
-    },
-    {
-     "title": "Vitres pare-balles",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/bullets.jpg",
-      "focus": "50% 50%"
-     },
-     "chapter": 0,
-     "start": 2.18,
-     "end": 3.645
-    },
-    {
-     "chapter": 1,
-     "flash": true,
-     "title": "Où la trouver",
-     "card": {
-      "type": "badge",
-      "n": 1
-     },
-     "start": 3.645,
-     "end": 4.52
-    },
-    {
-     "title": "Devil's Rope Gauntlet",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/gauntlet_front.jpg",
-      "focus": "45% 50%"
-     },
-     "chapter": 1,
-     "start": 4.52,
-     "end": 9.26
-    },
-    {
-     "title": "Hog Stars Garage",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/hogmap.jpg",
-      "focus": "60% 50%"
-     },
-     "chapter": 1,
-     "start": 9.26,
-     "end": 10.26
-    },
-    {
-     "title": "Gang The Final Chapter",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/gauntlet.jpg",
-      "focus": "50% 50%"
-     },
-     "chapter": 1,
-     "start": 10.26,
-     "end": 12.1
-    },
-    {
-     "title": "Dispo très tôt",
-     "card": {
-      "type": "stat",
-      "icon": "✅",
-      "label": "Très tôt dans l'histoire",
-      "sub": "Pas besoin d'avancer loin"
-     },
-     "chapter": 1,
-     "start": 12.1,
-     "end": 15.033
-    },
-    {
-     "chapter": 2,
-     "flash": true,
-     "title": "Comment entrer",
-     "card": {
-      "type": "badge",
-      "n": 2
-     },
-     "start": 15.033,
-     "end": 16.54
-    },
-    {
-     "title": "Par la verrière",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/garage.jpg",
-      "focus": "45% 50%"
-     },
-     "chapter": 2,
-     "start": 16.54,
-     "end": 20.9
-    },
-    {
-     "title": "Enregistre la vidéo !",
-     "card": {
-      "type": "stat",
-      "icon": "📌",
-      "label": "Enregistre la vidéo",
-      "sub": "La partie 3 : ce qui n'est pas blindé"
-     },
-     "chapter": 2,
-     "start": 20.9,
-     "end": 24.507
-    },
-    {
-     "chapter": 3,
-     "flash": true,
-     "title": "La garder",
-     "card": {
-      "type": "badge",
-      "n": 3
-     },
-     "start": 24.507,
-     "end": 25.42
-    },
-    {
-     "title": "8 500 $",
-     "card": {
-      "type": "stat",
-      "icon": "🧾",
-      "label": "Pay 'n' Spray : 8 500 $",
-      "sub": "Pour l'enregistrer"
-     },
-     "chapter": 3,
-     "start": 25.42,
-     "end": 28.68
-    },
-    {
-     "title": "Les pneus éclatent",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/bullets2.jpg",
-      "focus": "50% 50%"
-     },
-     "chapter": 3,
-     "start": 28.68,
-     "end": 33.173
-    },
-    {
-     "chapter": 0,
-     "title": "Partie 2 →",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_blindees/windsor.jpg",
-      "focus": "60% 50%"
-     },
-     "start": 33.173,
-     "end": 36.553
-    }
-   ],
-   "backgrounds": [
-    {
-     "src": "neon/blindees1/bg0.mp4",
-     "from": 0.0,
-     "to": 36.553
-    }
-   ],
-   "voice": "neon/blindees1/voice.wav",
-   "captions": "neon/blindees1/captions.json",
-   "sfx": true,
-   "transition": "air",
-   "layout": "wide",
-   "durationInSeconds": 36.553,
-   "thumb": {
-    "style": "gps",
-    "image": "neon/ext_blindees/bullets.jpg",
-    "focus": "40% 50%",
-    "kicker": "GTA 6 · PARTIE 1",
-    "lines": [
-     {
-      "text": "Voiture",
-      "size": 160
-     },
-     {
-      "text": "blindée #1",
-      "color": "primary",
-      "size": 160
-     },
-     {
-      "text": "dans GTA 6",
-      "size": 140
-     }
-    ],
-    "pin": {
-     "x": 600,
-     "y": 430,
-     "label": "Ambrosia"
-    },
-    "notif": {
-     "app": "Pay 'n' Spray",
-     "text": "Véhicule enregistré : 8 500 $",
-     "top": 720
-    }
-   },
-   "music": "neon/blindees1/music/energie_01.mp3",
-   "musicVolume": 0.07
-  }
- },
- {
   "id": "neon-blindees2",
   "props": {
    "brand": {
@@ -4355,7 +4121,7 @@
      },
      "chapter": 1,
      "start": 11.22,
-     "end": 14.687
+     "end": 14.7
     },
     {
      "chapter": 2,
@@ -4365,7 +4131,7 @@
       "type": "badge",
       "n": 2
      },
-     "start": 14.687,
+     "start": 14.7,
      "end": 15.76
     },
     {
@@ -4388,7 +4154,7 @@
      },
      "chapter": 2,
      "start": 18.54,
-     "end": 22.0
+     "end": 21.96
     },
     {
      "title": "Enregistre la vidéo !",
@@ -4399,7 +4165,7 @@
       "sub": "La partie 3 t'évite de la perdre"
      },
      "chapter": 2,
-     "start": 22.0,
+     "start": 21.96,
      "end": 25.653
     },
     {
@@ -4434,14 +4200,14 @@
       "focus": "45% 50%"
      },
      "start": 29.96,
-     "end": 32.673
+     "end": 33.423
     }
    ],
    "backgrounds": [
     {
      "src": "neon/blindees2/bg0.mp4",
      "from": 0.0,
-     "to": 32.673
+     "to": 33.423
     }
    ],
    "voice": "neon/blindees2/voice.wav",
@@ -4449,7 +4215,7 @@
    "sfx": true,
    "transition": "air",
    "layout": "wide",
-   "durationInSeconds": 32.673,
+   "durationInSeconds": 33.423,
    "thumb": {
     "style": "mission",
     "image": "neon/ext_blindees/windsor.jpg",
@@ -4474,6 +4240,240 @@
     "objective": "Ferme *le toit*."
    },
    "music": "neon/blindees2/music/energie_01.mp3",
+   "musicVolume": 0.07
+  }
+ },
+ {
+  "id": "neon-blindees1",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Voiture blindée #1",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/shot.jpg",
+      "focus": "55% 50%"
+     },
+     "start": 0.0,
+     "end": 2.26
+    },
+    {
+     "title": "Vitres pare-balles",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/bullets.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 0,
+     "start": 2.26,
+     "end": 3.81
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "Où la trouver",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 3.81,
+     "end": 4.96
+    },
+    {
+     "title": "Devil's Rope Gauntlet",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/gauntlet_front.jpg",
+      "focus": "45% 50%"
+     },
+     "chapter": 1,
+     "start": 4.96,
+     "end": 9.86
+    },
+    {
+     "title": "Hog Stars Garage",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/hogmap.jpg",
+      "focus": "60% 50%"
+     },
+     "chapter": 1,
+     "start": 9.86,
+     "end": 10.86
+    },
+    {
+     "title": "Gang The Final Chapter",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/gauntlet.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 1,
+     "start": 10.86,
+     "end": 12.96
+    },
+    {
+     "title": "Dispo très tôt",
+     "card": {
+      "type": "stat",
+      "icon": "✅",
+      "label": "Très tôt dans l'histoire",
+      "sub": "Pas besoin d'avancer loin"
+     },
+     "chapter": 1,
+     "start": 12.96,
+     "end": 15.713
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Comment entrer",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 15.713,
+     "end": 17.22
+    },
+    {
+     "title": "Par la verrière",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/garage.jpg",
+      "focus": "45% 50%"
+     },
+     "chapter": 2,
+     "start": 17.22,
+     "end": 21.82
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "La partie 3 : ce qui n'est pas blindé"
+     },
+     "chapter": 2,
+     "start": 21.82,
+     "end": 25.367
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "La garder",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 25.367,
+     "end": 27.78
+    },
+    {
+     "title": "8 500 $",
+     "card": {
+      "type": "stat",
+      "icon": "🧾",
+      "label": "Pay 'n' Spray : 8 500 $",
+      "sub": "Pour l'enregistrer"
+     },
+     "chapter": 3,
+     "start": 27.78,
+     "end": 29.56
+    },
+    {
+     "title": "Les pneus éclatent",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/bullets2.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 3,
+     "start": 29.56,
+     "end": 33.513
+    },
+    {
+     "chapter": 0,
+     "title": "Partie 2 →",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_blindees/windsor.jpg",
+      "focus": "60% 50%"
+     },
+     "start": 33.513,
+     "end": 37.814
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/blindees1/bg0.mp4",
+     "from": 0.0,
+     "to": 37.814
+    }
+   ],
+   "voice": "neon/blindees1/voice.wav",
+   "captions": "neon/blindees1/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 37.814,
+   "thumb": {
+    "style": "gps",
+    "image": "neon/ext_blindees/bullets.jpg",
+    "focus": "40% 50%",
+    "kicker": "GTA 6 · PARTIE 1",
+    "lines": [
+     {
+      "text": "Voiture",
+      "size": 160
+     },
+     {
+      "text": "blindée #1",
+      "color": "primary",
+      "size": 160
+     },
+     {
+      "text": "dans GTA 6",
+      "size": 140
+     }
+    ],
+    "pin": {
+     "x": 600,
+     "y": 430,
+     "label": "Ambrosia"
+    },
+    "notif": {
+     "app": "Pay 'n' Spray",
+     "text": "Véhicule enregistré : 8 500 $",
+     "top": 720
+    }
+   },
+   "music": "neon/blindees1/music/energie_01.mp3",
    "musicVolume": 0.07
   }
  },
@@ -4514,7 +4514,7 @@
       "focus": "60% 50%"
      },
      "start": 0.0,
-     "end": 3.26
+     "end": 3.28
     },
     {
      "title": "Les deux !",
@@ -4533,8 +4533,8 @@
       ]
      },
      "chapter": 0,
-     "start": 3.26,
-     "end": 4.347
+     "start": 3.28,
+     "end": 4.38
     },
     {
      "chapter": 1,
@@ -4544,8 +4544,8 @@
       "type": "badge",
       "n": 1
      },
-     "start": 4.347,
-     "end": 5.52
+     "start": 4.38,
+     "end": 5.7
     },
     {
      "title": "Grayson",
@@ -4555,8 +4555,8 @@
       "focus": "50% 50%"
      },
      "chapter": 1,
-     "start": 5.52,
-     "end": 6.96
+     "start": 5.7,
+     "end": 7.14
     },
     {
      "title": "La Gauntlet rouillée",
@@ -4566,7 +4566,7 @@
       "focus": "50% 50%"
      },
      "chapter": 1,
-     "start": 6.96,
+     "start": 7.14,
      "end": 12.4
     },
     {
@@ -4579,7 +4579,7 @@
      },
      "chapter": 1,
      "start": 12.4,
-     "end": 14.46
+     "end": 14.6
     },
     {
      "chapter": 2,
@@ -4589,8 +4589,8 @@
       "type": "badge",
       "n": 2
      },
-     "start": 14.46,
-     "end": 15.34
+     "start": 14.6,
+     "end": 15.69
     },
     {
      "title": "Capri, côté ouest",
@@ -4600,8 +4600,8 @@
       "focus": "50% 50%"
      },
      "chapter": 2,
-     "start": 15.34,
-     "end": 19.46
+     "start": 15.69,
+     "end": 20.12
     },
     {
      "title": "Dans le garage",
@@ -4611,8 +4611,8 @@
       "focus": "60% 50%"
      },
      "chapter": 2,
-     "start": 19.46,
-     "end": 24.52
+     "start": 20.12,
+     "end": 25.38
     },
     {
      "title": "Slim Jim",
@@ -4622,8 +4622,8 @@
       "focus": "40% 50%"
      },
      "chapter": 2,
-     "start": 24.52,
-     "end": 27.14
+     "start": 25.38,
+     "end": 28.14
     },
     {
      "title": "Enregistre la vidéo !",
@@ -4634,8 +4634,8 @@
       "sub": "Sans la partie 3, tu les perds"
      },
      "chapter": 2,
-     "start": 27.14,
-     "end": 30.86
+     "start": 28.14,
+     "end": 32.18
     },
     {
      "chapter": 3,
@@ -4645,8 +4645,8 @@
       "type": "badge",
       "n": 3
      },
-     "start": 30.86,
-     "end": 31.84
+     "start": 32.18,
+     "end": 33.28
     },
     {
      "title": "Moses ou Pay 'n' Spray",
@@ -4656,8 +4656,8 @@
       "focus": "50% 50%"
      },
      "chapter": 3,
-     "start": 31.84,
-     "end": 35.6
+     "start": 33.28,
+     "end": 36.96
     },
     {
      "title": "En noir !",
@@ -4667,26 +4667,26 @@
       "focus": "40% 50%"
      },
      "chapter": 3,
-     "start": 35.6,
-     "end": 39.64
+     "start": 36.96,
+     "end": 39.7
     },
     {
      "chapter": 0,
-     "title": "Une histoire de…",
+     "title": "Toute la famille !",
      "card": {
       "type": "image",
       "src": "neon/ext_dom/vamos.jpg",
       "focus": "60% 50%"
      },
-     "start": 39.64,
-     "end": 40.546
+     "start": 39.7,
+     "end": 43.242
     }
    ],
    "backgrounds": [
     {
      "src": "neon/dom/bg0.mp4",
      "from": 0.0,
-     "to": 40.546
+     "to": 43.242
     }
    ],
    "voice": "neon/dom/voice.wav",
@@ -4694,7 +4694,7 @@
    "sfx": true,
    "transition": "air",
    "layout": "wide",
-   "durationInSeconds": 40.546,
+   "durationInSeconds": 43.242,
    "thumb": {
     "style": "mission",
     "image": "neon/ext_dom/vamos.jpg",
@@ -4759,7 +4759,7 @@
       "focus": "55% 50%"
      },
      "start": 0.0,
-     "end": 3.76
+     "end": 3.66
     },
     {
      "title": "Une arme unique",
@@ -4769,8 +4769,8 @@
       "focus": "50% 50%"
      },
      "chapter": 0,
-     "start": 3.76,
-     "end": 6.02
+     "start": 3.66,
+     "end": 5.92
     },
     {
      "chapter": 1,
@@ -4780,8 +4780,8 @@
       "type": "badge",
       "n": 1
      },
-     "start": 6.02,
-     "end": 7.38
+     "start": 5.92,
+     "end": 7.3
     },
     {
      "title": "Sunlite Motel",
@@ -4791,8 +4791,8 @@
       "focus": "50% 50%"
      },
      "chapter": 1,
-     "start": 7.38,
-     "end": 9.72
+     "start": 7.3,
+     "end": 9.46
     },
     {
      "title": "Juste après midi",
@@ -4803,8 +4803,8 @@
       "sub": "Pas avant"
      },
      "chapter": 1,
-     "start": 9.72,
-     "end": 12.74
+     "start": 9.46,
+     "end": 12.393
     },
     {
      "chapter": 2,
@@ -4814,8 +4814,8 @@
       "type": "badge",
       "n": 2
      },
-     "start": 12.74,
-     "end": 13.64
+     "start": 12.393,
+     "end": 13.18
     },
     {
      "title": "L'escalier du café",
@@ -4825,8 +4825,8 @@
       "focus": "40% 50%"
      },
      "chapter": 2,
-     "start": 13.64,
-     "end": 16.8
+     "start": 13.18,
+     "end": 16.42
     },
     {
      "title": "La porte fermée",
@@ -4836,8 +4836,8 @@
       "focus": "50% 50%"
      },
      "chapter": 2,
-     "start": 16.8,
-     "end": 19.64
+     "start": 16.42,
+     "end": 19.08
     },
     {
      "title": "Le tour du motel",
@@ -4847,8 +4847,8 @@
       "focus": "45% 50%"
      },
      "chapter": 2,
-     "start": 19.64,
-     "end": 23.62
+     "start": 19.08,
+     "end": 23.14
     },
     {
      "title": "La voiture rouge",
@@ -4858,8 +4858,8 @@
       "focus": "50% 50%"
      },
      "chapter": 2,
-     "start": 23.62,
-     "end": 27.14
+     "start": 23.14,
+     "end": 26.64
     },
     {
      "title": "Hector !",
@@ -4870,8 +4870,8 @@
       "sub": "Scarface, 1983"
      },
      "chapter": 2,
-     "start": 27.14,
-     "end": 28.52
+     "start": 26.64,
+     "end": 28.02
     },
     {
      "title": "Enregistre la vidéo !",
@@ -4882,8 +4882,8 @@
       "sub": "L'arme est dans la partie 3"
      },
      "chapter": 2,
-     "start": 28.52,
-     "end": 30.2
+     "start": 28.02,
+     "end": 29.7
     },
     {
      "chapter": 3,
@@ -4893,8 +4893,8 @@
       "type": "badge",
       "n": 3
      },
-     "start": 30.2,
-     "end": 32.64
+     "start": 29.7,
+     "end": 32.66
     },
     {
      "title": "La porte est ouverte",
@@ -4904,8 +4904,8 @@
       "focus": "55% 50%"
      },
      "chapter": 3,
-     "start": 32.64,
-     "end": 36.98
+     "start": 32.66,
+     "end": 36.8
     },
     {
      "title": "Little Friend W-10",
@@ -4915,8 +4915,8 @@
       "focus": "50% 50%"
      },
      "chapter": 3,
-     "start": 36.98,
-     "end": 40.52
+     "start": 36.8,
+     "end": 39.88
     },
     {
      "title": "La salle de bain…",
@@ -4927,26 +4927,26 @@
       "sub": "Cœurs sensibles s'abstenir"
      },
      "chapter": 3,
-     "start": 40.52,
-     "end": 43.64
+     "start": 39.88,
+     "end": 42.547
     },
     {
      "chapter": 0,
-     "title": "Dis bonjour à mon…",
+     "title": "Dis bonjour à mon petit copain",
      "card": {
       "type": "image",
       "src": "neon/ext_scarface/jason.jpg",
       "focus": "55% 50%"
      },
-     "start": 43.64,
-     "end": 46.236
+     "start": 42.547,
+     "end": 46.39
     }
    ],
    "backgrounds": [
     {
      "src": "neon/scarface/bg0.mp4",
      "from": 0.0,
-     "to": 46.236
+     "to": 46.39
     }
    ],
    "voice": "neon/scarface/voice.wav",
@@ -4954,7 +4954,7 @@
    "sfx": true,
    "transition": "air",
    "layout": "wide",
-   "durationInSeconds": 46.236,
+   "durationInSeconds": 46.39,
    "thumb": {
     "style": "postcard",
     "image": "neon/ext_scarface/hotel.jpg",
@@ -5021,7 +5021,7 @@
       "focus": "50% 40%"
      },
      "start": 0.0,
-     "end": 3.84
+     "end": 4.04
     },
     {
      "title": "Voiture maudite",
@@ -5032,8 +5032,8 @@
       "sub": "Si elle te trouve"
      },
      "chapter": 0,
-     "start": 3.84,
-     "end": 5.18
+     "start": 4.04,
+     "end": 5.295
     },
     {
      "chapter": 1,
@@ -5043,8 +5043,8 @@
       "type": "badge",
       "n": 1
      },
-     "start": 5.18,
-     "end": 6.26
+     "start": 5.295,
+     "end": 6.36
     },
     {
      "title": "Comté de Lummox",
@@ -5067,8 +5067,8 @@
       ]
      },
      "chapter": 1,
-     "start": 6.26,
-     "end": 10.68
+     "start": 6.36,
+     "end": 11.52
     },
     {
      "title": "Sois seul",
@@ -5079,8 +5079,8 @@
       "sub": "Sinon elle ne vient pas"
      },
      "chapter": 1,
-     "start": 10.68,
-     "end": 13.9
+     "start": 11.52,
+     "end": 15.033
     },
     {
      "chapter": 2,
@@ -5090,8 +5090,8 @@
       "type": "badge",
       "n": 2
      },
-     "start": 13.9,
-     "end": 15.18
+     "start": 15.033,
+     "end": 16.22
     },
     {
      "title": "Brouillard vert",
@@ -5102,8 +5102,8 @@
       "sub": "Puis ta voiture cale"
      },
      "chapter": 2,
-     "start": 15.18,
-     "end": 19.88
+     "start": 16.22,
+     "end": 21.48
     },
     {
      "title": "Elle rampe vers toi",
@@ -5113,8 +5113,8 @@
       "focus": "40% 50%"
      },
      "chapter": 2,
-     "start": 19.88,
-     "end": 21.56
+     "start": 21.48,
+     "end": 23.16
     },
     {
      "title": "Sur le pare-brise",
@@ -5124,8 +5124,8 @@
       "focus": "50% 40%"
      },
      "chapter": 2,
-     "start": 21.56,
-     "end": 24.22
+     "start": 23.16,
+     "end": 25.52
     },
     {
      "title": "Enregistre la vidéo !",
@@ -5136,8 +5136,8 @@
       "sub": "La partie 3 : ce qu'elle fait à ta voiture"
      },
      "chapter": 2,
-     "start": 24.22,
-     "end": 29.96
+     "start": 25.52,
+     "end": 32.707
     },
     {
      "chapter": 3,
@@ -5147,8 +5147,8 @@
       "type": "badge",
       "n": 3
      },
-     "start": 29.96,
-     "end": 31.3
+     "start": 32.707,
+     "end": 33.329
     },
     {
      "title": "Des pleurs à la radio",
@@ -5159,19 +5159,19 @@
       "sub": "Appelle-la, et écoute"
      },
      "chapter": 3,
-     "start": 31.3,
-     "end": 33.56
+     "start": 33.329,
+     "end": 35.42
     },
     {
-     "title": "Hantée pour de bon",
+     "title": "Possédée pour de bon",
      "card": {
       "type": "image",
       "src": "neon/ext_fantome/hair.jpg",
       "focus": "50% 50%"
      },
      "chapter": 3,
-     "start": 33.56,
-     "end": 38.673
+     "start": 35.42,
+     "end": 39.967
     },
     {
      "title": "S'en débarrasser",
@@ -5190,26 +5190,26 @@
       ]
      },
      "chapter": 3,
-     "start": 38.673,
-     "end": 42.54
+     "start": 39.967,
+     "end": 43.54
     },
     {
      "chapter": 0,
-     "title": "Elle attend toujours…",
+     "title": "Regarde ton rétro…",
      "card": {
       "type": "image",
       "src": "neon/ext_fantome/full.jpg",
       "focus": "50% 40%"
      },
-     "start": 42.54,
-     "end": 44.826
+     "start": 43.54,
+     "end": 47.734
     }
    ],
    "backgrounds": [
     {
      "src": "neon/fantome/bg0.mp4",
      "from": 0.0,
-     "to": 44.826
+     "to": 47.734
     }
    ],
    "voice": "neon/fantome/voice.wav",
@@ -5217,7 +5217,7 @@
    "sfx": true,
    "transition": "air",
    "layout": "wide",
-   "durationInSeconds": 44.826,
+   "durationInSeconds": 47.734,
    "thumb": {
     "style": "gps",
     "image": "neon/ext_fantome/thumb.jpg",

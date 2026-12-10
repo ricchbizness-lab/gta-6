@@ -1,13 +1,13 @@
 {
  "lang": "fr",
- "target_wpm": 100,
+ "target_wpm": 190,
  "whisper_model": "medium",
  "transition": "air",
  "layout": "wide",
- "tail": 0.25,
+ "tail": 1.0,
  "music": "projects/_music/mystere_01.mp3",
  "music_volume": 0.095,
- "voice_text": "La scène de la tronçonneuse de Scarface est cachée dans GTA six, et elle te donne une arme unique. Un, où et quand. Va au Sunlite Motel, à Ocean Beach, en face de la salle de sport. Arrive juste après midi, heure du jeu, pas avant. Deux, la scène. Monte l'escalier près des parasols rouges du café. Essaie d'ouvrir la première porte à droite : elle est fermée, c'est normal. Longe la coursive, descends par l'escalier du fond, et reviens dans la rue. Une voiture rouge s'enfuit et laisse un homme en chemise jaune sur la route : c'est Hector, comme dans le film. Enregistre la vidéo : l'arme est dans la partie trois. Trois, l'arme. Remonte par le premier escalier. La porte est ouverte : par terre, la Little Friend, la mitraillette du film. Et ouvre la salle de bain, si t'as le cœur bien accroché. Et comme dirait Tony : dis bonjour à mon...",
+ "voice_text": "La scène de la tronçonneuse de Scarface est cachée dans GTA six, et elle te donne une arme unique. Un, où et quand. Va au Sunlite Motel, à Ocean Beach, en face de la salle de sport. Arrive juste après midi, heure du jeu, pas avant. Deux, la scène. Monte l'escalier près des parasols rouges du café. Essaie d'ouvrir la première porte à droite : elle est fermée, c'est normal. Longe la coursive, descends par l'escalier du fond, et reviens dans la rue. Une voiture rouge s'enfuit et laisse un homme en chemise jaune sur la route : c'est Hector, comme dans le film. Enregistre la vidéo : l'arme est dans la partie trois. Trois, l'arme. Remonte par le premier escalier. La porte est ouverte : par terre, la Little Friend, la mitraillette du film. Et ouvre la salle de bain, si t'as le cœur bien accroché. Et comme dirait Tony : dis bonjour à mon petit copain !",
  "caption_fixes": [
   [
    "une harmonique.",
@@ -108,6 +108,14 @@
   [
    "course Yves,",
    "coursive,"
+  ],
+  [
+   "ouverte : par",
+   "ouverte, par"
+  ],
+  [
+   "mon… petit copain.",
+   "mon petit copain !"
   ]
  ],
  "backgrounds": [
@@ -272,7 +280,7 @@
   {
    "anchor": "comme dirait",
    "chapter": 0,
-   "title": "Dis bonjour à mon…",
+   "title": "Dis bonjour à mon petit copain",
    "card": {
     "type": "image",
     "src": "neon/ext_scarface/jason.jpg",
@@ -305,5 +313,5 @@
    }
   ]
  },
- "max_pause": 0.6
+ "max_pause": 0.45
 }

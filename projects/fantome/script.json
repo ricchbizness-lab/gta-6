@@ -1,13 +1,13 @@
 {
  "lang": "fr",
- "target_wpm": 100,
+ "target_wpm": 190,
  "whisper_model": "medium",
  "transition": "air",
  "layout": "wide",
- "tail": 0.25,
+ "tail": 1.0,
  "music": "projects/_music/mystere_01.mp3",
  "music_volume": 0.095,
- "voice_text": "Une femme fantôme hante les routes de GTA six, et si elle te trouve, ta voiture est maudite pour toujours. Un, où et quand. Tout au nord, dans le comté de Lummox, sur les petites routes, entre une heure et quatre heures du matin. Et sois seul : avec ton partenaire, elle ne vient pas. Deux, la rencontre. Roule doucement. Un brouillard vert tombe, ta voiture cale, et une femme aux longs cheveux noirs rampe vers toi. Elle colle son visage au pare-brise, et elle disparaît. Enregistre la vidéo : la partie trois, c'est ce qu'elle fait à ta voiture. Trois, la malédiction. Sors et appelle-la : ses pleurs passent dans ta radio. Ta voiture est hantée pour de bon. La nuit, elle surgit du coffre, ou sur le siège passager. Le seul moyen de t'en débarrasser : vendre ou détruire la voiture. Et elle attend toujours, quelque part sur...",
+ "voice_text": "Une femme fantôme hante les routes de GTA six, et si elle te trouve, ta voiture est maudite pour toujours. Un, où et quand. Tout au nord, dans le comté de Lummox, sur les petites routes, entre une heure et quatre heures du matin. Et sois seul : avec ton partenaire, elle ne vient pas. Deux, la rencontre. Roule doucement. Un brouillard vert tombe, ta voiture cale, et une femme aux longs cheveux noirs rampe vers toi. Elle colle son visage au pare-brise, et elle disparaît. Enregistre la vidéo : la partie trois, c'est ce qu'elle fait à ta voiture. Trois, la malédiction. Sors et appelle-la : ses pleurs passent dans ta radio. Ta voiture est possédée pour de bon. La nuit, elle surgit du coffre, ou sur le siège passager. Le seul moyen de t'en débarrasser : vendre ou détruire la voiture. Alors la prochaine fois que tu roules la nuit dans le nord, regarde bien ton rétro.",
  "caption_fixes": [
   [
    "GTA six",
@@ -96,6 +96,34 @@
   [
    "débarrasser :",
    "débarrasser,"
+  ],
+  [
+   "Sors et appelle là.",
+   "Sors et appelle-la."
+  ],
+  [
+   "Ces pleurs",
+   "Ses pleurs"
+  ],
+  [
+   "sois seul, avec",
+   "sois seul. Avec"
+  ],
+  [
+   "dans le Nord,",
+   "dans le nord,"
+  ],
+  [
+   "1h et 4h",
+   "1 h et 4 h"
+  ],
+  [
+   "3. La malédiction.",
+   "Trois, la malédiction."
+  ],
+  [
+   "appelle-la. ses pleurs",
+   "appelle-la. Ses pleurs"
   ]
  ],
  "backgrounds": [
@@ -236,8 +264,8 @@
    }
   },
   {
-   "anchor": "hantée",
-   "title": "Hantée pour de bon",
+   "anchor": "possédée",
+   "title": "Possédée pour de bon",
    "card": {
     "type": "image",
     "src": "neon/ext_fantome/hair.jpg",
@@ -263,9 +291,9 @@
    }
   },
   {
-   "anchor": "attend",
+   "anchor": "prochaine",
    "chapter": 0,
-   "title": "Elle attend toujours…",
+   "title": "Regarde ton rétro…",
    "card": {
     "type": "image",
     "src": "neon/ext_fantome/full.jpg",
@@ -304,5 +332,5 @@
    "top": 320
   }
  },
- "max_pause": 0.6
+ "max_pause": 0.45
 }

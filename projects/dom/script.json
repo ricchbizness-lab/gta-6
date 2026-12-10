@@ -1,13 +1,13 @@
 {
  "lang": "fr",
- "target_wpm": 100,
+ "target_wpm": 190,
  "whisper_model": "medium",
  "transition": "air",
  "layout": "wide",
- "tail": 0.25,
+ "tail": 1.0,
  "music": "projects/_music/synthwave_01.mp3",
  "music_volume": 0.08,
- "voice_text": "Les deux voitures de Dom Toretto sont cachées dans GTA six, et tu peux garder les deux. Un, la Charger. Monte tout au nord, à Grayson. Derrière la maison en bois de Sid Thompson, il y a une vieille Gauntlet rouillée avec un énorme compresseur sur le capot. Pas besoin d'outil : monte et pars. Deux, la Chevelle. Direction Capri, côté ouest : une villa avec une supercar dans l'allée. Force la porte du garage : une Vamos rouge et noire, la Chevelle de Dom à la fin du premier film. Ouvre-la avec le Slim Jim, ou casse la vitre. Enregistre la vidéo : sans la partie trois, tu les perds. Trois, les garder. Enregistre-les chez Moses ou au Pay 'n' Spray. Et repeins la Gauntlet en noir : là, c'est vraiment la voiture de Dom. Parce qu'ici, c'est une histoire de...",
+ "voice_text": "Les deux voitures de Dom Toretto sont cachées dans GTA six, et tu peux garder les deux. Un, la Charger. Monte tout au nord, à Grayson. Derrière la maison en bois de Sid Thompson, il y a une vieille Gauntlet rouillée avec un énorme compresseur sur le capot. Pas besoin d'outil : monte et pars. Deux, la Chevelle. Direction Capri, côté ouest : une villa avec une supercar dans l'allée. Force la porte du garage : une Vamos rouge et noire, la Chevelle de Dom à la fin du premier film. Ouvre-la avec le Slim Jim, ou casse la vitre. Enregistre la vidéo : sans la partie trois, tu les perds. Trois, les garder. Enregistre-les chez Moses ou au Pay 'n' Spray. Et repeins la Gauntlet en noir : là, c'est vraiment la voiture de Dom. Et voilà : toute la famille de Dom dans ton garage.",
  "caption_fixes": [
   [
    "GTA six",
@@ -96,6 +96,30 @@
   [
    "histoire d'eux.",
    "histoire de…"
+  ],
+  [
+   "Et voilà, toute",
+   "Et voilà : toute"
+  ],
+  [
+   "Montez",
+   "Monte"
+  ],
+  [
+   "Gresson",
+   "Grayson"
+  ],
+  [
+   "Mosez",
+   "Moses"
+  ],
+  [
+   "Paint Spray.",
+   "Pay 'n' Spray."
+  ],
+  [
+   "gauntlette",
+   "Gauntlet"
   ]
  ],
  "backgrounds": [
@@ -247,9 +271,9 @@
    }
   },
   {
-   "anchor": "histoire",
+   "anchor": "et voilà",
    "chapter": 0,
-   "title": "Une histoire de…",
+   "title": "Toute la famille !",
    "card": {
     "type": "image",
     "src": "neon/ext_dom/vamos.jpg",
@@ -280,5 +304,5 @@
   ],
   "objective": "Récupère *les deux*."
  },
- "max_pause": 0.6
+ "max_pause": 0.45
 }
