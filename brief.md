@@ -37,6 +37,12 @@ Paiement : seuil de 1 000 vues par video ; seules les videos approuvees comptent
   condition préalable de vérification le 20/11 après que je l'aie signalée.
   Format d'origine 720x1280, 63,8 s, voix off scriptée.
 
+- `input/reel_a.mp4` (Zorrusso blindée) et `input/reel_b.mp4` (Skyline R34 de Paul Walker) —
+  Reels Instagram en anglais d'un autre créateur, fournis par l'humain le 2026-12-11 (fichiers
+  téléchargés par lui). Revoicing en français + sous-titres et branding maison sur instruction
+  explicite de l'humain, après signalement du risque « contenu réutilisé » et droits d'auteur.
+  Formats 720x1280, 48,8 s / 51,4 s, sous-titres anglais incrustés (masqués au montage).
+
 ## Contraintes
 - **Langue** : français. Sous-titres FR mot par mot obligatoires (lecture sans son).
 - **Plateformes** : TikTok, YouTube Shorts, Instagram Reels. Même master pour les trois.
