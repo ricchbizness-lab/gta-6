@@ -5252,5 +5252,383 @@
    "music": "neon/fantome/music/mystere_01.mp3",
    "musicVolume": 0.095
   }
+ },
+ {
+  "id": "neon-zorrusso",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Supercar blindée",
+     "start": 0.0,
+     "end": 4.28
+    },
+    {
+     "title": "Pneus + pare-brise blindés",
+     "chapter": 0,
+     "start": 4.28,
+     "end": 6.03
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "Où la trouver",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 6.03,
+     "end": 6.9
+    },
+    {
+     "title": "Peacock Estate",
+     "chapter": 1,
+     "start": 6.9,
+     "end": 9.38
+    },
+    {
+     "title": "Mur de gauche",
+     "chapter": 1,
+     "start": 9.38,
+     "end": 13.42
+    },
+    {
+     "title": "Tsunami Zorrusso",
+     "chapter": 1,
+     "start": 13.42,
+     "end": 16.12
+    },
+    {
+     "title": "Belle et rapide",
+     "chapter": 1,
+     "start": 16.12,
+     "end": 18.78
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "La partie 3 t'évite de la perdre"
+     },
+     "chapter": 1,
+     "start": 18.78,
+     "end": 21.52
+    },
+    {
+     "title": "Bonus : batte légendaire",
+     "chapter": 1,
+     "start": 21.52,
+     "end": 26.22
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "La voler",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 26.22,
+     "end": 26.86
+    },
+    {
+     "title": "Clonage de clé",
+     "chapter": 2,
+     "start": 26.86,
+     "end": 29.72
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "La garder",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 29.72,
+     "end": 30.74
+    },
+    {
+     "title": "87 400 $",
+     "card": {
+      "type": "stat",
+      "icon": "🧾",
+      "label": "Pay 'n' Spray : 87 400 $",
+      "sub": "Pour l'enregistrer"
+     },
+     "chapter": 3,
+     "start": 30.74,
+     "end": 34.72
+    },
+    {
+     "title": "Les balles rebondissent",
+     "chapter": 3,
+     "start": 34.72,
+     "end": 37.5
+    },
+    {
+     "chapter": 0,
+     "title": "Parfaite pour tes braquages",
+     "start": 37.5,
+     "end": 40.334
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/zorrusso/bg0.mp4",
+     "from": 0,
+     "to": 40.334
+    }
+   ],
+   "voice": "neon/zorrusso/voice.wav",
+   "captions": "neon/zorrusso/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "video",
+   "durationInSeconds": 40.334,
+   "thumb": {
+    "style": "mission",
+    "image": "neon/ext_zorrusso/thumb.jpg",
+    "focus": "50% 50%",
+    "kicker": "GTA 6 · PEACOCK ESTATE",
+    "stars": 4,
+    "lines": [
+     {
+      "text": "La supercar",
+      "size": 150
+     },
+     {
+      "text": "blindée",
+      "color": "primary",
+      "size": 170
+     },
+     {
+      "text": "cachée",
+      "size": 150
+     }
+    ],
+    "objective": "Vole *la Zorrusso*."
+   },
+   "music": "neon/zorrusso/music/energie_01.mp3",
+   "musicVolume": 0.07
+  }
+ },
+ {
+  "id": "neon-skyline",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "La Skyline de Paul Walker",
+     "start": 0.0,
+     "end": 5.507
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "La voiture",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 5.507,
+     "end": 6.38
+    },
+    {
+     "title": "Starfish Island",
+     "chapter": 1,
+     "start": 6.38,
+     "end": 9.62
+    },
+    {
+     "title": "Une Skyline R32",
+     "chapter": 1,
+     "start": 9.62,
+     "end": 13.2
+    },
+    {
+     "title": "Vole-la",
+     "chapter": 1,
+     "start": 13.2,
+     "end": 14.973
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "La peinture",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 14.973,
+     "end": 16.14
+    },
+    {
+     "title": "Vice Vinyl",
+     "chapter": 2,
+     "start": 16.14,
+     "end": 20.98
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "Tu en auras besoin pour les pièces"
+     },
+     "chapter": 2,
+     "start": 20.98,
+     "end": 24.68
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Le kit",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 24.68,
+     "end": 25.8
+    },
+    {
+     "title": "Vice Auto Customs",
+     "chapter": 3,
+     "start": 25.8,
+     "end": 30.0
+    },
+    {
+     "title": "Capture d'écran !",
+     "card": {
+      "type": "checklist",
+      "title": "LE KIT R34",
+      "items": [
+       {
+        "label": "Jantes 19\" + étriers rouges",
+        "state": "done"
+       },
+       {
+        "label": "Aileron, splitter, diffuseur",
+        "state": "done"
+       },
+       {
+        "label": "Phares + néons bleus, plaque jaune",
+        "state": "done"
+       },
+       {
+        "label": "Sièges carbone + flammes bleues",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 3,
+     "start": 30.0,
+     "end": 38.3
+    },
+    {
+     "title": "Règle le moteur",
+     "chapter": 3,
+     "start": 38.3,
+     "end": 39.6
+    },
+    {
+     "chapter": 0,
+     "title": "La Skyline de Brian",
+     "start": 39.6,
+     "end": 44.076
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/skyline/bg0.mp4",
+     "from": 0,
+     "to": 44.076
+    }
+   ],
+   "voice": "neon/skyline/voice.wav",
+   "captions": "neon/skyline/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "video",
+   "durationInSeconds": 44.076,
+   "thumb": {
+    "style": "postcard",
+    "image": "neon/ext_skyline/thumb.jpg",
+    "focus": "50% 50%",
+    "kicker": "GTA 6 · Souvenir de Starfish Island",
+    "stamp": "LEONIDA",
+    "italic": [
+     1
+    ],
+    "lines": [
+     {
+      "text": "La Skyline",
+      "size": 140
+     },
+     {
+      "text": "de Paul Walker",
+      "color": "primary",
+      "size": 115
+     },
+     {
+      "text": "dans GTA 6.",
+      "size": 130
+     }
+    ]
+   },
+   "music": "neon/skyline/music/synthwave_01.mp3",
+   "musicVolume": 0.08
+  }
  }
 ]

@@ -63,7 +63,7 @@ export type NeonProps = {
   musicVolume?: number;
   sfx: boolean;
   subscribeAt?: number; // fraction de la duree ou apparait le bouton "Abonne-toi" (sans voix), ex. 0.3
-  layout?: "card" | "full" | "wide"; // full = capture du jeu en plein ecran (zoom lent) + cartes en surimpression
+  layout?: "card" | "full" | "wide" | "video"; // full = capture du jeu en plein ecran (zoom lent) + cartes en surimpression
   transition?: "air" | "synth" | "whoosh"; // son des transitions (defaut air ; whoosh = ancien bruit blanc)
   durationInSeconds: number;
   thumb?: Thumb;

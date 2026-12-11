@@ -1,0 +1,301 @@
+{
+ "lang": "fr",
+ "target_wpm": 190,
+ "max_pause": 0.45,
+ "tail": 1.0,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "video",
+ "voice_text": "Tu peux recréer la Skyline R trente-quatre de Paul Walker, celle de 2 Fast 2 Furious, dans GTA six. Un, la voiture. Va à Starfish Island, à cette adresse. Ouvre le portail et entre : près de la maison, il y a une Skyline R trente-deux. C'est elle qu'on va transformer. Vole-la et sors par le portail. Deux, la peinture. Direction Vice Vinyl : peinture Mercury métallisé, et ces bandes bleues sur le côté. Enregistre la vidéo : tu vas en avoir besoin pour les pièces. Trois, le kit. Chez Vice Auto Customs, on termine. Il y a beaucoup de pièces : fais une capture d'écran de ce tableau. Jantes, aileron, phares bleus, néons bleus si tu les as débloqués, et un échappement qui crache des flammes bleues. Règle le moteur comme tu veux, et voilà : la Skyline de Brian O'Conner dans ton garage.",
+ "music": "projects/_music/synthwave_01.mp3",
+ "music_volume": 0.08,
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "GTA VI",
+   "GTA 6"
+  ],
+  [
+   "R trente-quatre",
+   "R34"
+  ],
+  [
+   "R trente-deux",
+   "R32"
+  ],
+  [
+   "R34",
+   "R34"
+  ],
+  [
+   "tu peux",
+   "Tu peux"
+  ],
+  [
+   "DeFastDeFurious,",
+   "2 Fast 2 Furious,"
+  ],
+  [
+   "1. La voiture.",
+   "Un, la voiture."
+  ],
+  [
+   "2. La peinture.",
+   "Deux, la peinture."
+  ],
+  [
+   "3. Le kit.",
+   "Trois, le kit."
+  ],
+  [
+   "mercury métallisée",
+   "Mercury métallisé,"
+  ],
+  [
+   "et ses bandes",
+   "et ces bandes"
+  ],
+  [
+   "Jante, aileron, phare bleue, néon bleue",
+   "Jantes, aileron, phares bleus, néons bleus"
+  ],
+  [
+   "pièces, Fais",
+   "pièces. Fais"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "projects/blindees/img/shot.jpg"
+  }
+ ],
+ "scenes": [
+  {
+   "chapter": 0,
+   "instant": true,
+   "title": "La Skyline de Paul Walker"
+  },
+  {
+   "anchor": "la voiture",
+   "chapter": 1,
+   "flash": true,
+   "title": "La voiture",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "va à",
+   "title": "Starfish Island"
+  },
+  {
+   "anchor": "près de",
+   "title": "Une Skyline R32"
+  },
+  {
+   "anchor": "vole-la",
+   "title": "Vole-la"
+  },
+  {
+   "anchor": "la peinture",
+   "chapter": 2,
+   "flash": true,
+   "title": "La peinture",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "direction",
+   "title": "Vice Vinyl"
+  },
+  {
+   "anchor": "enregistre la",
+   "title": "Enregistre la vidéo !",
+   "card": {
+    "type": "stat",
+    "icon": "📌",
+    "label": "Enregistre la vidéo",
+    "sub": "Tu en auras besoin pour les pièces"
+   }
+  },
+  {
+   "anchor": "le kit",
+   "chapter": 3,
+   "flash": true,
+   "title": "Le kit",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "chez",
+   "title": "Vice Auto Customs"
+  },
+  {
+   "anchor": "capture",
+   "title": "Capture d'écran !",
+   "card": {
+    "type": "checklist",
+    "title": "LE KIT R34",
+    "items": [
+     {
+      "label": "Jantes 19\" + étriers rouges",
+      "state": "done"
+     },
+     {
+      "label": "Aileron, splitter, diffuseur",
+      "state": "done"
+     },
+     {
+      "label": "Phares + néons bleus, plaque jaune",
+      "state": "done"
+     },
+     {
+      "label": "Sièges carbone + flammes bleues",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "règle",
+   "title": "Règle le moteur"
+  },
+  {
+   "anchor": "et voilà",
+   "chapter": 0,
+   "title": "La Skyline de Brian"
+  }
+ ],
+ "retime": {
+  "source": "input/reel_b.mp4",
+  "band": [
+   935,
+   1060
+  ],
+  "segments": [
+   {
+    "src": [
+     0,
+     5.0
+    ]
+   },
+   {
+    "src": [
+     5.0,
+     7.5
+    ],
+    "anchor": "la voiture"
+   },
+   {
+    "src": [
+     7.5,
+     10.0
+    ],
+    "anchor": "va à"
+   },
+   {
+    "src": [
+     10.0,
+     15.0
+    ],
+    "anchor": "près de"
+   },
+   {
+    "src": [
+     15.0,
+     18.0
+    ],
+    "anchor": "vole-la"
+   },
+   {
+    "src": [
+     18.0,
+     20.0
+    ],
+    "anchor": "la peinture"
+   },
+   {
+    "src": [
+     20.0,
+     23.0
+    ],
+    "anchor": "direction"
+   },
+   {
+    "src": [
+     23.0,
+     26.0
+    ],
+    "anchor": "enregistre la"
+   },
+   {
+    "src": [
+     26.0,
+     28.0
+    ],
+    "anchor": "le kit"
+   },
+   {
+    "src": [
+     28.0,
+     31.0
+    ],
+    "anchor": "chez"
+   },
+   {
+    "src": [
+     31.0,
+     43.0
+    ],
+    "anchor": "capture"
+   },
+   {
+    "src": [
+     43.0,
+     48.0
+    ],
+    "anchor": "règle"
+   },
+   {
+    "src": [
+     48.0,
+     51.3
+    ],
+    "anchor": "et voilà"
+   }
+  ]
+ },
+ "thumb": {
+  "style": "postcard",
+  "image": "neon/ext_skyline/thumb.jpg",
+  "focus": "50% 50%",
+  "kicker": "GTA 6 · Souvenir de Starfish Island",
+  "stamp": "LEONIDA",
+  "italic": [
+   1
+  ],
+  "lines": [
+   {
+    "text": "La Skyline",
+    "size": 140
+   },
+   {
+    "text": "de Paul Walker",
+    "color": "primary",
+    "size": 115
+   },
+   {
+    "text": "dans GTA 6.",
+    "size": 130
+   }
+  ]
+ }
+}

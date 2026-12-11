@@ -207,7 +207,14 @@ export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voi
       ))}
       {layout === "card" && <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 40%, rgba(10,8,16,0.25), rgba(10,8,16,0.7))" }} />}
       {layout === "card" && <SynthGrid color={brand.colors.grid} />}
-      {layout !== "card" && (() => {
+      {/* layout "video" : la video source (recalee sur la voix) occupe tout l'ecran, sans flou ni grille */}
+      {layout === "video" && backgrounds.map((b, i) => (
+        <Sequence key={"v" + i} from={F(b.from)} durationInFrames={Math.max(1, F(b.to - b.from))}>
+          <OffthreadVideo src={staticFile(b.src)} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        </Sequence>
+      ))}
+      {layout === "video" && <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(8,6,14,0.82) 0%, rgba(8,6,14,0.35) 22%, rgba(8,6,14,0) 34%, rgba(8,6,14,0) 66%, rgba(8,6,14,0.55) 100%)" }} />}
+      {layout !== "card" && layout !== "video" && (() => {
         let last: { src: string; focus?: string } | null = null;
         return scenes.map((s, i) => {
           if (s.card?.type === "image") last = { src: s.card.src, focus: s.card.focus };

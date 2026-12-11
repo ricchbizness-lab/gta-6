@@ -1,0 +1,281 @@
+{
+ "lang": "fr",
+ "target_wpm": 190,
+ "max_pause": 0.45,
+ "tail": 1.0,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "video",
+ "voice_text": "Dans GTA six, il y a une supercar cachée avec des pneus et un pare-brise blindés : la meilleure voiture pour fuir. Un, où la trouver. Va à Peacock Estate, devant cette villa. Saute le mur de gauche et longe la propriété jusqu'à l'avant : à gauche, il y a deux garages. Force la porte, et la voilà : la Tsunami Zorrusso. Une des plus belles voitures du jeu, et une des plus rapides. Enregistre la vidéo : la partie trois t'évite de la perdre. Bonus : sur le mur derrière, une batte de baseball légendaire, la Candy Suxxx. Deux, la voler. Ouvre-la avec le clonage de clé, et sors de la propriété. Trois, la garder. Va au Pay 'n' Spray : l'enregistrement coûte quatre-vingt-sept mille quatre cents dollars. Et regarde : les pneus et le pare-brise encaissent les balles. La voiture parfaite pour tes braquages.",
+ "music": "projects/_music/energie_01.mp3",
+ "music_volume": 0.07,
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "GTA VI",
+   "GTA 6"
+  ],
+  [
+   "R trente-quatre",
+   "R34"
+  ],
+  [
+   "R trente-deux",
+   "R32"
+  ],
+  [
+   "R34",
+   "R34"
+  ],
+  [
+   "Picoc Estat",
+   "Peacock Estate"
+  ],
+  [
+   "Sote",
+   "Saute"
+  ],
+  [
+   "pare-brise blindé,",
+   "pare-brise blindés,"
+  ],
+  [
+   "1. Où la trouver ?",
+   "Un, où la trouver."
+  ],
+  [
+   "2. La voler ?",
+   "Deux, la voler."
+  ],
+  [
+   "3. La garder.",
+   "Trois, la garder."
+  ],
+  [
+   "partie droite évite",
+   "partie 3 t'évite"
+  ],
+  [
+   "Candice Sucsucs.",
+   "Candy Suxxx."
+  ],
+  [
+   "Painspray.",
+   "Pay 'n' Spray."
+  ],
+  [
+   "sort de",
+   "sors de"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "projects/blindees/img/shot.jpg"
+  }
+ ],
+ "scenes": [
+  {
+   "chapter": 0,
+   "instant": true,
+   "title": "Supercar blindée"
+  },
+  {
+   "anchor": "la meilleure",
+   "title": "Pneus + pare-brise blindés"
+  },
+  {
+   "anchor": "où la",
+   "chapter": 1,
+   "flash": true,
+   "title": "Où la trouver",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "va à",
+   "title": "Peacock Estate"
+  },
+  {
+   "anchor": "mur de gauche",
+   "title": "Mur de gauche"
+  },
+  {
+   "anchor": "force",
+   "title": "Tsunami Zorrusso"
+  },
+  {
+   "anchor": "une des plus belles",
+   "title": "Belle et rapide"
+  },
+  {
+   "anchor": "enregistre la",
+   "title": "Enregistre la vidéo !",
+   "card": {
+    "type": "stat",
+    "icon": "📌",
+    "label": "Enregistre la vidéo",
+    "sub": "La partie 3 t'évite de la perdre"
+   }
+  },
+  {
+   "anchor": "bonus",
+   "title": "Bonus : batte légendaire"
+  },
+  {
+   "anchor": "la voler",
+   "chapter": 2,
+   "flash": true,
+   "title": "La voler",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "ouvre-la",
+   "title": "Clonage de clé"
+  },
+  {
+   "anchor": "la garder",
+   "chapter": 3,
+   "flash": true,
+   "title": "La garder",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "va au",
+   "title": "87 400 $",
+   "card": {
+    "type": "stat",
+    "icon": "🧾",
+    "label": "Pay 'n' Spray : 87 400 $",
+    "sub": "Pour l'enregistrer"
+   }
+  },
+  {
+   "anchor": "et regarde",
+   "title": "Les balles rebondissent"
+  },
+  {
+   "anchor": "la voiture parfaite",
+   "chapter": 0,
+   "title": "Parfaite pour tes braquages"
+  }
+ ],
+ "retime": {
+  "source": "input/reel_a.mp4",
+  "band": [
+   930,
+   1160
+  ],
+  "segments": [
+   {
+    "src": [
+     0,
+     4.2
+    ]
+   },
+   {
+    "src": [
+     4.2,
+     9.0
+    ],
+    "anchor": "la meilleure"
+   },
+   {
+    "src": [
+     9.0,
+     13.0
+    ],
+    "anchor": "va à"
+   },
+   {
+    "src": [
+     13.0,
+     19.0
+    ],
+    "anchor": "mur de gauche"
+   },
+   {
+    "src": [
+     19.0,
+     22.0
+    ],
+    "anchor": "force"
+   },
+   {
+    "src": [
+     22.0,
+     25.0
+    ],
+    "anchor": "une des plus belles"
+   },
+   {
+    "src": [
+     25.0,
+     27.0
+    ],
+    "anchor": "enregistre la"
+   },
+   {
+    "src": [
+     27.0,
+     31.0
+    ],
+    "anchor": "bonus"
+   },
+   {
+    "src": [
+     31.0,
+     34.0
+    ],
+    "anchor": "ouvre-la"
+   },
+   {
+    "src": [
+     34.0,
+     39.0
+    ],
+    "anchor": "va au"
+   },
+   {
+    "src": [
+     39.0,
+     46.8
+    ],
+    "anchor": "et regarde"
+   }
+  ]
+ },
+ "thumb": {
+  "style": "mission",
+  "image": "neon/ext_zorrusso/thumb.jpg",
+  "focus": "50% 50%",
+  "kicker": "GTA 6 · PEACOCK ESTATE",
+  "stars": 4,
+  "lines": [
+   {
+    "text": "La supercar",
+    "size": 150
+   },
+   {
+    "text": "blindée",
+    "color": "primary",
+    "size": 170
+   },
+   {
+    "text": "cachée",
+    "size": 150
+   }
+  ],
+  "objective": "Vole *la Zorrusso*."
+ }
+}

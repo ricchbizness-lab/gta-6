@@ -245,6 +245,49 @@ def main(pid):
             cur = {"idx": b, "from": sc["start"], "to": sc["end"]}
             bgs.append(cur)
     backgrounds = []
+    rt = script.get("retime")
+    if rt:
+        # Video source recalee sur la voix : chaque segment source [a, b] dure jusqu'a l'ancre suivante.
+        # Vitesse limitee a x0,67-x1,5 ; au-dela on coupe la fin du segment (trop long) ou on fige la
+        # derniere image (trop court). Les sous-titres incrustes de la source sont floutes (bande "band").
+        segs, posw, targets = rt["segments"], 0, []
+        for k, sg in enumerate(segs):
+            if k == 0:
+                targets.append(0.0); continue
+            pat = [norm(x) for x in sg["anchor"].split()]
+            hit = next((i for i in range(posw, len(toks) - len(pat) + 1)
+                        if all(toks[i + j] == p or (len(p) >= 5 and toks[i + j].startswith(p)) for j, p in enumerate(pat))), None)
+            if hit is None:
+                sys.exit(f"retime : ancre introuvable '{sg['anchor']}'")
+            posw = hit + len(pat)
+            targets.append(max(0.0, words[hit]["start"] - 0.05))
+        targets.append(total)
+        y0, y1 = rt.get("band", [0, 0])
+        tmp = work / "retime"; tmp.mkdir(exist_ok=True)
+        parts = []
+        for k, sg in enumerate(segs):
+            a, b = sg["src"]; tgt = targets[k + 1] - targets[k]
+            r = tgt / (b - a)
+            if r < 0.667:
+                b = a + tgt / 0.667; r = 0.667
+            pad = 0.0
+            if r > 1.5:
+                pad = tgt - (b - a) * 1.5; r = 1.5
+            vf = f"trim={a}:{b},setpts={r:.4f}*(PTS-STARTPTS)"
+            if y1 > y0:
+                vf += f",split[m][c];[c]crop=iw:{y1 - y0}:0:{y0},boxblur=22:3[bl];[m][bl]overlay=0:{y0}"
+            vf += f",scale=1080:1920,fps=30" + (f",tpad=stop_mode=clone:stop_duration={pad:.3f}" if pad > 0 else "")
+            out = tmp / f"p{k:02d}.mp4"
+            run(["ffmpeg", "-y", "-nostdin", "-i", ROOT / rt["source"], "-an", "-filter_complex", vf, "-t", f"{tgt:.3f}",
+                 "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-pix_fmt", "yuv420p", out])
+            parts.append(out)
+            print(f"segment {k} : source {a:.1f}-{b:.1f}s -> {tgt:.1f}s (x{1 / r:.2f}{', fige ' + format(pad, '.1f') + 's' if pad else ''})")
+        lst = tmp / "list.txt"
+        lst.write_text("".join(f"file '{p}'\n" for p in parts))
+        dst = pub / "bg0.mp4"
+        run(["ffmpeg", "-y", "-nostdin", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", dst])
+        backgrounds = [{"src": f"neon/{pid}/bg0.mp4", "from": 0, "to": total}]
+        bgs = []
     for k, g in enumerate(bgs):
         src = script["backgrounds"][g["idx"]]
         dst = pub / f"bg{k}.mp4"
