@@ -5433,7 +5433,7 @@
       "size": 150
      }
     ],
-    "objective": "Vole *la Zorrusso*."
+    "objective": "Objectif : récupère *la Zorrusso*."
    },
    "music": "neon/zorrusso/music/energie_01.mp3",
    "musicVolume": 0.07
