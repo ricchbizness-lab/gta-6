@@ -1,0 +1,319 @@
+{
+ "lang": "fr",
+ "target_wpm": 190,
+ "max_pause": 0.45,
+ "tail": 1.0,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "wide",
+ "music": "projects/_music/energie_01.mp3",
+ "music_volume": 0.07,
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "GTA VI",
+   "GTA 6"
+  ],
+  [
+   "1.",
+   "Un,"
+  ],
+  [
+   "2.",
+   "Deux,"
+  ],
+  [
+   "3.",
+   "Trois,"
+  ],
+  [
+   "du cartel",
+   "du Cartel"
+  ],
+  [
+   "Le clonneur de clés.",
+   "le cloneur de clé."
+  ],
+  [
+   "clonneur",
+   "cloneur"
+  ],
+  [
+   "Heeders,",
+   "Heders."
+  ],
+  [
+   "Heeders",
+   "Heders"
+  ],
+  [
+   "rose, à l'intérieur du butin",
+   "rose. À l'intérieur, du butin"
+  ],
+  [
+   "« Credit check »",
+   "Credit Check"
+  ],
+  [
+   "Credit check",
+   "Credit Check"
+  ],
+  [
+   "pack d'encre",
+   "packs d'encre"
+  ],
+  [
+   "indispensables",
+   "indispensable"
+  ],
+  [
+   "Amunation",
+   "Ammu-Nation"
+  ],
+  [
+   "Léonida",
+   "Leonida"
+  ],
+  [
+   "de prêt.",
+   "de prêts."
+  ],
+  [
+   "Un, La disqueuse.",
+   "Un, la disqueuse."
+  ],
+  [
+   "Trois, Le brouilleur.",
+   "Trois, le brouilleur."
+  ],
+  [
+   "chapitre Trois, de",
+   "chapitre 3 de"
+  ],
+  [
+   "débloques Trois, outils",
+   "débloques 3 outils"
+  ],
+  [
+   "Heders. elle",
+   "Heders. Elle"
+  ],
+  [
+   "Leonida Garde",
+   "Leonida. Garde"
+  ],
+  [
+   "Check tu",
+   "Check, tu"
+  ],
+  [
+   "d'encre Il",
+   "d'encre. Il"
+  ],
+  [
+   "Ammu-Nation Trois",
+   "Ammu-Nation. Trois"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "remotion/public/neon/ext_ch3/eq_cutoff.jpg"
+  }
+ ],
+ "voice_text": "Au chapitre trois de GTA six, tu débloques trois outils qui changent tout, et plein de joueurs ne s'en servent pas. Un, la disqueuse. Tu la reçois dans la mission Meet the Heders. Elle découpe les cadenas des conteneurs dans tout Leonida : garde l'aiguille dans la zone rose. À l'intérieur, du butin, et parfois même des voitures. Deux, le cloneur de clé. Randy te le donne quand tu voles la Zorrusso pour lui. C'est une appli qui pirate les voitures sans clé : tu peux enfin voler les voitures de luxe. Et Randy rachète même celles qui ont un traceur. Enregistre la vidéo : le troisième outil, c'est celui qui ouvre les banques. Trois, le brouilleur. Après la mission Credit Check, tu obtiens le brouilleur de packs d'encre. Il désactive les pièges à encre des billets : indispensable pour braquer une banque ou une boutique de prêts. Et en bonus, les bombes collantes arrivent chez Ammu-Nation. Trois outils, et tout Leonida devient ton terrain de jeu.",
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "3 outils du chapitre 3",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/eq_cutoff.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "plein de",
+   "title": "Tu t'en sers ?",
+   "card": {
+    "type": "checklist",
+    "title": "CHAPITRE 3",
+    "items": [
+     {
+      "label": "La disqueuse",
+      "state": "done"
+     },
+     {
+      "label": "Le cloneur de clé",
+      "state": "done"
+     },
+     {
+      "label": "Le brouilleur",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "la disqueuse",
+   "chapter": 1,
+   "flash": true,
+   "title": "La disqueuse",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "tu la reçois",
+   "title": "Meet the Heders",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/eq_cutoff.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "garde",
+   "title": "Zone rose",
+   "card": {
+    "type": "stat",
+    "icon": "🎯",
+    "label": "Aiguille dans la zone rose",
+    "sub": "Pour couper le cadenas"
+   }
+  },
+  {
+   "anchor": "à l'intérieur",
+   "title": "Butin et voitures",
+   "card": {
+    "type": "stat",
+    "icon": "📦",
+    "label": "Conteneurs",
+    "sub": "Butin, parfois des voitures"
+   }
+  },
+  {
+   "anchor": "le cloneur",
+   "chapter": 2,
+   "flash": true,
+   "title": "Le cloneur de clé",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "randy te",
+   "title": "Appli de piratage",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/eq_cloner.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "et randy",
+   "title": "Randy rachète tout",
+   "card": {
+    "type": "stat",
+    "icon": "🚗",
+    "label": "Randy rachète",
+    "sub": "Même avec traceur"
+   }
+  },
+  {
+   "anchor": "enregistre la",
+   "title": "Enregistre la vidéo !",
+   "card": {
+    "type": "stat",
+    "icon": "📌",
+    "label": "Enregistre la vidéo",
+    "sub": "Le 3e outil ouvre les banques"
+   }
+  },
+  {
+   "anchor": "le brouilleur",
+   "chapter": 3,
+   "flash": true,
+   "title": "Le brouilleur",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "après la mission",
+   "title": "Credit Check",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/eq_jammer.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "il désactive",
+   "title": "Banques débloquées",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/vault.jpg",
+    "focus": "50% 45%"
+   }
+  },
+  {
+   "anchor": "en bonus",
+   "title": "Bombes collantes",
+   "card": {
+    "type": "stat",
+    "icon": "💣",
+    "label": "Bombes collantes",
+    "sub": "Chez Ammu-Nation"
+   }
+  },
+  {
+   "anchor": "trois outils",
+   "chapter": 0,
+   "title": "Leonida est à toi",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/raul.jpg",
+    "focus": "50% 40%"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "gps",
+  "image": "neon/ext_ch3/eq_cutoff.jpg",
+  "focus": "40% 50%",
+  "kicker": "GTA 6 · CHAPITRE 3",
+  "lines": [
+   {
+    "text": "3 outils",
+    "size": 160
+   },
+   {
+    "text": "à débloquer",
+    "color": "primary",
+    "size": 118
+   },
+   {
+    "text": "au chapitre 3",
+    "size": 118
+   }
+  ],
+  "pin": {
+   "x": 620,
+   "y": 440,
+   "label": "Ammu-Nation"
+  },
+  "notif": {
+   "app": "Randy",
+   "text": "Nouvelle liste de voitures disponible",
+   "top": 720
+  }
+ }
+}

@@ -5630,5 +5630,992 @@
    "music": "neon/skyline/music/synthwave_01.mp3",
    "musicVolume": 0.08
   }
+ },
+ {
+  "id": "neon-missables",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Chapitre 3 : STOP !",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/heist.jpg",
+      "focus": "50% 40%"
+     },
+     "start": 0.0,
+     "end": 6.12
+    },
+    {
+     "title": "Point de non-retour",
+     "card": {
+      "type": "stat",
+      "icon": "⚠️",
+      "label": "Pas de rejouabilité",
+      "sub": "Certaines récompenses disparaissent"
+     },
+     "chapter": 0,
+     "start": 6.12,
+     "end": 12.48
+    },
+    {
+     "title": "Sauvegarde manuelle",
+     "card": {
+      "type": "stat",
+      "icon": "💾",
+      "label": "Sauvegarde manuelle",
+      "sub": "Avant le braquage du Cartel"
+     },
+     "chapter": 0,
+     "start": 12.48,
+     "end": 13.907
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "Les armes uniques",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 13.907,
+     "end": 15.42
+    },
+    {
+     "title": "Le pistolet de Monty",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/monty.jpg",
+      "focus": "50% 40%"
+     },
+     "chapter": 1,
+     "start": 15.42,
+     "end": 21.32
+    },
+    {
+     "title": "Le coffre de Nicole",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/nicole.jpg",
+      "focus": "60% 40%"
+     },
+     "chapter": 1,
+     "start": 21.32,
+     "end": 26.033
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "La course de Yago",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 26.033,
+     "end": 27.22
+    },
+    {
+     "title": "L'icône sablier",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/yago.jpg",
+      "focus": "55% 40%"
+     },
+     "chapter": 2,
+     "start": 27.22,
+     "end": 32.66
+    },
+    {
+     "title": "3 800 $",
+     "card": {
+      "type": "stat",
+      "icon": "🏁",
+      "label": "Course gagnée : 3 800 $",
+      "sub": "Avant qu'elle expire"
+     },
+     "chapter": 2,
+     "start": 32.66,
+     "end": 34.793
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "Et coche au fur et à mesure"
+     },
+     "chapter": 2,
+     "start": 34.793,
+     "end": 38.1
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Les extras",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 38.1,
+     "end": 38.86
+    },
+    {
+     "title": "La quête de Halifax",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/halifax.jpg",
+      "focus": "55% 40%"
+     },
+     "chapter": 3,
+     "start": 38.86,
+     "end": 41.8
+    },
+    {
+     "title": "Les 2 magazines",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/apart.jpg",
+      "focus": "50% 40%"
+     },
+     "chapter": 3,
+     "start": 41.8,
+     "end": 46.18
+    },
+    {
+     "title": "Devant le Y Hotel",
+     "card": {
+      "type": "checklist",
+      "title": "AVANT LE BRAQUAGE",
+      "items": [
+       {
+        "label": "Pistolet de Monty",
+        "state": "done"
+       },
+       {
+        "label": "Pistolet du coffre (Safe Word)",
+        "state": "done"
+       },
+       {
+        "label": "Course de Yago",
+        "state": "done"
+       },
+       {
+        "label": "Quête de Halifax",
+        "state": "done"
+       },
+       {
+        "label": "2 magazines + voitures du Y Hotel",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 3,
+     "start": 46.18,
+     "end": 51.2
+    },
+    {
+     "chapter": 0,
+     "title": "Une voiture gratuite…",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/growler.jpg",
+      "focus": "50% 50%"
+     },
+     "start": 51.2,
+     "end": 56.194
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/missables/bg0.mp4",
+     "from": 0.0,
+     "to": 56.194
+    }
+   ],
+   "voice": "neon/missables/voice.wav",
+   "captions": "neon/missables/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 56.194,
+   "thumb": {
+    "style": "mission",
+    "image": "neon/ext_ch3/heist.jpg",
+    "focus": "50% 40%",
+    "kicker": "GTA 6 · CHAPITRE 3",
+    "stars": 5,
+    "lines": [
+     {
+      "text": "Ne lance pas",
+      "size": 140
+     },
+     {
+      "text": "le braquage",
+      "color": "primary",
+      "size": 150
+     },
+     {
+      "text": "avant ça",
+      "size": 150
+     }
+    ],
+    "objective": "Récupère *tout* avant le Cartel."
+   },
+   "music": "neon/missables/music/mystere_01.mp3",
+   "musicVolume": 0.095
+  }
+ },
+ {
+  "id": "neon-growler",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Voiture gratuite cachée",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/growler.jpg",
+      "focus": "50% 50%"
+     },
+     "start": 0.0,
+     "end": 4.56
+    },
+    {
+     "title": "Derrière un mot de passe",
+     "card": {
+      "type": "stat",
+      "icon": "🔒",
+      "label": "Un mot de passe",
+      "sub": "Caché dans l'appart"
+     },
+     "chapter": 0,
+     "start": 4.56,
+     "end": 6.34
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "L'ordinateur",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 6.34,
+     "end": 6.915
+    },
+    {
+     "title": "L'appart de Bayside",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/apart.jpg",
+      "focus": "50% 40%"
+     },
+     "chapter": 1,
+     "start": 6.915,
+     "end": 11.48
+    },
+    {
+     "title": "3 questions",
+     "card": {
+      "type": "stat",
+      "icon": "💻",
+      "label": "L'ordinateur de Vanessa",
+      "sub": "3 questions de sécurité"
+     },
+     "chapter": 1,
+     "start": 11.48,
+     "end": 17.28
+    },
+    {
+     "title": "Capture d'écran !",
+     "card": {
+      "type": "checklist",
+      "title": "LES RÉPONSES",
+      "items": [
+       {
+        "label": "1 : Muffins",
+        "state": "done"
+       },
+       {
+        "label": "2 : Queen",
+        "state": "done"
+       },
+       {
+        "label": "3 : 15",
+        "state": "done"
+       },
+       {
+        "label": "Code du garage : 92665",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 1,
+     "start": 17.28,
+     "end": 19.107
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Le garage",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 19.107,
+     "end": 19.849
+    },
+    {
+     "title": "Del Rio Boulevard",
+     "card": {
+      "type": "stat",
+      "icon": "📍",
+      "label": "Del Rio Boulevard",
+      "sub": "La Perle · code 92665"
+     },
+     "chapter": 2,
+     "start": 19.849,
+     "end": 23.18
+    },
+    {
+     "title": "La Growler rose",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/growler.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 2,
+     "start": 23.18,
+     "end": 26.97
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Attention",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 26.97,
+     "end": 27.7
+    },
+    {
+     "title": "Avant le braquage",
+     "card": {
+      "type": "stat",
+      "icon": "⏳",
+      "label": "Avant la fin du chapitre 3",
+      "sub": "Sinon l'ordinateur disparaît"
+     },
+     "chapter": 3,
+     "start": 27.7,
+     "end": 33.56
+    },
+    {
+     "chapter": 0,
+     "title": "Gratuit, en 2 minutes",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/growler.jpg",
+      "focus": "50% 50%"
+     },
+     "start": 33.56,
+     "end": 37.415
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/growler/bg0.mp4",
+     "from": 0.0,
+     "to": 37.415
+    }
+   ],
+   "voice": "neon/growler/voice.wav",
+   "captions": "neon/growler/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 37.415,
+   "thumb": {
+    "style": "postcard",
+    "image": "neon/ext_ch3/growler.jpg",
+    "focus": "50% 55%",
+    "kicker": "GTA 6 · Souvenir de La Perle",
+    "stamp": "LEONIDA",
+    "italic": [
+     1
+    ],
+    "lines": [
+     {
+      "text": "Voiture",
+      "size": 140
+     },
+     {
+      "text": "+ garage gratuits",
+      "color": "primary",
+      "size": 110
+     },
+     {
+      "text": "au chapitre 3.",
+      "size": 120
+     }
+    ]
+   },
+   "music": "neon/growler/music/synthwave_01.mp3",
+   "musicVolume": 0.08
+  }
+ },
+ {
+  "id": "neon-nicole",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "⚠️ Spoiler chapitre 3",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/nicole.jpg",
+      "focus": "60% 40%"
+     },
+     "start": 0.0,
+     "end": 4.0
+    },
+    {
+     "title": "La fuite du Cartel",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/nicoledeath.jpg",
+      "focus": "50% 40%"
+     },
+     "chapter": 0,
+     "start": 4.0,
+     "end": 6.735
+    },
+    {
+     "title": "Le braquage parfait",
+     "card": {
+      "type": "stat",
+      "icon": "💎",
+      "label": "Le braquage parfait",
+      "sub": "Une autre fin existe"
+     },
+     "chapter": 0,
+     "start": 6.735,
+     "end": 9.753
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "La préparation",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 9.753,
+     "end": 10.68
+    },
+    {
+     "title": "Les 4 préparations",
+     "card": {
+      "type": "checklist",
+      "title": "AVANT LE BRAQUAGE",
+      "items": [
+       {
+        "label": "Company Property : caisses intactes",
+        "state": "done"
+       },
+       {
+        "label": "The Missing Link : toutes les infos",
+        "state": "done"
+       },
+       {
+        "label": "Safe Word : entraînement au coffre",
+        "state": "done"
+       },
+       {
+        "label": "Hidden Charges : 3 antennes",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 1,
+     "start": 10.68,
+     "end": 21.12
+    },
+    {
+     "title": "Plus de temps",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/heist.jpg",
+      "focus": "50% 40%"
+     },
+     "chapter": 1,
+     "start": 21.12,
+     "end": 23.1
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "💾",
+      "label": "Enregistre + sauvegarde",
+      "sub": "Le braquage ne se rejoue pas"
+     },
+     "chapter": 1,
+     "start": 23.1,
+     "end": 29.1
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "L'alarme",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 29.1,
+     "end": 29.74
+    },
+    {
+     "title": "Alarme désactivée",
+     "card": {
+      "type": "stat",
+      "icon": "🔕",
+      "label": "Attends « alarme désactivée »",
+      "sub": "Avant d'assommer Lex"
+     },
+     "chapter": 2,
+     "start": 29.74,
+     "end": 33.02
+    },
+    {
+     "title": "Le toit",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/roof.jpg",
+      "focus": "45% 40%"
+     },
+     "chapter": 2,
+     "start": 33.02,
+     "end": 37.107
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Le coffre",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 37.107,
+     "end": 38.04
+    },
+    {
+     "title": "Le câble, vite !",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/safe.jpg",
+      "focus": "50% 45%"
+     },
+     "chapter": 3,
+     "start": 38.04,
+     "end": 41.16
+    },
+    {
+     "title": "10 liasses = 10 M$",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/vaultopen.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 3,
+     "start": 41.16,
+     "end": 44.84
+    },
+    {
+     "chapter": 0,
+     "title": "Nicole survit",
+     "card": {
+      "type": "stat",
+      "icon": "💰",
+      "label": "Ta part : 150 000 $",
+      "sub": "Au lieu de 100 000 $"
+     },
+     "start": 44.84,
+     "end": 51.444
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/nicole/bg0.mp4",
+     "from": 0.0,
+     "to": 51.444
+    }
+   ],
+   "voice": "neon/nicole/voice.wav",
+   "captions": "neon/nicole/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 51.444,
+   "thumb": {
+    "style": "mission",
+    "image": "neon/ext_ch3/nicole.jpg",
+    "focus": "65% 35%",
+    "kicker": "GTA 6 · ⚠️ SPOILER CHAPITRE 3",
+    "stars": 4,
+    "lines": [
+     {
+      "text": "Nicole",
+      "size": 170
+     },
+     {
+      "text": "peut survivre",
+      "color": "primary",
+      "size": 140
+     },
+     {
+      "text": "voici comment",
+      "size": 120
+     }
+    ],
+    "objective": "Réussis *le braquage parfait*."
+   },
+   "music": "neon/nicole/music/mystere_01.mp3",
+   "musicVolume": 0.095
+  }
+ },
+ {
+  "id": "neon-outils",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "3 outils du chapitre 3",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/eq_cutoff.jpg",
+      "focus": "50% 50%"
+     },
+     "start": 0.0,
+     "end": 3.92
+    },
+    {
+     "title": "Tu t'en sers ?",
+     "card": {
+      "type": "checklist",
+      "title": "CHAPITRE 3",
+      "items": [
+       {
+        "label": "La disqueuse",
+        "state": "done"
+       },
+       {
+        "label": "Le cloneur de clé",
+        "state": "done"
+       },
+       {
+        "label": "Le brouilleur",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 0,
+     "start": 3.92,
+     "end": 5.913
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "La disqueuse",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 5.913,
+     "end": 6.94
+    },
+    {
+     "title": "Meet the Heders",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/eq_cutoff.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 1,
+     "start": 6.94,
+     "end": 12.01
+    },
+    {
+     "title": "Zone rose",
+     "card": {
+      "type": "stat",
+      "icon": "🎯",
+      "label": "Aiguille dans la zone rose",
+      "sub": "Pour couper le cadenas"
+     },
+     "chapter": 1,
+     "start": 12.01,
+     "end": 13.864
+    },
+    {
+     "title": "Butin et voitures",
+     "card": {
+      "type": "stat",
+      "icon": "📦",
+      "label": "Conteneurs",
+      "sub": "Butin, parfois des voitures"
+     },
+     "chapter": 1,
+     "start": 13.864,
+     "end": 17.48
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Le cloneur de clé",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 17.48,
+     "end": 19.26
+    },
+    {
+     "title": "Appli de piratage",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/eq_cloner.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 2,
+     "start": 19.26,
+     "end": 26.62
+    },
+    {
+     "title": "Randy rachète tout",
+     "card": {
+      "type": "stat",
+      "icon": "🚗",
+      "label": "Randy rachète",
+      "sub": "Même avec traceur"
+     },
+     "chapter": 2,
+     "start": 26.62,
+     "end": 29.1
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "Le 3e outil ouvre les banques"
+     },
+     "chapter": 2,
+     "start": 29.1,
+     "end": 34.22
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Le brouilleur",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 34.22,
+     "end": 35.24
+    },
+    {
+     "title": "Credit Check",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/eq_jammer.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 3,
+     "start": 35.24,
+     "end": 38.42
+    },
+    {
+     "title": "Banques débloquées",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/vault.jpg",
+      "focus": "50% 45%"
+     },
+     "chapter": 3,
+     "start": 38.42,
+     "end": 43.62
+    },
+    {
+     "title": "Bombes collantes",
+     "card": {
+      "type": "stat",
+      "icon": "💣",
+      "label": "Bombes collantes",
+      "sub": "Chez Ammu-Nation"
+     },
+     "chapter": 3,
+     "start": 43.62,
+     "end": 46.04
+    },
+    {
+     "chapter": 0,
+     "title": "Leonida est à toi",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch3/raul.jpg",
+      "focus": "50% 40%"
+     },
+     "start": 46.04,
+     "end": 50.111
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/outils/bg0.mp4",
+     "from": 0.0,
+     "to": 50.111
+    }
+   ],
+   "voice": "neon/outils/voice.wav",
+   "captions": "neon/outils/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 50.111,
+   "thumb": {
+    "style": "gps",
+    "image": "neon/ext_ch3/eq_cutoff.jpg",
+    "focus": "40% 50%",
+    "kicker": "GTA 6 · CHAPITRE 3",
+    "lines": [
+     {
+      "text": "3 outils",
+      "size": 160
+     },
+     {
+      "text": "à débloquer",
+      "color": "primary",
+      "size": 118
+     },
+     {
+      "text": "au chapitre 3",
+      "size": 118
+     }
+    ],
+    "pin": {
+     "x": 620,
+     "y": 440,
+     "label": "Ammu-Nation"
+    },
+    "notif": {
+     "app": "Randy",
+     "text": "Nouvelle liste de voitures disponible",
+     "top": 720
+    }
+   },
+   "music": "neon/outils/music/energie_01.mp3",
+   "musicVolume": 0.07
+  }
  }
 ]

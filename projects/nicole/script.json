@@ -1,0 +1,265 @@
+{
+ "lang": "fr",
+ "target_wpm": 190,
+ "max_pause": 0.45,
+ "tail": 1.0,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "wide",
+ "music": "projects/_music/mystere_01.mp3",
+ "music_volume": 0.095,
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "GTA VI",
+   "GTA 6"
+  ],
+  [
+   "1.",
+   "Un,"
+  ],
+  [
+   "2.",
+   "Deux,"
+  ],
+  [
+   "3.",
+   "Trois,"
+  ],
+  [
+   "du cartel",
+   "du Cartel"
+  ],
+  [
+   "Safe World",
+   "Safe Word"
+  ],
+  [
+   "Alarm désactivé",
+   "alarme désactivée"
+  ],
+  [
+   "l'ex,",
+   "Lex,"
+  ],
+  [
+   "Un, La préparation.",
+   "Un, la préparation."
+  ],
+  [
+   "Deux, L'alarme.",
+   "Deux, l'alarme."
+  ],
+  [
+   "Trois, Le coffre.",
+   "Trois, le coffre."
+  ],
+  [
+   "chapitre Trois, dans",
+   "chapitre 3, dans"
+  ],
+  [
+   "Cartel Pourtant",
+   "Cartel. Pourtant"
+  ],
+  [
+   "Safe Word Et",
+   "Safe Word. Et"
+  ],
+  [
+   "notification « alarme désactivée »",
+   "notification alarme désactivée"
+  ],
+  [
+   "« Alarm désactivé »",
+   "alarme désactivée"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "remotion/public/neon/ext_ch3/vault.jpg"
+  }
+ ],
+ "voice_text": "Spoiler du chapitre trois : dans GTA six, Nicole n'est pas obligée de mourir. La plupart des joueurs la perdent pendant la fuite du braquage du Cartel. Pourtant il existe une autre fin : le braquage parfait. Un, la préparation. Dans Company Property, garde toutes les caisses intactes. Dans The Missing Link, récupère toutes les infos de Monty. Entraîne-toi au coffre dans Safe Word. Et dans Hidden Charges, fais sauter les trois antennes relais. Chaque préparation te donne plus de temps. Enregistre la vidéo, et fais une sauvegarde manuelle avant de lancer le braquage : tu ne pourras pas le rejouer. Deux, l'alarme. Attends la notification alarme désactivée avant d'assommer Lex. Puis monte sur le toit et neutralise les gardes avant qu'ils atteignent l'alarme de secours. Trois, le coffre. Accroche le câble de sécurité le plus vite possible, et fonce sur les dix grosses liasses au centre : un million chacune. Laisse les petits billets. Les dix liasses, et Nicole s'en sort vivante. Ta part passe même de cent mille à cent cinquante mille dollars.",
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "⚠️ Spoiler chapitre 3",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/nicole.jpg",
+    "focus": "60% 40%"
+   }
+  },
+  {
+   "anchor": "la plupart",
+   "title": "La fuite du Cartel",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/nicoledeath.jpg",
+    "focus": "50% 40%"
+   }
+  },
+  {
+   "anchor": "pourtant",
+   "title": "Le braquage parfait",
+   "card": {
+    "type": "stat",
+    "icon": "💎",
+    "label": "Le braquage parfait",
+    "sub": "Une autre fin existe"
+   }
+  },
+  {
+   "anchor": "la préparation",
+   "chapter": 1,
+   "flash": true,
+   "title": "La préparation",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "dans company",
+   "title": "Les 4 préparations",
+   "card": {
+    "type": "checklist",
+    "title": "AVANT LE BRAQUAGE",
+    "items": [
+     {
+      "label": "Company Property : caisses intactes",
+      "state": "done"
+     },
+     {
+      "label": "The Missing Link : toutes les infos",
+      "state": "done"
+     },
+     {
+      "label": "Safe Word : entraînement au coffre",
+      "state": "done"
+     },
+     {
+      "label": "Hidden Charges : 3 antennes",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "chaque",
+   "title": "Plus de temps",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/heist.jpg",
+    "focus": "50% 40%"
+   }
+  },
+  {
+   "anchor": "enregistre la",
+   "title": "Enregistre la vidéo !",
+   "card": {
+    "type": "stat",
+    "icon": "💾",
+    "label": "Enregistre + sauvegarde",
+    "sub": "Le braquage ne se rejoue pas"
+   }
+  },
+  {
+   "anchor": "l'alarme",
+   "chapter": 2,
+   "flash": true,
+   "title": "L'alarme",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "attends",
+   "title": "Alarme désactivée",
+   "card": {
+    "type": "stat",
+    "icon": "🔕",
+    "label": "Attends « alarme désactivée »",
+    "sub": "Avant d'assommer Lex"
+   }
+  },
+  {
+   "anchor": "puis monte",
+   "title": "Le toit",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/roof.jpg",
+    "focus": "45% 40%"
+   }
+  },
+  {
+   "anchor": "le coffre",
+   "chapter": 3,
+   "flash": true,
+   "title": "Le coffre",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "accroche",
+   "title": "Le câble, vite !",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/safe.jpg",
+    "focus": "50% 45%"
+   }
+  },
+  {
+   "anchor": "10 grosses",
+   "title": "10 liasses = 10 M$",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/vaultopen.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "les 10 liasses",
+   "chapter": 0,
+   "title": "Nicole survit",
+   "card": {
+    "type": "stat",
+    "icon": "💰",
+    "label": "Ta part : 150 000 $",
+    "sub": "Au lieu de 100 000 $"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "mission",
+  "image": "neon/ext_ch3/nicole.jpg",
+  "focus": "65% 35%",
+  "kicker": "GTA 6 · ⚠️ SPOILER CHAPITRE 3",
+  "stars": 4,
+  "lines": [
+   {
+    "text": "Nicole",
+    "size": 170
+   },
+   {
+    "text": "peut survivre",
+    "color": "primary",
+    "size": 140
+   },
+   {
+    "text": "voici comment",
+    "size": 120
+   }
+  ],
+  "objective": "Réussis *le braquage parfait*."
+ }
+}

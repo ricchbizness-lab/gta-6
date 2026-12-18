@@ -1,0 +1,278 @@
+{
+ "lang": "fr",
+ "target_wpm": 190,
+ "max_pause": 0.45,
+ "tail": 1.0,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "wide",
+ "music": "projects/_music/mystere_01.mp3",
+ "music_volume": 0.095,
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "GTA VI",
+   "GTA 6"
+  ],
+  [
+   "1.",
+   "Un,"
+  ],
+  [
+   "2.",
+   "Deux,"
+  ],
+  [
+   "3.",
+   "Trois,"
+  ],
+  [
+   "situé au chapitre 3 de",
+   "Si tu es au chapitre 3 de"
+  ],
+  [
+   "situé au chapitre Trois, de",
+   "Si tu es au chapitre 3 de"
+  ],
+  [
+   "Safe World",
+   "Safe Word"
+  ],
+  [
+   "Gagne là,",
+   "Gagne-la,"
+  ],
+  [
+   "3800 dollars",
+   "3 800 dollars"
+  ],
+  [
+   "du cartel",
+   "du Cartel"
+  ],
+  [
+   "Y-Hotel",
+   "Y Hotel"
+  ],
+  [
+   "Un, Les armes",
+   "Un, les armes"
+  ],
+  [
+   "Deux, La course",
+   "Deux, la course"
+  ],
+  [
+   "Trois, Les extras",
+   "Trois, les extras"
+  ],
+  [
+   "dollars Enregistre",
+   "dollars. Enregistre"
+  ],
+  [
+   "extras Rappelle",
+   "extras. Rappelle"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "remotion/public/neon/ext_ch3/heist.jpg"
+  }
+ ],
+ "voice_text": "Si tu es au chapitre trois de GTA six, ne lance surtout pas le braquage du Cartel avant d'avoir vu ça. Ce braquage est un point de non-retour : il n'y a pas de menu pour rejouer les missions, et certaines récompenses disparaissent pour toujours. Fais d'abord une sauvegarde manuelle. Un, les armes uniques. Dans The Missing Link, après avoir assommé Monty, retourne dans la salle photo : son pistolet doré est par terre. Et dans Safe Word, accepte l'entraînement de Nicole : le coffre cache un pistolet unique. Deux, la course de Yago. Quand Yago t'invite à une course, regarde l'icône en forme de sablier : l'invitation peut expirer. Gagne-la, c'est trois mille huit cents dollars. Enregistre la vidéo, et coche au fur et à mesure. Trois, les extras. Rappelle Halifax pour finir sa quête de la statue. Ramasse les deux magazines de l'appart, près de la baignoire et près de la télé. Et va voir les voitures de luxe garées devant le Y Hotel avant d'y emménager. Et dans l'appartement, il reste un dernier secret : une voiture gratuite. C'est dans la prochaine vidéo.",
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "Chapitre 3 : STOP !",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/heist.jpg",
+    "focus": "50% 40%"
+   }
+  },
+  {
+   "anchor": "point de",
+   "title": "Point de non-retour",
+   "card": {
+    "type": "stat",
+    "icon": "⚠️",
+    "label": "Pas de rejouabilité",
+    "sub": "Certaines récompenses disparaissent"
+   }
+  },
+  {
+   "anchor": "sauvegarde",
+   "title": "Sauvegarde manuelle",
+   "card": {
+    "type": "stat",
+    "icon": "💾",
+    "label": "Sauvegarde manuelle",
+    "sub": "Avant le braquage du Cartel"
+   }
+  },
+  {
+   "anchor": "les armes",
+   "chapter": 1,
+   "flash": true,
+   "title": "Les armes uniques",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "missing",
+   "title": "Le pistolet de Monty",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/monty.jpg",
+    "focus": "50% 40%"
+   }
+  },
+  {
+   "anchor": "safe word",
+   "title": "Le coffre de Nicole",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/nicole.jpg",
+    "focus": "60% 40%"
+   }
+  },
+  {
+   "anchor": "la course",
+   "chapter": 2,
+   "flash": true,
+   "title": "La course de Yago",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "quand yago",
+   "title": "L'icône sablier",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/yago.jpg",
+    "focus": "55% 40%"
+   }
+  },
+  {
+   "anchor": "gagne-la",
+   "title": "3 800 $",
+   "card": {
+    "type": "stat",
+    "icon": "🏁",
+    "label": "Course gagnée : 3 800 $",
+    "sub": "Avant qu'elle expire"
+   }
+  },
+  {
+   "anchor": "enregistre la",
+   "title": "Enregistre la vidéo !",
+   "card": {
+    "type": "stat",
+    "icon": "📌",
+    "label": "Enregistre la vidéo",
+    "sub": "Et coche au fur et à mesure"
+   }
+  },
+  {
+   "anchor": "les extras",
+   "chapter": 3,
+   "flash": true,
+   "title": "Les extras",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "rappelle",
+   "title": "La quête de Halifax",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/halifax.jpg",
+    "focus": "55% 40%"
+   }
+  },
+  {
+   "anchor": "ramasse",
+   "title": "Les 2 magazines",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/apart.jpg",
+    "focus": "50% 40%"
+   }
+  },
+  {
+   "anchor": "voitures de luxe",
+   "title": "Devant le Y Hotel",
+   "card": {
+    "type": "checklist",
+    "title": "AVANT LE BRAQUAGE",
+    "items": [
+     {
+      "label": "Pistolet de Monty",
+      "state": "done"
+     },
+     {
+      "label": "Pistolet du coffre (Safe Word)",
+      "state": "done"
+     },
+     {
+      "label": "Course de Yago",
+      "state": "done"
+     },
+     {
+      "label": "Quête de Halifax",
+      "state": "done"
+     },
+     {
+      "label": "2 magazines + voitures du Y Hotel",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "dernier secret",
+   "chapter": 0,
+   "title": "Une voiture gratuite…",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/growler.jpg",
+    "focus": "50% 50%"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "mission",
+  "image": "neon/ext_ch3/heist.jpg",
+  "focus": "50% 40%",
+  "kicker": "GTA 6 · CHAPITRE 3",
+  "stars": 5,
+  "lines": [
+   {
+    "text": "Ne lance pas",
+    "size": 140
+   },
+   {
+    "text": "le braquage",
+    "color": "primary",
+    "size": 150
+   },
+   {
+    "text": "avant ça",
+    "size": 150
+   }
+  ],
+  "objective": "Récupère *tout* avant le Cartel."
+ }
+}

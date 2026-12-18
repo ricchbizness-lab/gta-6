@@ -1,0 +1,261 @@
+{
+ "lang": "fr",
+ "target_wpm": 190,
+ "max_pause": 0.45,
+ "tail": 1.0,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "wide",
+ "music": "projects/_music/synthwave_01.mp3",
+ "music_volume": 0.08,
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "GTA VI",
+   "GTA 6"
+  ],
+  [
+   "1.",
+   "Un,"
+  ],
+  [
+   "2.",
+   "Deux,"
+  ],
+  [
+   "3.",
+   "Trois,"
+  ],
+  [
+   "garage gratuit attendent",
+   "garage gratuits t'attendent"
+  ],
+  [
+   "Beside",
+   "Bayside"
+  ],
+  [
+   "Groleur Rose",
+   "Growler rose"
+  ],
+  [
+   "la perle",
+   "La Perle"
+  ],
+  [
+   "du cartel",
+   "du Cartel"
+  ],
+  [
+   "Un, L'ordinateur",
+   "Un, l'ordinateur"
+  ],
+  [
+   "Deux, Le garage",
+   "Deux, le garage"
+  ],
+  [
+   "chapitre Trois, de",
+   "chapitre 3 de"
+  ],
+  [
+   "chapitre Trois, Après",
+   "chapitre 3. Après"
+  ],
+  [
+   "Trois, Attention.",
+   "Trois, attention."
+  ],
+  [
+   "l'ordinateur Dans",
+   "l'ordinateur. Dans"
+  ],
+  [
+   "le garage Tu",
+   "le garage. Tu"
+  ],
+  [
+   "Perle Tape-le",
+   "Perle. Tape-le"
+  ],
+  [
+   "Bayside va",
+   "Bayside, va"
+  ],
+  [
+   "Cartel tu",
+   "Cartel, tu"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "remotion/public/neon/ext_ch3/growler.jpg"
+  }
+ ],
+ "voice_text": "Au chapitre trois de GTA six, une voiture et un garage gratuits t'attendent, derrière un mot de passe. Un, l'ordinateur. Dans l'appart de Bayside, va dans la chambre : c'est l'ordinateur de Vanessa. Il pose trois questions de sécurité. Les indices sont dans l'appartement, mais je te donne les réponses. Fais une capture d'écran de ce tableau. Deux, le garage. Tu obtiens le code du garage de Del Rio Boulevard, à La Perle. Tape-le, et la Growler rose de Vanessa est à toi, avec le garage. Trois, attention. Fais-le avant la fin du chapitre trois : après le braquage du Cartel, tu quittes l'appartement, et l'ordinateur avec. Une voiture et un garage, gratuits, en deux minutes.",
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "Voiture gratuite cachée",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/growler.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "mot de passe",
+   "title": "Derrière un mot de passe",
+   "card": {
+    "type": "stat",
+    "icon": "🔒",
+    "label": "Un mot de passe",
+    "sub": "Caché dans l'appart"
+   }
+  },
+  {
+   "anchor": "l'ordinateur",
+   "chapter": 1,
+   "flash": true,
+   "title": "L'ordinateur",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "dans l'appart",
+   "title": "L'appart de Bayside",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/apart.jpg",
+    "focus": "50% 40%"
+   }
+  },
+  {
+   "anchor": "il pose",
+   "title": "3 questions",
+   "card": {
+    "type": "stat",
+    "icon": "💻",
+    "label": "L'ordinateur de Vanessa",
+    "sub": "3 questions de sécurité"
+   }
+  },
+  {
+   "anchor": "capture",
+   "title": "Capture d'écran !",
+   "card": {
+    "type": "checklist",
+    "title": "LES RÉPONSES",
+    "items": [
+     {
+      "label": "1 : Muffins",
+      "state": "done"
+     },
+     {
+      "label": "2 : Queen",
+      "state": "done"
+     },
+     {
+      "label": "3 : 15",
+      "state": "done"
+     },
+     {
+      "label": "Code du garage : 92665",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "le garage",
+   "chapter": 2,
+   "flash": true,
+   "title": "Le garage",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "tu obtiens",
+   "title": "Del Rio Boulevard",
+   "card": {
+    "type": "stat",
+    "icon": "📍",
+    "label": "Del Rio Boulevard",
+    "sub": "La Perle · code 92665"
+   }
+  },
+  {
+   "anchor": "tape-le",
+   "title": "La Growler rose",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/growler.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "attention",
+   "chapter": 3,
+   "flash": true,
+   "title": "Attention",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "fais-le",
+   "title": "Avant le braquage",
+   "card": {
+    "type": "stat",
+    "icon": "⏳",
+    "label": "Avant la fin du chapitre 3",
+    "sub": "Sinon l'ordinateur disparaît"
+   }
+  },
+  {
+   "anchor": "une voiture et",
+   "chapter": 0,
+   "title": "Gratuit, en 2 minutes",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch3/growler.jpg",
+    "focus": "50% 50%"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "postcard",
+  "image": "neon/ext_ch3/growler.jpg",
+  "focus": "50% 55%",
+  "kicker": "GTA 6 · Souvenir de La Perle",
+  "stamp": "LEONIDA",
+  "italic": [
+   1
+  ],
+  "lines": [
+   {
+    "text": "Voiture",
+    "size": 140
+   },
+   {
+    "text": "+ garage gratuits",
+    "color": "primary",
+    "size": 110
+   },
+   {
+    "text": "au chapitre 3.",
+    "size": 120
+   }
+  ]
+ }
+}
