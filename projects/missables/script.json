@@ -30,14 +30,6 @@
    "Trois,"
   ],
   [
-   "situé au chapitre 3 de",
-   "Si tu es au chapitre 3 de"
-  ],
-  [
-   "situé au chapitre Trois, de",
-   "Si tu es au chapitre 3 de"
-  ],
-  [
    "Safe World",
    "Safe Word"
   ],
@@ -76,6 +68,26 @@
   [
    "extras Rappelle",
    "extras. Rappelle"
+  ],
+  [
+   "Iago",
+   "Yago"
+  ],
+  [
+   "de Yago Quand",
+   "de Yago. Quand"
+  ],
+  [
+   "chapitre Trois, de",
+   "chapitre 3 de"
+  ],
+  [
+   "rejouer l'émission",
+   "rejouer les missions"
+  ],
+  [
+   "uniques Dans",
+   "uniques. Dans"
   ]
  ],
  "backgrounds": [
@@ -83,7 +95,7 @@
    "image": "remotion/public/neon/ext_ch3/heist.jpg"
   }
  ],
- "voice_text": "Si tu es au chapitre trois de GTA six, ne lance surtout pas le braquage du Cartel avant d'avoir vu ça. Ce braquage est un point de non-retour : il n'y a pas de menu pour rejouer les missions, et certaines récompenses disparaissent pour toujours. Fais d'abord une sauvegarde manuelle. Un, les armes uniques. Dans The Missing Link, après avoir assommé Monty, retourne dans la salle photo : son pistolet doré est par terre. Et dans Safe Word, accepte l'entraînement de Nicole : le coffre cache un pistolet unique. Deux, la course de Yago. Quand Yago t'invite à une course, regarde l'icône en forme de sablier : l'invitation peut expirer. Gagne-la, c'est trois mille huit cents dollars. Enregistre la vidéo, et coche au fur et à mesure. Trois, les extras. Rappelle Halifax pour finir sa quête de la statue. Ramasse les deux magazines de l'appart, près de la baignoire et près de la télé. Et va voir les voitures de luxe garées devant le Y Hotel avant d'y emménager. Et dans l'appartement, il reste un dernier secret : une voiture gratuite. C'est dans la prochaine vidéo.",
+ "voice_text": "T'es au chapitre trois de GTA six ? Alors ne lance surtout pas le braquage du Cartel avant d'avoir vu ça. Ce braquage est un point de non-retour : il n'y a pas de menu pour rejouer les missions, et certaines récompenses disparaissent pour toujours. Fais d'abord une sauvegarde manuelle. Un, les armes uniques. Dans The Missing Link, après avoir assommé Monty, retourne dans la salle photo : son pistolet doré est par terre. Et dans Safe Word, accepte l'entraînement de Nicole : le coffre cache un pistolet unique. Deux, la course de Yago. Quand Yago t'invite à une course, regarde l'icône en forme de sablier : l'invitation peut expirer. Gagne-la, c'est trois mille huit cents dollars. Enregistre la vidéo, et coche au fur et à mesure. Trois, les extras. Rappelle Halifax pour finir sa quête de la statue. Ramasse les deux magazines de l'appart, près de la baignoire et près de la télé. Et va voir les voitures de luxe garées devant le Y Hotel avant d'y emménager. Et dans l'appartement, il reste un dernier secret : une voiture gratuite. C'est dans la prochaine vidéo.",
  "scenes": [
   {
    "bg": 0,
