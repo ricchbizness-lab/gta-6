@@ -6655,7 +6655,7 @@
       "focus": "50% 50%"
      },
      "start": 0.0,
-     "end": 2.94
+     "end": 2.8
     },
     {
      "title": "Et si tu le jettes ?",
@@ -6665,8 +6665,8 @@
       "focus": "50% 50%"
      },
      "chapter": 0,
-     "start": 2.94,
-     "end": 5.733
+     "start": 2.8,
+     "end": 5.54
     },
     {
      "chapter": 1,
@@ -6676,8 +6676,8 @@
       "type": "badge",
       "n": 1
      },
-     "start": 5.733,
-     "end": 6.9
+     "start": 5.54,
+     "end": 6.66
     },
     {
      "title": "Bluegrass, nord de Hamlet",
@@ -6687,8 +6687,8 @@
       "focus": "50% 50%"
      },
      "chapter": 1,
-     "start": 6.9,
-     "end": 11.92
+     "start": 6.66,
+     "end": 11.48
     },
     {
      "title": "Grimpe à l'échelle",
@@ -6699,8 +6699,8 @@
       "sub": "Saute la clôture, puis l'échelle"
      },
      "chapter": 1,
-     "start": 11.92,
-     "end": 16.76
+     "start": 11.48,
+     "end": 16.087
     },
     {
      "chapter": 2,
@@ -6710,8 +6710,8 @@
       "type": "badge",
       "n": 2
      },
-     "start": 16.76,
-     "end": 17.6
+     "start": 16.087,
+     "end": 16.92
     },
     {
      "title": "Des œufs colorés",
@@ -6721,8 +6721,8 @@
       "focus": "50% 50%"
      },
      "chapter": 2,
-     "start": 17.6,
-     "end": 19.865
+     "start": 16.92,
+     "end": 19.125
     },
     {
      "title": "L'œuf rayé",
@@ -6732,8 +6732,8 @@
       "focus": "50% 50%"
      },
      "chapter": 2,
-     "start": 19.865,
-     "end": 21.1
+     "start": 19.125,
+     "end": 20.32
     },
     {
      "title": "Enregistre la vidéo !",
@@ -6744,8 +6744,8 @@
       "sub": "Partie 3 : pas de descente"
      },
      "chapter": 2,
-     "start": 21.1,
-     "end": 25.49
+     "start": 20.32,
+     "end": 24.53
     },
     {
      "chapter": 3,
@@ -6755,8 +6755,8 @@
       "type": "badge",
       "n": 3
      },
-     "start": 25.49,
-     "end": 26.35
+     "start": 24.53,
+     "end": 25.39
     },
     {
      "title": "Par-dessus la rambarde",
@@ -6766,8 +6766,8 @@
       "focus": "50% 50%"
      },
      "chapter": 3,
-     "start": 26.35,
-     "end": 33.58
+     "start": 25.39,
+     "end": 32.4
     },
     {
      "title": "Base jump",
@@ -6777,8 +6777,8 @@
       "focus": "50% 50%"
      },
      "chapter": 3,
-     "start": 33.58,
-     "end": 39.107
+     "start": 32.4,
+     "end": 37.727
     },
     {
      "chapter": 0,
@@ -6788,15 +6788,15 @@
       "src": "neon/ext_b3/egg4.jpg",
       "focus": "50% 50%"
      },
-     "start": 39.107,
-     "end": 43.135
+     "start": 37.727,
+     "end": 43.169
     }
    ],
    "backgrounds": [
     {
      "src": "neon/oeuf/bg0.mp4",
      "from": 0.0,
-     "to": 43.135
+     "to": 43.169
     }
    ],
    "voice": "neon/oeuf/voice.wav",
@@ -6804,7 +6804,7 @@
    "sfx": true,
    "transition": "air",
    "layout": "wide",
-   "durationInSeconds": 43.135,
+   "durationInSeconds": 43.169,
    "thumb": {
     "style": "postcard",
     "image": "neon/ext_b3/nest.jpg",
@@ -6832,6 +6832,284 @@
    },
    "music": "neon/oeuf/music/synthwave_01.mp3",
    "musicVolume": 0.08
+  }
+ },
+ {
+  "id": "neon-chapitre4",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Chapitre 4 : STOP !",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/felipe.jpg",
+      "focus": "50% 45%"
+     },
+     "start": 0.0,
+     "end": 2.3
+    },
+    {
+     "title": "Le message du Y Hotel",
+     "card": {
+      "type": "stat",
+      "icon": "🛎️",
+      "label": "Le message du Y Hotel",
+      "sub": "Ne le prends pas tout de suite"
+     },
+     "chapter": 0,
+     "start": 2.3,
+     "end": 5.84
+    },
+    {
+     "title": "Sunset = point de non-retour",
+     "card": {
+      "type": "stat",
+      "icon": "⚠️",
+      "label": "Plus de jeu libre",
+      "sub": "Pendant longtemps"
+     },
+     "chapter": 0,
+     "start": 5.84,
+     "end": 10.28
+    },
+    {
+     "title": "Sauvegarde !",
+     "card": {
+      "type": "stat",
+      "icon": "💾",
+      "label": "Sauvegarde manuelle",
+      "sub": "Avant Sunset"
+     },
+     "chapter": 0,
+     "start": 10.28,
+     "end": 11.02
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "Felipe",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 11.02,
+     "end": 11.79
+    },
+    {
+     "title": "Bad Driver",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/felipe.jpg",
+      "focus": "50% 45%"
+     },
+     "chapter": 1,
+     "start": 11.79,
+     "end": 17.76
+    },
+    {
+     "title": "20 000 $ ou sa voiture",
+     "card": {
+      "type": "checklist",
+      "title": "TON CHOIX",
+      "items": [
+       {
+        "label": "Le tuer : 20 000 $",
+        "state": "done"
+       },
+       {
+        "label": "L'épargner : Impaler noire",
+        "state": "done"
+       },
+       {
+        "label": "Pas les deux !",
+        "state": "cross"
+       }
+      ]
+     },
+     "chapter": 1,
+     "start": 17.76,
+     "end": 25.15
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Shayna et Pete",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 25.15,
+     "end": 26.328
+    },
+    {
+     "title": "Shayna (Lucia)",
+     "card": {
+      "type": "stat",
+      "icon": "⏳",
+      "label": "Mission limitée",
+      "sub": "Lucia, près de Hamlet"
+     },
+     "chapter": 2,
+     "start": 26.328,
+     "end": 32.34
+    },
+    {
+     "title": "Pilot Pete",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/pete.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 2,
+     "start": 32.34,
+     "end": 36.007
+    },
+    {
+     "title": "Code du coffre",
+     "card": {
+      "type": "checklist",
+      "title": "HANGAR DE PETE",
+      "items": [
+       {
+        "label": "Porte rouge au fond",
+        "state": "done"
+       },
+       {
+        "label": "Un fusil unique",
+        "state": "done"
+       },
+       {
+        "label": "Coffre : code 3718",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 2,
+     "start": 36.007,
+     "end": 41.78
+    },
+    {
+     "title": "Abonne-toi !",
+     "card": {
+      "type": "stat",
+      "icon": "🔔",
+      "label": "Abonne-toi",
+      "sub": "Un guide par chapitre · le 5 arrive"
+     },
+     "subscribe": true,
+     "chapter": 2,
+     "start": 41.78,
+     "end": 46.347
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Les cadeaux",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 46.347,
+     "end": 47.102
+    },
+    {
+     "title": "Status Auto Imports",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/status.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 3,
+     "start": 47.102,
+     "end": 54.5
+    },
+    {
+     "title": "La mitrailleuse",
+     "card": {
+      "type": "stat",
+      "icon": "🔫",
+      "label": "LMG de Francisco",
+      "sub": "Avant de monter dans le van"
+     },
+     "chapter": 3,
+     "start": 54.5,
+     "end": 58.58
+    },
+    {
+     "chapter": 0,
+     "title": "Chapitre 4 parfait",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/status.jpg",
+      "focus": "50% 50%"
+     },
+     "start": 58.58,
+     "end": 62.288
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/chapitre4/bg0.mp4",
+     "from": 0.0,
+     "to": 62.288
+    }
+   ],
+   "voice": "neon/chapitre4/voice.wav",
+   "captions": "neon/chapitre4/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 62.288,
+   "thumb": {
+    "style": "mission",
+    "image": "neon/ext_b3/felipe.jpg",
+    "focus": "50% 45%",
+    "kicker": "GTA 6 · CHAPITRE 4",
+    "stars": 4,
+    "lines": [
+     {
+      "text": "Ne lance pas",
+      "size": 140
+     },
+     {
+      "text": "Sunset",
+      "color": "primary",
+      "size": 170
+     },
+     {
+      "text": "avant ça",
+      "size": 150
+     }
+    ],
+    "objective": "Fais tout *avant le Y Hotel*."
+   },
+   "music": "neon/chapitre4/music/mystere_01.mp3",
+   "musicVolume": 0.095
   }
  },
  {
@@ -7075,291 +7353,13 @@
      "label": "Randy"
     },
     "notif": {
-     "app": "BuckMe",
+     "app": "Banque",
      "text": "Voiture livrée : +30 000 $",
      "top": 720
     }
    },
    "music": "neon/randy/music/energie_01.mp3",
    "musicVolume": 0.07
-  }
- },
- {
-  "id": "neon-chapitre4",
-  "props": {
-   "brand": {
-    "name": "satisfayingmeplease",
-    "tagline": "GTA 6 & gaming",
-    "tags": [
-     "GTA 6",
-     "ASTUCES"
-    ],
-    "chapterLabel": "PARTIE",
-    "colors": {
-     "primary": "#22D3EE",
-     "secondary": "#7C3AED",
-     "badge": "#FACC15",
-     "positive": "#4ADE80",
-     "negative": "#F43F5E",
-     "panel": "rgba(8,14,30,0.94)",
-     "text": "#FFFFFF",
-     "grid": "#22D3EE"
-    },
-    "fonts": {
-     "title": "pacifico",
-     "ui": "montserrat"
-    }
-   },
-   "scenes": [
-    {
-     "chapter": 0,
-     "instant": true,
-     "title": "Chapitre 4 : STOP !",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_b3/felipe.jpg",
-      "focus": "50% 45%"
-     },
-     "start": 0.0,
-     "end": 2.3
-    },
-    {
-     "title": "Le message du Y Hotel",
-     "card": {
-      "type": "stat",
-      "icon": "🛎️",
-      "label": "Le message du Y Hotel",
-      "sub": "Ne le prends pas tout de suite"
-     },
-     "chapter": 0,
-     "start": 2.3,
-     "end": 5.84
-    },
-    {
-     "title": "Sunset = point de non-retour",
-     "card": {
-      "type": "stat",
-      "icon": "⚠️",
-      "label": "Plus de jeu libre",
-      "sub": "Pendant longtemps"
-     },
-     "chapter": 0,
-     "start": 5.84,
-     "end": 10.28
-    },
-    {
-     "title": "Sauvegarde !",
-     "card": {
-      "type": "stat",
-      "icon": "💾",
-      "label": "Sauvegarde manuelle",
-      "sub": "Avant Sunset"
-     },
-     "chapter": 0,
-     "start": 10.28,
-     "end": 11.02
-    },
-    {
-     "chapter": 1,
-     "flash": true,
-     "title": "Felipe",
-     "card": {
-      "type": "badge",
-      "n": 1
-     },
-     "start": 11.02,
-     "end": 11.79
-    },
-    {
-     "title": "Bad Driver",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_b3/felipe.jpg",
-      "focus": "50% 45%"
-     },
-     "chapter": 1,
-     "start": 11.79,
-     "end": 17.76
-    },
-    {
-     "title": "20 000 $ ou sa voiture",
-     "card": {
-      "type": "checklist",
-      "title": "TON CHOIX",
-      "items": [
-       {
-        "label": "Le tuer : 20 000 $",
-        "state": "done"
-       },
-       {
-        "label": "L'épargner : Impaler noire",
-        "state": "done"
-       },
-       {
-        "label": "Pas les deux !",
-        "state": "cross"
-       }
-      ]
-     },
-     "chapter": 1,
-     "start": 17.76,
-     "end": 25.15
-    },
-    {
-     "chapter": 2,
-     "flash": true,
-     "title": "Shayna et Pete",
-     "card": {
-      "type": "badge",
-      "n": 2
-     },
-     "start": 25.15,
-     "end": 26.328
-    },
-    {
-     "title": "Shayna (Lucia)",
-     "card": {
-      "type": "stat",
-      "icon": "⏳",
-      "label": "Mission limitée",
-      "sub": "Lucia, près de Hamlet"
-     },
-     "chapter": 2,
-     "start": 26.328,
-     "end": 32.34
-    },
-    {
-     "title": "Pilot Pete",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_b3/pete.jpg",
-      "focus": "50% 50%"
-     },
-     "chapter": 2,
-     "start": 32.34,
-     "end": 36.007
-    },
-    {
-     "title": "Code du coffre",
-     "card": {
-      "type": "checklist",
-      "title": "HANGAR DE PETE",
-      "items": [
-       {
-        "label": "Porte rouge au fond",
-        "state": "done"
-       },
-       {
-        "label": "Fusil unique KZ-59",
-        "state": "done"
-       },
-       {
-        "label": "Coffre : code 3718",
-        "state": "done"
-       }
-      ]
-     },
-     "chapter": 2,
-     "start": 36.007,
-     "end": 41.78
-    },
-    {
-     "title": "Abonne-toi !",
-     "card": {
-      "type": "stat",
-      "icon": "🔔",
-      "label": "Abonne-toi",
-      "sub": "Un guide par chapitre · le 5 arrive"
-     },
-     "subscribe": true,
-     "chapter": 2,
-     "start": 41.78,
-     "end": 46.347
-    },
-    {
-     "chapter": 3,
-     "flash": true,
-     "title": "Les cadeaux",
-     "card": {
-      "type": "badge",
-      "n": 3
-     },
-     "start": 46.347,
-     "end": 47.102
-    },
-    {
-     "title": "Status Auto Imports",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_b3/status.jpg",
-      "focus": "50% 50%"
-     },
-     "chapter": 3,
-     "start": 47.102,
-     "end": 54.5
-    },
-    {
-     "title": "La mitrailleuse",
-     "card": {
-      "type": "stat",
-      "icon": "🔫",
-      "label": "LMG de Francisco",
-      "sub": "Avant de monter dans le van"
-     },
-     "chapter": 3,
-     "start": 54.5,
-     "end": 58.58
-    },
-    {
-     "chapter": 0,
-     "title": "Chapitre 4 parfait",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_b3/status.jpg",
-      "focus": "50% 50%"
-     },
-     "start": 58.58,
-     "end": 62.288
-    }
-   ],
-   "backgrounds": [
-    {
-     "src": "neon/chapitre4/bg0.mp4",
-     "from": 0.0,
-     "to": 62.288
-    }
-   ],
-   "voice": "neon/chapitre4/voice.wav",
-   "captions": "neon/chapitre4/captions.json",
-   "sfx": true,
-   "transition": "air",
-   "layout": "wide",
-   "durationInSeconds": 62.288,
-   "thumb": {
-    "style": "mission",
-    "image": "neon/ext_b3/felipe.jpg",
-    "focus": "50% 45%",
-    "kicker": "GTA 6 · CHAPITRE 4",
-    "stars": 4,
-    "lines": [
-     {
-      "text": "Ne lance pas",
-      "size": 140
-     },
-     {
-      "text": "Sunset",
-      "color": "primary",
-      "size": 170
-     },
-     {
-      "text": "avant ça",
-      "size": 150
-     }
-    ],
-    "objective": "Fais tout *avant le Y Hotel*."
-   },
-   "music": "neon/chapitre4/music/mystere_01.mp3",
-   "musicVolume": 0.095
   }
  }
 ]
