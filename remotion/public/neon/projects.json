@@ -7307,8 +7307,8 @@
      "title": "Le bonus final",
      "card": {
       "type": "image",
-      "src": "neon/ext_b3/tempesta.jpg",
-      "focus": "55% 45%"
+      "src": "neon/ext_b3/tempesta_clean.jpg",
+      "focus": "30% 55%"
      },
      "start": 50.88,
      "end": 58.179
@@ -7360,6 +7360,309 @@
    },
    "music": "neon/randy/music/energie_01.mp3",
    "musicVolume": 0.07
+  }
+ },
+ {
+  "id": "neon-randyliste",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Liste de Randy : les 22",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/rsx.jpg",
+      "focus": "55% 45%"
+     },
+     "start": 0.0,
+     "end": 4.68
+    },
+    {
+     "title": "Capture d'écran !",
+     "card": {
+      "type": "stat",
+      "icon": "📸",
+      "label": "Capture chaque tableau",
+      "sub": "22 voitures, 5 tableaux"
+     },
+     "chapter": 0,
+     "start": 4.68,
+     "end": 6.74
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "Concessions de Southside",
+     "card": {
+      "type": "checklist",
+      "title": "1 · SOUTHSIDE (CONCESSIONS)",
+      "items": [
+       {
+        "label": "Ubermacht Cypher",
+        "sub": "Concession Ubermacht",
+        "state": "done"
+       },
+       {
+        "label": "Pfister Growler",
+        "sub": "Marlin Motors",
+        "state": "done"
+       },
+       {
+        "label": "Gallivanter Baller ST-D",
+        "sub": "Concession Gallivanter",
+        "state": "done"
+       },
+       {
+        "label": "Bravado Banshee",
+        "sub": "Sunrise Premium Autos",
+        "state": "done"
+       }
+      ]
+     },
+     "start": 6.74,
+     "end": 11.1
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Vice City",
+     "card": {
+      "type": "checklist",
+      "title": "2 · VICE CITY",
+      "items": [
+       {
+        "label": "Granforma Zorrusso",
+        "sub": "Hathaway Apartments, Ocean Beach",
+        "state": "done"
+       },
+       {
+        "label": "Pegassi '96 Infernus",
+        "sub": "Parking police Crosstown, niveau 7",
+        "state": "done"
+       },
+       {
+        "label": "Grotti Carbonizzare",
+        "sub": "À côté du TechPoint, Tequesta",
+        "state": "done"
+       },
+       {
+        "label": "Pegassi Toros",
+        "sub": "Pegassi, Tequesta Retreat",
+        "state": "done"
+       },
+       {
+        "label": "Benefactor Dubsta",
+        "sub": "Derrière le NINE1NINE",
+        "state": "done"
+       }
+      ]
+     },
+     "start": 11.1,
+     "end": 17.14
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Les îles",
+     "card": {
+      "type": "checklist",
+      "title": "3 · LES ÎLES ET VILLAS",
+      "items": [
+       {
+        "label": "Grotti Itali RSX",
+        "sub": "Garage de villa, Vespucci Island",
+        "state": "done"
+       },
+       {
+        "label": "Invetero Coquette D10",
+        "sub": "Propriété gardée, Waxman Island",
+        "state": "done"
+       },
+       {
+        "label": "Piccia Furia",
+        "sub": "Garage de villa, Peacock Estates",
+        "state": "done"
+       },
+       {
+        "label": "Buckingham Windsor Drop",
+        "sub": "Villas de luxe · emplacement variable",
+        "state": "done"
+       },
+       {
+        "label": "Buckingham Jubilee",
+        "sub": "Villas de luxe · emplacement variable",
+        "state": "done"
+       }
+      ]
+     },
+     "start": 17.14,
+     "end": 21.5
+    },
+    {
+     "subscribe": true,
+     "title": "Abonne-toi !",
+     "card": {
+      "type": "stat",
+      "icon": "🔔",
+      "label": "Abonne-toi",
+      "sub": "Un guide pour chaque chapitre"
+     },
+     "chapter": 3,
+     "start": 21.5,
+     "end": 25.0
+    },
+    {
+     "chapter": 4,
+     "flash": true,
+     "title": "Belville et campagne",
+     "card": {
+      "type": "checklist",
+      "title": "4 · BELVILLE ET CAMPAGNE",
+      "items": [
+       {
+        "label": "Ascot Paragon",
+        "sub": "Garage près de la piste, Chateau Cellerica",
+        "state": "done"
+       },
+       {
+        "label": "Ocelot Jugular",
+        "sub": "Garage, nord de Belville",
+        "state": "done"
+       },
+       {
+        "label": "Pfister Neon",
+        "sub": "Maisons de Belville",
+        "state": "done"
+       },
+       {
+        "label": "Pegassi Tempesta",
+        "sub": "Chalet, Lake Tallaloko",
+        "state": "done"
+       },
+       {
+        "label": "Bravado Gauntlet Hellfire",
+        "sub": "Casse M7, Hamlet",
+        "state": "done"
+       },
+       {
+        "label": "Pegassi Vitello",
+        "sub": "Garage de villa, Waning Sands",
+        "state": "done"
+       }
+      ]
+     },
+     "start": 25.0,
+     "end": 30.262
+    },
+    {
+     "chapter": 5,
+     "flash": true,
+     "title": "Chapitre 4",
+     "card": {
+      "type": "checklist",
+      "title": "5 · CHAPITRE 4",
+      "items": [
+       {
+        "label": "Declasse Mamba GT",
+        "sub": "Domaine gardé, Leaf Links",
+        "state": "done"
+       },
+       {
+        "label": "Truffade Thrax",
+        "sub": "Dernière demande de Randy",
+        "state": "done"
+       }
+      ]
+     },
+     "start": 30.262,
+     "end": 37.9
+    },
+    {
+     "title": "Répare avant de livrer",
+     "card": {
+      "type": "stat",
+      "icon": "⛽",
+      "label": "Station-service en face",
+      "sub": "Bonus si la voiture est impeccable"
+     },
+     "chapter": 5,
+     "start": 37.9,
+     "end": 42.82
+    },
+    {
+     "chapter": 0,
+     "title": "Liste finie",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/tempesta_clean.jpg",
+      "focus": "30% 55%"
+     },
+     "start": 42.82,
+     "end": 44.645
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/randyliste/bg0.mp4",
+     "from": 0.0,
+     "to": 44.645
+    }
+   ],
+   "voice": "neon/randyliste/voice.wav",
+   "captions": "neon/randyliste/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 44.645,
+   "thumb": {
+    "style": "mission",
+    "image": "neon/ext_b3/cypher.jpg",
+    "focus": "50% 45%",
+    "kicker": "GTA 6 · LISTE DE RANDY",
+    "stars": 3,
+    "lines": [
+     {
+      "text": "Les 22 voitures",
+      "size": 120
+     },
+     {
+      "text": "de Randy",
+      "color": "primary",
+      "size": 160
+     },
+     {
+      "text": "+ emplacements",
+      "size": 110
+     }
+    ],
+    "objective": "Livre *les 22*."
+   },
+   "music": "neon/randyliste/music/synthwave_01.mp3",
+   "musicVolume": 0.08
   }
  }
 ]

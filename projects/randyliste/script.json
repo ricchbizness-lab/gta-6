@@ -1,0 +1,366 @@
+{
+ "lang": "fr",
+ "target_wpm": 190,
+ "max_pause": 0.45,
+ "tail": 1.0,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "wide",
+ "music": "projects/_music/synthwave_01.mp3",
+ "music_volume": 0.08,
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "GTA VI",
+   "GTA 6"
+  ],
+  [
+   "1.",
+   "Un,"
+  ],
+  [
+   "2.",
+   "Deux,"
+  ],
+  [
+   "3.",
+   "Trois,"
+  ],
+  [
+   "4.",
+   "Quatre,"
+  ],
+  [
+   "5.",
+   "Cinq,"
+  ],
+  [
+   "randis",
+   "Randy"
+  ],
+  [
+   "la liste complète",
+   "La liste complète"
+  ],
+  [
+   "V-City.",
+   "Vice City."
+  ],
+  [
+   "Un, Les",
+   "Un, les"
+  ],
+  [
+   "Trois, Les",
+   "Trois, les"
+  ],
+  [
+   "Quatre, Belleville",
+   "Quatre, Belville"
+  ],
+  [
+   "Cinq, Les",
+   "Cinq, les"
+  ],
+  [
+   "coquette égardée.",
+   "Coquette est gardée."
+  ],
+  [
+   "Tala Loko",
+   "Tallaloko"
+  ],
+  [
+   "case de Hamlet",
+   "casse de Hamlet"
+  ],
+  [
+   "leaf links,",
+   "Leaf Links,"
+  ],
+  [
+   "Trax.",
+   "Thrax."
+  ],
+  [
+   "Randy t'appelle la",
+   "Randy t'appelle : la"
+  ],
+  [
+   "7ème",
+   "7e"
+  ],
+  [
+   "Quatre, voitures dans",
+   "4 voitures dans"
+  ],
+  [
+   "Cinq, voitures en",
+   "5 voitures en"
+  ],
+  [
+   "chapitre Quatre,",
+   "chapitre 4,"
+  ],
+  [
+   "Hamlet Cinq,",
+   "Hamlet. Cinq,"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "remotion/public/neon/ext_b3/cypher.jpg"
+  }
+ ],
+ "voice_text": "La liste complète des voitures de Randy dans GTA six : vingt-deux voitures, et où les trouver. Fais une capture d'écran de chaque tableau. Un, les concessions de Southside : quatre voitures dans le même quartier, idéal pour commencer. Deux, Vice City : cinq voitures en ville, dont l'Infernus, au septième étage du parking de la police de Crosstown. Trois, les îles : des villas et des garages de luxe, et la Coquette est gardée. Abonne-toi : je fais un guide pour chaque chapitre de GTA six. Quatre, Belville et la campagne : six voitures, du lac Tallaloko jusqu'à la casse de Hamlet. Cinq, les dernières demandes arrivent au chapitre quatre, quand Randy t'appelle : la Mamba, dans un domaine gardé de Leaf Links, et enfin la Thrax. Avant chaque livraison, répare la voiture à la station en face de chez Randy. Vingt-deux voitures, et ta liste est finie.",
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "Liste de Randy : les 22",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/rsx.jpg",
+    "focus": "55% 45%"
+   }
+  },
+  {
+   "anchor": "fais une",
+   "title": "Capture d'écran !",
+   "card": {
+    "type": "stat",
+    "icon": "📸",
+    "label": "Capture chaque tableau",
+    "sub": "22 voitures, 5 tableaux"
+   }
+  },
+  {
+   "anchor": "les concessions",
+   "chapter": 1,
+   "flash": true,
+   "title": "Concessions de Southside",
+   "card": {
+    "type": "checklist",
+    "title": "1 · SOUTHSIDE (CONCESSIONS)",
+    "items": [
+     {
+      "label": "Ubermacht Cypher",
+      "sub": "Concession Ubermacht",
+      "state": "done"
+     },
+     {
+      "label": "Pfister Growler",
+      "sub": "Marlin Motors",
+      "state": "done"
+     },
+     {
+      "label": "Gallivanter Baller ST-D",
+      "sub": "Concession Gallivanter",
+      "state": "done"
+     },
+     {
+      "label": "Bravado Banshee",
+      "sub": "Sunrise Premium Autos",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "deux, vice",
+   "chapter": 2,
+   "flash": true,
+   "title": "Vice City",
+   "card": {
+    "type": "checklist",
+    "title": "2 · VICE CITY",
+    "items": [
+     {
+      "label": "Granforma Zorrusso",
+      "sub": "Hathaway Apartments, Ocean Beach",
+      "state": "done"
+     },
+     {
+      "label": "Pegassi '96 Infernus",
+      "sub": "Parking police Crosstown, niveau 7",
+      "state": "done"
+     },
+     {
+      "label": "Grotti Carbonizzare",
+      "sub": "À côté du TechPoint, Tequesta",
+      "state": "done"
+     },
+     {
+      "label": "Pegassi Toros",
+      "sub": "Pegassi, Tequesta Retreat",
+      "state": "done"
+     },
+     {
+      "label": "Benefactor Dubsta",
+      "sub": "Derrière le NINE1NINE",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "trois, les",
+   "chapter": 3,
+   "flash": true,
+   "title": "Les îles",
+   "card": {
+    "type": "checklist",
+    "title": "3 · LES ÎLES ET VILLAS",
+    "items": [
+     {
+      "label": "Grotti Itali RSX",
+      "sub": "Garage de villa, Vespucci Island",
+      "state": "done"
+     },
+     {
+      "label": "Invetero Coquette D10",
+      "sub": "Propriété gardée, Waxman Island",
+      "state": "done"
+     },
+     {
+      "label": "Piccia Furia",
+      "sub": "Garage de villa, Peacock Estates",
+      "state": "done"
+     },
+     {
+      "label": "Buckingham Windsor Drop",
+      "sub": "Villas de luxe · emplacement variable",
+      "state": "done"
+     },
+     {
+      "label": "Buckingham Jubilee",
+      "sub": "Villas de luxe · emplacement variable",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "abonne-toi",
+   "subscribe": true,
+   "title": "Abonne-toi !",
+   "card": {
+    "type": "stat",
+    "icon": "🔔",
+    "label": "Abonne-toi",
+    "sub": "Un guide pour chaque chapitre"
+   }
+  },
+  {
+   "anchor": "quatre, belville",
+   "chapter": 4,
+   "flash": true,
+   "title": "Belville et campagne",
+   "card": {
+    "type": "checklist",
+    "title": "4 · BELVILLE ET CAMPAGNE",
+    "items": [
+     {
+      "label": "Ascot Paragon",
+      "sub": "Garage près de la piste, Chateau Cellerica",
+      "state": "done"
+     },
+     {
+      "label": "Ocelot Jugular",
+      "sub": "Garage, nord de Belville",
+      "state": "done"
+     },
+     {
+      "label": "Pfister Neon",
+      "sub": "Maisons de Belville",
+      "state": "done"
+     },
+     {
+      "label": "Pegassi Tempesta",
+      "sub": "Chalet, Lake Tallaloko",
+      "state": "done"
+     },
+     {
+      "label": "Bravado Gauntlet Hellfire",
+      "sub": "Casse M7, Hamlet",
+      "state": "done"
+     },
+     {
+      "label": "Pegassi Vitello",
+      "sub": "Garage de villa, Waning Sands",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "cinq, les",
+   "chapter": 5,
+   "flash": true,
+   "title": "Chapitre 4",
+   "card": {
+    "type": "checklist",
+    "title": "5 · CHAPITRE 4",
+    "items": [
+     {
+      "label": "Declasse Mamba GT",
+      "sub": "Domaine gardé, Leaf Links",
+      "state": "done"
+     },
+     {
+      "label": "Truffade Thrax",
+      "sub": "Dernière demande de Randy",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "avant chaque",
+   "title": "Répare avant de livrer",
+   "card": {
+    "type": "stat",
+    "icon": "⛽",
+    "label": "Station-service en face",
+    "sub": "Bonus si la voiture est impeccable"
+   }
+  },
+  {
+   "anchor": "ta liste",
+   "chapter": 0,
+   "title": "Liste finie",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/tempesta_clean.jpg",
+    "focus": "30% 55%"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "mission",
+  "image": "neon/ext_b3/cypher.jpg",
+  "focus": "50% 45%",
+  "kicker": "GTA 6 · LISTE DE RANDY",
+  "stars": 3,
+  "lines": [
+   {
+    "text": "Les 22 voitures",
+    "size": 120
+   },
+   {
+    "text": "de Randy",
+    "color": "primary",
+    "size": 160
+   },
+   {
+    "text": "+ emplacements",
+    "size": 110
+   }
+  ],
+  "objective": "Livre *les 22*."
+ }
+}

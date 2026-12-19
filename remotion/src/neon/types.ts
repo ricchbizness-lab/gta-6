@@ -20,7 +20,7 @@ export type Brand = {
   fonts: { title: "kaushan" | "pacifico" | "bebas"; ui: "montserrat" };
 };
 
-export type ChecklistItem = { label: string; state: "done" | "locked" | "cross" };
+export type ChecklistItem = { label: string; state: "done" | "locked" | "cross"; sub?: string }; // sub : 2e ligne plus petite (ex. emplacement)
 
 export type Card =
   | { type: "stat"; icon: string; label: string; sub?: string; value?: string; countTo?: number; prefix?: string; lock?: boolean }

@@ -151,25 +151,31 @@ export const CardView: React.FC<{ brand: Brand; card: Card; localFrame: number }
         </div>
       );
     }
-    case "checklist":
+    case "checklist": {
+      // 5 lignes et plus (tableau a capturer) : texte plus compact pour tenir dans la zone image
+      const dense = card.items.length > 4;
       return wrap(
         <Panel brand={brand} style={{ padding: 0, overflow: "hidden" }}>
-          <div style={{ background: `linear-gradient(90deg, ${brand.colors.primary}, ${brand.colors.secondary})`, padding: "16px 30px", fontWeight: 900, fontSize: 38, letterSpacing: 1 }}>
+          <div style={{ background: `linear-gradient(90deg, ${brand.colors.primary}, ${brand.colors.secondary})`, padding: dense ? "12px 26px" : "16px 30px", fontWeight: 900, fontSize: dense ? 32 : 38, letterSpacing: 1 }}>
             {card.title}
           </div>
-          <div style={{ padding: "22px 30px", display: "flex", flexDirection: "column", gap: 18 }}>
+          <div style={{ padding: dense ? "12px 26px" : "22px 30px", display: "flex", flexDirection: "column", gap: dense ? 6 : 18 }}>
             {card.items.map((it, i) => {
               const si = pop(f, fps, 5 + i * 5);
               return (
-                <div key={i} style={{ display: "flex", alignItems: "center", gap: 22, opacity: Math.min(1, si * 1.5), transform: `translateX(${(1 - si) * -60}px)` }}>
+                <div key={i} style={{ display: "flex", alignItems: "center", gap: dense ? 16 : 22, opacity: Math.min(1, si * 1.5), transform: `translateX(${(1 - si) * -60}px)` }}>
                   <StateMark brand={brand} state={it.state} />
-                  <div style={{ fontWeight: 800, fontSize: 44, textDecoration: it.state === "cross" ? "line-through" : "none" }}>{it.label}</div>
+                  <div style={{ display: "flex", flexDirection: "column", minWidth: 0 }}>
+                    <div style={{ fontWeight: 800, fontSize: dense ? 37 : 44, lineHeight: dense ? 1.1 : undefined, textDecoration: it.state === "cross" ? "line-through" : "none" }}>{it.label}</div>
+                    {it.sub ? <div style={{ fontWeight: 600, fontSize: dense ? 27 : 30, lineHeight: 1.2, opacity: 0.8 }}>{it.sub}</div> : null}
+                  </div>
                 </div>
               );
             })}
           </div>
         </Panel>,
       );
+    }
     case "sequence":
       return wrap(
         <Panel brand={brand} style={{ padding: 0, overflow: "hidden" }}>
