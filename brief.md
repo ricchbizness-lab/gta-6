@@ -43,6 +43,10 @@ Paiement : seuil de 1 000 vues par video ; seules les videos approuvees comptent
   explicite de l'humain, après signalement du risque « contenu réutilisé » et droits d'auteur.
   Formats 720x1280, 48,8 s / 51,4 s, sous-titres anglais incrustés (masqués au montage).
 
+## Sujets exclus de la chaîne (décision de l'humain)
+- Satan, le diable, l'occulte et les rituels sataniques (ex. le boss « Circles of Hell » / « le Prétendant ») :
+  ne jamais les proposer ni les traiter, même en easter egg (décision du 2026-12-19).
+
 ## Contraintes
 - **Langue** : français. Sous-titres FR mot par mot obligatoires (lecture sans son).
 - **Plateformes** : TikTok, YouTube Shorts, Instagram Reels. Même master pour les trois.
