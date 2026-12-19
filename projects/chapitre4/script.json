@@ -160,6 +160,50 @@
   [
    "GTA 6 alors",
    "GTA 6 ? Alors"
+  ],
+  [
+   "Philippe Andrea",
+   "Felipe. Andrea"
+  ],
+  [
+   "Philippe,",
+   "Felipe,"
+  ],
+  [
+   "Un, Philippe.",
+   "Un, Felipe."
+  ],
+  [
+   "tuer au",
+   "Tu es au"
+  ],
+  [
+   "tués au",
+   "Tu es au"
+  ],
+  [
+   "chaîne à l'appel,",
+   "Shayna l'appelle,"
+  ],
+  [
+   "VCI à Tegdan,",
+   "VCIA Takedown,"
+  ],
+  [
+   "Shayna et Pete Après",
+   "Shayna et Pete. Après"
+  ],
+  [
+   "les cadeaux Après",
+   "les cadeaux. Après"
+  ],
+  [
+   "Jazon",
+   "Jason"
+  ],
+  [
+   "avant de dans le van.",
+   "avant de monter dans le van."
   ]
  ],
  "backgrounds": [
@@ -167,13 +211,22 @@
    "image": "remotion/public/neon/ext_b3/felipe.jpg"
   }
  ],
- "voice_text": "Tu es au chapitre quatre de GTA six ? Alors ne prends surtout pas le message à l'accueil du Y Hotel avant d'avoir fait ça. Ce message lance la mission Sunset : après, plus de jeu libre pendant longtemps. Fais d'abord une sauvegarde. Un, Felipe. Andrea te demande de retrouver Felipe, le chauffeur qui a lâché l'équipe : c'est la mission Bad Driver, à faire avant Power Play. Tue-le pour vingt mille dollars, ou épargne-le et récupère sa voiture, une Impaler noire. Pas les deux : sauvegarde avant de choisir. Deux, Shayna et Pete. Après Lawyer Up, joue Lucia près de Hamlet : son ancienne codétenue Shayna l'appelle, et l'invitation expire. Avec Jason, va à l'aérodrome Sundown pour les missions de Pilot Pete. Dans le hangar, derrière la porte rouge, un fusil unique et un coffre : code trois, sept, un, huit. Enregistre la vidéo : la partie trois, ce sont des voitures gratuites. Trois, les cadeaux. Après Pool Day, parle au concierge du Y Hotel : chez Status Auto Imports, tu choisis une voiture gratuite pour Jason et une pour Lucia. Et pendant VCIA Takedown, ramasse la mitrailleuse de Francisco avant de monter dans le van. Tout ça avant Sunset, et ton chapitre quatre est parfait.",
+ "voice_text": "Tu es au chapitre quatre de GTA six ? Alors ne prends surtout pas le message à l'accueil du Y Hotel avant d'avoir fait ça. Ce message lance la mission Sunset : après, plus de jeu libre pendant longtemps. Fais d'abord une sauvegarde. Un, Felipe. Andrea te demande de retrouver Felipe, le chauffeur qui a lâché l'équipe : c'est la mission Bad Driver, à faire avant Power Play. Tue-le pour vingt mille dollars, ou épargne-le et récupère sa voiture, une Impaler noire. Pas les deux : sauvegarde avant de choisir. Deux, Shayna et Pete. Après Lawyer Up, joue Lucia près de Hamlet : son ancienne codétenue Shayna l'appelle, et l'invitation expire. Avec Jason, va à l'aérodrome Sundown pour les missions de Pilot Pete. Dans le hangar, derrière la porte rouge, un fusil unique et un coffre : code trois, sept, un, huit. Abonne-toi : je fais un guide pour chaque chapitre, et le chapitre cinq arrive. Trois, les cadeaux. Après Pool Day, parle au concierge du Y Hotel : chez Status Auto Imports, tu choisis une voiture gratuite pour Jason et une pour Lucia. Et pendant VCIA Takedown, ramasse la mitrailleuse de Francisco avant de monter dans le van. Tout ça avant Sunset, et ton chapitre quatre est parfait.",
  "scenes": [
   {
    "bg": 0,
    "chapter": 0,
    "instant": true,
    "title": "Chapitre 4 : STOP !",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/felipe.jpg",
+    "focus": "50% 45%"
+   }
+  },
+  {
+   "anchor": "ne prends",
+   "title": "Le message du Y Hotel",
    "card": {
     "type": "stat",
     "icon": "🛎️",
@@ -294,14 +347,15 @@
    }
   },
   {
-   "anchor": "enregistre la",
-   "title": "Enregistre la vidéo !",
+   "anchor": "abonne-toi",
+   "title": "Abonne-toi !",
    "card": {
     "type": "stat",
-    "icon": "📌",
-    "label": "Enregistre la vidéo",
-    "sub": "Partie 3 : voitures gratuites"
-   }
+    "icon": "🔔",
+    "label": "Abonne-toi",
+    "sub": "Un guide par chapitre · le 5 arrive"
+   },
+   "subscribe": true
   },
   {
    "anchor": "les cadeaux",
