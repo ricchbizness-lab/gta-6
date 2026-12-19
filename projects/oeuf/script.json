@@ -1,0 +1,251 @@
+{
+ "lang": "fr",
+ "target_wpm": 190,
+ "max_pause": 0.45,
+ "tail": 1.0,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "wide",
+ "music": "projects/_music/synthwave_01.mp3",
+ "music_volume": 0.08,
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "GTA VI",
+   "GTA 6"
+  ],
+  [
+   "1.",
+   "Un,"
+  ],
+  [
+   "2.",
+   "Deux,"
+  ],
+  [
+   "3.",
+   "Trois,"
+  ],
+  [
+   "partie Trois,",
+   "partie 3,"
+  ],
+  [
+   "Prend l'œuf",
+   "Prends l'œuf"
+  ],
+  [
+   "partie 3, t'évite",
+   "partie 3 t'évite"
+  ],
+  [
+   "lance. Une",
+   "lance : une"
+  ],
+  [
+   "l'oeuf",
+   "l'œuf"
+  ],
+  [
+   "tâtant",
+   "t'attend"
+  ],
+  [
+   "basse jump",
+   "base jump"
+  ],
+  [
+   "oeuf",
+   "œuf"
+  ],
+  [
+   "l'oeuvre de Pac",
+   "l'œuf de Pâques"
+  ],
+  [
+   "base jump C'est",
+   "base jump. C'est"
+  ],
+  [
+   "Un, La tour",
+   "Un, la tour"
+  ],
+  [
+   "Deux, Le nid",
+   "Deux, le nid"
+  ],
+  [
+   "Trois, Le lancer. vise",
+   "Trois, le lancer. Vise"
+  ],
+  [
+   "colorés, Prends",
+   "colorés. Prends"
+  ],
+  [
+   "rayé, enregistre",
+   "rayé. Enregistre"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "remotion/public/neon/ext_b3/tower.jpg"
+  }
+ ],
+ "voice_text": "Dans GTA six, il y a un vrai œuf de Pâques. Et si tu le jettes, il se passe un truc. Un, la tour. Va à Bluegrass, juste au nord de Hamlet : il y a une immense tour radio rouge et blanche. Saute la clôture et grimpe à l'échelle. Ça prend cinq à huit minutes, courage. Deux, le nid. Tout en haut, un nid rempli d'œufs colorés. Prends l'œuf rayé. Enregistre la vidéo : la partie trois t'évite huit minutes de descente. Trois, le lancer. Vise par-dessus la rambarde, du côté du nid, et lance : une cinématique suit l'œuf jusqu'au pare-brise d'un conducteur. Ensuite, monte encore d'un étage : un parachute t'attend, et ton saut lance un défi de base jump. C'est l'œuf de Pâques le plus littéral de toute la série.",
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "Un vrai œuf de Pâques",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/eggnew.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "et si",
+   "title": "Et si tu le jettes ?",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/nest.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "la tour",
+   "chapter": 1,
+   "flash": true,
+   "title": "La tour",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "va à",
+   "title": "Bluegrass, nord de Hamlet",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/tower.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "saute",
+   "title": "Grimpe à l'échelle",
+   "card": {
+    "type": "stat",
+    "icon": "🪜",
+    "label": "5 à 8 minutes",
+    "sub": "Saute la clôture, puis l'échelle"
+   }
+  },
+  {
+   "anchor": "le nid",
+   "chapter": 2,
+   "flash": true,
+   "title": "Le nid",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "tout en",
+   "title": "Des œufs colorés",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/egg2.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "prends",
+   "title": "L'œuf rayé",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/egg3.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "enregistre",
+   "title": "Enregistre la vidéo !",
+   "card": {
+    "type": "stat",
+    "icon": "📌",
+    "label": "Enregistre la vidéo",
+    "sub": "Partie 3 : pas de descente"
+   }
+  },
+  {
+   "anchor": "le lancer",
+   "chapter": 3,
+   "flash": true,
+   "title": "Le lancer",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "vise",
+   "title": "Par-dessus la rambarde",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/throw.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "ensuite",
+   "title": "Base jump",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/parachute.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "c'est l'œuf",
+   "chapter": 0,
+   "title": "Le plus littéral",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/egg4.jpg",
+    "focus": "50% 50%"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "postcard",
+  "image": "neon/ext_b3/nest.jpg",
+  "focus": "50% 50%",
+  "kicker": "GTA 6 · Souvenir de Bluegrass",
+  "stamp": "LEONIDA",
+  "italic": [
+   1
+  ],
+  "lines": [
+   {
+    "text": "Lance cet œuf",
+    "size": 130
+   },
+   {
+    "text": "du haut de la tour",
+    "color": "primary",
+    "size": 100
+   },
+   {
+    "text": "et regarde.",
+    "size": 120
+   }
+  ]
+ }
+}

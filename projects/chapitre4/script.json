@@ -1,0 +1,369 @@
+{
+ "lang": "fr",
+ "target_wpm": 190,
+ "max_pause": 0.45,
+ "tail": 1.0,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "wide",
+ "music": "projects/_music/mystere_01.mp3",
+ "music_volume": 0.095,
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "GTA VI",
+   "GTA 6"
+  ],
+  [
+   "1.",
+   "Un,"
+  ],
+  [
+   "2.",
+   "Deux,"
+  ],
+  [
+   "3.",
+   "Trois,"
+  ],
+  [
+   "Félipé",
+   "Felipe"
+  ],
+  [
+   "impalaire",
+   "Impaler"
+  ],
+  [
+   "Shaina",
+   "Shayna"
+  ],
+  [
+   "Shine a l'appel",
+   "Shayna l'appelle"
+  ],
+  [
+   "co-détenue",
+   "codétenue"
+  ],
+  [
+   "Powerplay",
+   "Power Play"
+  ],
+  [
+   "l'émission de",
+   "les missions de"
+  ],
+  [
+   "Y-Hotel",
+   "Y Hotel"
+  ],
+  [
+   "Pouleday",
+   "Pool Day"
+  ],
+  [
+   "jeux libres",
+   "jeu libre"
+  ],
+  [
+   "tu es",
+   "Tu es"
+  ],
+  [
+   "chapitre Trois,",
+   "chapitre 3,"
+  ],
+  [
+   "partie Trois,",
+   "partie 3,"
+  ],
+  [
+   "Félip est.",
+   "Felipe."
+  ],
+  [
+   "Félip,",
+   "Felipe,"
+  ],
+  [
+   "affaire avant",
+   "à faire avant"
+  ],
+  [
+   "l'oyer up,",
+   "Lawyer Up,"
+  ],
+  [
+   "jouent Lucia",
+   "joue Lucia"
+  ],
+  [
+   "pilote Pete",
+   "Pilot Pete"
+  ],
+  [
+   "coffre. Code",
+   "coffre : code"
+  ],
+  [
+   "Poolday",
+   "Pool Day"
+  ],
+  [
+   "Status Auto Import,",
+   "Status Auto Imports,"
+  ],
+  [
+   "VCI à Takedown,",
+   "VCIA Takedown,"
+  ],
+  [
+   "avant choisir.",
+   "avant de choisir."
+  ],
+  [
+   "Sunset après,",
+   "Sunset : après,"
+  ],
+  [
+   "Deux, Shayna",
+   "Deux, Shayna"
+  ],
+  [
+   "code Trois, 7 Un, 8.",
+   "code 3718."
+  ],
+  [
+   "Trois, Les cadeaux",
+   "Trois, les cadeaux"
+  ],
+  [
+   "Power Play Tue-le",
+   "Power Play. Tue-le"
+  ],
+  [
+   "Pilot Pete Dans",
+   "Pilot Pete. Dans"
+  ],
+  [
+   "Pool Day parle",
+   "Pool Day, parle"
+  ],
+  [
+   "Y Hotel Chez",
+   "Y Hotel. Chez"
+  ],
+  [
+   "GTA 6 alors",
+   "GTA 6 ? Alors"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "remotion/public/neon/ext_b3/felipe.jpg"
+  }
+ ],
+ "voice_text": "Tu es au chapitre quatre de GTA six ? Alors ne prends surtout pas le message à l'accueil du Y Hotel avant d'avoir fait ça. Ce message lance la mission Sunset : après, plus de jeu libre pendant longtemps. Fais d'abord une sauvegarde. Un, Felipe. Andrea te demande de retrouver Felipe, le chauffeur qui a lâché l'équipe : c'est la mission Bad Driver, à faire avant Power Play. Tue-le pour vingt mille dollars, ou épargne-le et récupère sa voiture, une Impaler noire. Pas les deux : sauvegarde avant de choisir. Deux, Shayna et Pete. Après Lawyer Up, joue Lucia près de Hamlet : son ancienne codétenue Shayna l'appelle, et l'invitation expire. Avec Jason, va à l'aérodrome Sundown pour les missions de Pilot Pete. Dans le hangar, derrière la porte rouge, un fusil unique et un coffre : code trois, sept, un, huit. Enregistre la vidéo : la partie trois, ce sont des voitures gratuites. Trois, les cadeaux. Après Pool Day, parle au concierge du Y Hotel : chez Status Auto Imports, tu choisis une voiture gratuite pour Jason et une pour Lucia. Et pendant VCIA Takedown, ramasse la mitrailleuse de Francisco avant de monter dans le van. Tout ça avant Sunset, et ton chapitre quatre est parfait.",
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "Chapitre 4 : STOP !",
+   "card": {
+    "type": "stat",
+    "icon": "🛎️",
+    "label": "Le message du Y Hotel",
+    "sub": "Ne le prends pas tout de suite"
+   }
+  },
+  {
+   "anchor": "ce message",
+   "title": "Sunset = point de non-retour",
+   "card": {
+    "type": "stat",
+    "icon": "⚠️",
+    "label": "Plus de jeu libre",
+    "sub": "Pendant longtemps"
+   }
+  },
+  {
+   "anchor": "sauvegarde",
+   "title": "Sauvegarde !",
+   "card": {
+    "type": "stat",
+    "icon": "💾",
+    "label": "Sauvegarde manuelle",
+    "sub": "Avant Sunset"
+   }
+  },
+  {
+   "anchor": "un, felipe",
+   "chapter": 1,
+   "flash": true,
+   "title": "Felipe",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "andrea",
+   "title": "Bad Driver",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/felipe.jpg",
+    "focus": "50% 45%"
+   }
+  },
+  {
+   "anchor": "tue-le",
+   "title": "20 000 $ ou sa voiture",
+   "card": {
+    "type": "checklist",
+    "title": "TON CHOIX",
+    "items": [
+     {
+      "label": "Le tuer : 20 000 $",
+      "state": "done"
+     },
+     {
+      "label": "L'épargner : Impaler noire",
+      "state": "done"
+     },
+     {
+      "label": "Pas les deux !",
+      "state": "cross"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "shayna et",
+   "chapter": 2,
+   "flash": true,
+   "title": "Shayna et Pete",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "après lawyer",
+   "title": "Shayna (Lucia)",
+   "card": {
+    "type": "stat",
+    "icon": "⏳",
+    "label": "Mission limitée",
+    "sub": "Lucia, près de Hamlet"
+   }
+  },
+  {
+   "anchor": "avec jason",
+   "title": "Pilot Pete",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/pete.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "dans le hangar",
+   "title": "Code du coffre",
+   "card": {
+    "type": "checklist",
+    "title": "HANGAR DE PETE",
+    "items": [
+     {
+      "label": "Porte rouge au fond",
+      "state": "done"
+     },
+     {
+      "label": "Fusil unique KZ-59",
+      "state": "done"
+     },
+     {
+      "label": "Coffre : code 3718",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "enregistre la",
+   "title": "Enregistre la vidéo !",
+   "card": {
+    "type": "stat",
+    "icon": "📌",
+    "label": "Enregistre la vidéo",
+    "sub": "Partie 3 : voitures gratuites"
+   }
+  },
+  {
+   "anchor": "les cadeaux",
+   "chapter": 3,
+   "flash": true,
+   "title": "Les cadeaux",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "après pool",
+   "title": "Status Auto Imports",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/status.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "et pendant",
+   "title": "La mitrailleuse",
+   "card": {
+    "type": "stat",
+    "icon": "🔫",
+    "label": "LMG de Francisco",
+    "sub": "Avant de monter dans le van"
+   }
+  },
+  {
+   "anchor": "tout ça",
+   "chapter": 0,
+   "title": "Chapitre 4 parfait",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/status.jpg",
+    "focus": "50% 50%"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "mission",
+  "image": "neon/ext_b3/felipe.jpg",
+  "focus": "50% 45%",
+  "kicker": "GTA 6 · CHAPITRE 4",
+  "stars": 4,
+  "lines": [
+   {
+    "text": "Ne lance pas",
+    "size": 140
+   },
+   {
+    "text": "Sunset",
+    "color": "primary",
+    "size": 170
+   },
+   {
+    "text": "avant ça",
+    "size": 150
+   }
+  ],
+  "objective": "Fais tout *avant le Y Hotel*."
+ }
+}

@@ -6617,5 +6617,736 @@
    "music": "neon/missables/music/mystere_01.mp3",
    "musicVolume": 0.095
   }
+ },
+ {
+  "id": "neon-randy",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "+30 000 $ par voiture",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/rsx.jpg",
+      "focus": "55% 45%"
+     },
+     "start": 0.0,
+     "end": 3.22
+    },
+    {
+     "title": "La liste de Randy",
+     "card": {
+      "type": "stat",
+      "icon": "💸",
+      "label": "Jusqu'à +30 000 $",
+      "sub": "Par voiture livrée"
+     },
+     "chapter": 0,
+     "start": 3.22,
+     "end": 6.23
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "Débloquer la liste",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 6.23,
+     "end": 8.36
+    },
+    {
+     "title": "Vole la Zorrusso",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/zorrusso.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 1,
+     "start": 8.36,
+     "end": 10.14
+    },
+    {
+     "title": "Le cloneur de clé",
+     "card": {
+      "type": "stat",
+      "icon": "📱",
+      "label": "Cloneur de clé",
+      "sub": "Installé sur ton téléphone"
+     },
+     "chapter": 1,
+     "start": 10.14,
+     "end": 17.5
+    },
+    {
+     "title": "Onglet braquages",
+     "card": {
+      "type": "stat",
+      "icon": "🗺️",
+      "label": "Carte → Braquages",
+      "sub": "→ Liste de Randy"
+     },
+     "chapter": 1,
+     "start": 17.5,
+     "end": 20.8
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Trouver les voitures",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 20.8,
+     "end": 22.06
+    },
+    {
+     "title": "Une vingtaine",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/cypher.jpg",
+      "focus": "45% 45%"
+     },
+     "chapter": 2,
+     "start": 22.06,
+     "end": 26.3
+    },
+    {
+     "title": "Sans repère",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/toros.jpg",
+      "focus": "50% 45%"
+     },
+     "chapter": 2,
+     "start": 26.3,
+     "end": 31.4
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "+10 000 $ par voiture en partie 3"
+     },
+     "chapter": 2,
+     "start": 31.4,
+     "end": 33.74
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "L'astuce",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 33.74,
+     "end": 38.52
+    },
+    {
+     "title": "Bonus état parfait",
+     "card": {
+      "type": "checklist",
+      "title": "LE PRIX",
+      "items": [
+       {
+        "label": "Valeur de la voiture",
+        "state": "done"
+       },
+       {
+        "label": "− les dégâts",
+        "state": "cross"
+       },
+       {
+        "label": "+ jusqu'à 10 000 $ si impeccable",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 3,
+     "start": 38.52,
+     "end": 44.2
+    },
+    {
+     "title": "Répare avant de livrer",
+     "card": {
+      "type": "stat",
+      "icon": "⛽",
+      "label": "Station-service en face",
+      "sub": "Elle répare ta voiture"
+     },
+     "chapter": 3,
+     "start": 44.2,
+     "end": 49.38
+    },
+    {
+     "chapter": 0,
+     "title": "Le bonus final",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/tempesta.jpg",
+      "focus": "55% 45%"
+     },
+     "start": 49.38,
+     "end": 57.224
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/randy/bg0.mp4",
+     "from": 0.0,
+     "to": 57.224
+    }
+   ],
+   "voice": "neon/randy/voice.wav",
+   "captions": "neon/randy/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 57.224,
+   "thumb": {
+    "style": "gps",
+    "image": "neon/ext_b3/rsx.jpg",
+    "focus": "55% 45%",
+    "kicker": "GTA 6 · SANS GLITCH",
+    "lines": [
+     {
+      "text": "+30 000 $",
+      "size": 160
+     },
+     {
+      "text": "par voiture",
+      "color": "primary",
+      "size": 130
+     },
+     {
+      "text": "avec Randy",
+      "size": 130
+     }
+    ],
+    "pin": {
+     "x": 640,
+     "y": 430,
+     "label": "Randy"
+    },
+    "notif": {
+     "app": "BuckMe",
+     "text": "Voiture livrée : +30 000 $",
+     "top": 720
+    }
+   },
+   "music": "neon/randy/music/energie_01.mp3",
+   "musicVolume": 0.07
+  }
+ },
+ {
+  "id": "neon-chapitre4",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Chapitre 4 : STOP !",
+     "card": {
+      "type": "stat",
+      "icon": "🛎️",
+      "label": "Le message du Y Hotel",
+      "sub": "Ne le prends pas tout de suite"
+     },
+     "start": 0.0,
+     "end": 6.8
+    },
+    {
+     "title": "Sunset = point de non-retour",
+     "card": {
+      "type": "stat",
+      "icon": "⚠️",
+      "label": "Plus de jeu libre",
+      "sub": "Pendant longtemps"
+     },
+     "chapter": 0,
+     "start": 6.8,
+     "end": 11.66
+    },
+    {
+     "title": "Sauvegarde !",
+     "card": {
+      "type": "stat",
+      "icon": "💾",
+      "label": "Sauvegarde manuelle",
+      "sub": "Avant Sunset"
+     },
+     "chapter": 0,
+     "start": 11.66,
+     "end": 12.58
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "Felipe",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 12.58,
+     "end": 13.72
+    },
+    {
+     "title": "Bad Driver",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/felipe.jpg",
+      "focus": "50% 45%"
+     },
+     "chapter": 1,
+     "start": 13.72,
+     "end": 20.02
+    },
+    {
+     "title": "20 000 $ ou sa voiture",
+     "card": {
+      "type": "checklist",
+      "title": "TON CHOIX",
+      "items": [
+       {
+        "label": "Le tuer : 20 000 $",
+        "state": "done"
+       },
+       {
+        "label": "L'épargner : Impaler noire",
+        "state": "done"
+       },
+       {
+        "label": "Pas les deux !",
+        "state": "cross"
+       }
+      ]
+     },
+     "chapter": 1,
+     "start": 20.02,
+     "end": 27.7
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Shayna et Pete",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 27.7,
+     "end": 29.04
+    },
+    {
+     "title": "Shayna (Lucia)",
+     "card": {
+      "type": "stat",
+      "icon": "⏳",
+      "label": "Mission limitée",
+      "sub": "Lucia, près de Hamlet"
+     },
+     "chapter": 2,
+     "start": 29.04,
+     "end": 35.4
+    },
+    {
+     "title": "Pilot Pete",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/pete.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 2,
+     "start": 35.4,
+     "end": 39.18
+    },
+    {
+     "title": "Code du coffre",
+     "card": {
+      "type": "checklist",
+      "title": "HANGAR DE PETE",
+      "items": [
+       {
+        "label": "Porte rouge au fond",
+        "state": "done"
+       },
+       {
+        "label": "Fusil unique KZ-59",
+        "state": "done"
+       },
+       {
+        "label": "Coffre : code 3718",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 2,
+     "start": 39.18,
+     "end": 45.26
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "Partie 3 : voitures gratuites"
+     },
+     "chapter": 2,
+     "start": 45.26,
+     "end": 48.867
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Les cadeaux",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 48.867,
+     "end": 49.72
+    },
+    {
+     "title": "Status Auto Imports",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/status.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 3,
+     "start": 49.72,
+     "end": 56.7
+    },
+    {
+     "title": "La mitrailleuse",
+     "card": {
+      "type": "stat",
+      "icon": "🔫",
+      "label": "LMG de Francisco",
+      "sub": "Avant de monter dans le van"
+     },
+     "chapter": 3,
+     "start": 56.7,
+     "end": 61.58
+    },
+    {
+     "chapter": 0,
+     "title": "Chapitre 4 parfait",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/status.jpg",
+      "focus": "50% 50%"
+     },
+     "start": 61.58,
+     "end": 65.514
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/chapitre4/bg0.mp4",
+     "from": 0.0,
+     "to": 65.514
+    }
+   ],
+   "voice": "neon/chapitre4/voice.wav",
+   "captions": "neon/chapitre4/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 65.514,
+   "thumb": {
+    "style": "mission",
+    "image": "neon/ext_b3/felipe.jpg",
+    "focus": "50% 45%",
+    "kicker": "GTA 6 · CHAPITRE 4",
+    "stars": 4,
+    "lines": [
+     {
+      "text": "Ne lance pas",
+      "size": 140
+     },
+     {
+      "text": "Sunset",
+      "color": "primary",
+      "size": 170
+     },
+     {
+      "text": "avant ça",
+      "size": 150
+     }
+    ],
+    "objective": "Fais tout *avant le Y Hotel*."
+   },
+   "music": "neon/chapitre4/music/mystere_01.mp3",
+   "musicVolume": 0.095
+  }
+ },
+ {
+  "id": "neon-oeuf",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Un vrai œuf de Pâques",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/eggnew.jpg",
+      "focus": "50% 50%"
+     },
+     "start": 0.0,
+     "end": 2.94
+    },
+    {
+     "title": "Et si tu le jettes ?",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/nest.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 0,
+     "start": 2.94,
+     "end": 5.733
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "La tour",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 5.733,
+     "end": 6.9
+    },
+    {
+     "title": "Bluegrass, nord de Hamlet",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/tower.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 1,
+     "start": 6.9,
+     "end": 11.92
+    },
+    {
+     "title": "Grimpe à l'échelle",
+     "card": {
+      "type": "stat",
+      "icon": "🪜",
+      "label": "5 à 8 minutes",
+      "sub": "Saute la clôture, puis l'échelle"
+     },
+     "chapter": 1,
+     "start": 11.92,
+     "end": 16.76
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Le nid",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 16.76,
+     "end": 17.6
+    },
+    {
+     "title": "Des œufs colorés",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/egg2.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 2,
+     "start": 17.6,
+     "end": 19.865
+    },
+    {
+     "title": "L'œuf rayé",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/egg3.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 2,
+     "start": 19.865,
+     "end": 21.1
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "Partie 3 : pas de descente"
+     },
+     "chapter": 2,
+     "start": 21.1,
+     "end": 25.49
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Le lancer",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 25.49,
+     "end": 26.35
+    },
+    {
+     "title": "Par-dessus la rambarde",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/throw.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 3,
+     "start": 26.35,
+     "end": 33.58
+    },
+    {
+     "title": "Base jump",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/parachute.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 3,
+     "start": 33.58,
+     "end": 39.107
+    },
+    {
+     "chapter": 0,
+     "title": "Le plus littéral",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/egg4.jpg",
+      "focus": "50% 50%"
+     },
+     "start": 39.107,
+     "end": 43.135
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/oeuf/bg0.mp4",
+     "from": 0.0,
+     "to": 43.135
+    }
+   ],
+   "voice": "neon/oeuf/voice.wav",
+   "captions": "neon/oeuf/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 43.135,
+   "thumb": {
+    "style": "postcard",
+    "image": "neon/ext_b3/nest.jpg",
+    "focus": "50% 50%",
+    "kicker": "GTA 6 · Souvenir de Bluegrass",
+    "stamp": "LEONIDA",
+    "italic": [
+     1
+    ],
+    "lines": [
+     {
+      "text": "Lance cet œuf",
+      "size": 130
+     },
+     {
+      "text": "du haut de la tour",
+      "color": "primary",
+      "size": 100
+     },
+     {
+      "text": "et regarde.",
+      "size": 120
+     }
+    ]
+   },
+   "music": "neon/oeuf/music/synthwave_01.mp3",
+   "musicVolume": 0.08
+  }
  }
 ]

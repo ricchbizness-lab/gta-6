@@ -1,0 +1,266 @@
+{
+ "lang": "fr",
+ "target_wpm": 190,
+ "max_pause": 0.45,
+ "tail": 1.0,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "wide",
+ "music": "projects/_music/energie_01.mp3",
+ "music_volume": 0.07,
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "GTA VI",
+   "GTA 6"
+  ],
+  [
+   "1.",
+   "Un,"
+  ],
+  [
+   "2.",
+   "Deux,"
+  ],
+  [
+   "3.",
+   "Trois,"
+  ],
+  [
+   "Rendis paix",
+   "Randy paie"
+  ],
+  [
+   "clonneur",
+   "cloneur"
+  ],
+  [
+   "Livre lui",
+   "Livre-lui"
+  ],
+  [
+   "Pegasi",
+   "Pegassi"
+  ],
+  [
+   "Tempesta gratuit.",
+   "Tempesta gratuite."
+  ],
+  [
+   "corrigé, pas grave,",
+   "corrigé ? Pas grave :"
+  ],
+  [
+   "station service",
+   "station-service"
+  ],
+  [
+   "Un, Débloquer",
+   "Un, débloquer"
+  ],
+  [
+   "Deux, Trouver",
+   "Deux, trouver"
+  ],
+  [
+   "chapitre Trois,",
+   "chapitre 3,"
+  ],
+  [
+   "partie Trois,",
+   "partie 3,"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "remotion/public/neon/ext_b3/rsx.jpg"
+  }
+ ],
+ "voice_text": "Le glitch d'argent est corrigé ? Pas grave : dans GTA six, Randy te paie jusqu'à plus de trente mille dollars par voiture. Un, débloquer la liste. Au chapitre trois, Randy te demande de voler une Zorrusso. Sur place, il t'installe le cloneur de clé sur ton téléphone : c'est lui qui ouvre les voitures sans clé. Livre-lui la Zorrusso, et sa liste de voitures s'ouvre. Tu la retrouves sur la carte, dans l'onglet des braquages. Deux, trouver les voitures. Une vingtaine de voitures de luxe. Certaines ont une zone de recherche sur la carte. Les autres n'ont aucun repère : cherche près des villas, des concessions et des parkings de luxe. Enregistre la vidéo : la partie trois, c'est l'astuce qui te rapporte jusqu'à dix mille dollars de plus par voiture. Trois, l'astuce. Randy paie la valeur de la voiture, moins les dégâts, plus un bonus jusqu'à dix mille dollars si elle est impeccable. Juste en face de chez lui, la station-service répare ta voiture : passe toujours par là avant de livrer. Et quand la liste est finie, au chapitre quatre : vingt-cinq mille dollars de bonus, un trophée, et une Pegassi Tempesta gratuite.",
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "+30 000 $ par voiture",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/rsx.jpg",
+    "focus": "55% 45%"
+   }
+  },
+  {
+   "anchor": "randy te paie",
+   "title": "La liste de Randy",
+   "card": {
+    "type": "stat",
+    "icon": "💸",
+    "label": "Jusqu'à +30 000 $",
+    "sub": "Par voiture livrée"
+   }
+  },
+  {
+   "anchor": "débloquer",
+   "chapter": 1,
+   "flash": true,
+   "title": "Débloquer la liste",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "randy te demande",
+   "title": "Vole la Zorrusso",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/zorrusso.jpg",
+    "focus": "50% 50%"
+   }
+  },
+  {
+   "anchor": "sur place",
+   "title": "Le cloneur de clé",
+   "card": {
+    "type": "stat",
+    "icon": "📱",
+    "label": "Cloneur de clé",
+    "sub": "Installé sur ton téléphone"
+   }
+  },
+  {
+   "anchor": "tu la retrouves",
+   "title": "Onglet braquages",
+   "card": {
+    "type": "stat",
+    "icon": "🗺️",
+    "label": "Carte → Braquages",
+    "sub": "→ Liste de Randy"
+   }
+  },
+  {
+   "anchor": "trouver",
+   "chapter": 2,
+   "flash": true,
+   "title": "Trouver les voitures",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "une vingtaine",
+   "title": "Une vingtaine",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/cypher.jpg",
+    "focus": "45% 45%"
+   }
+  },
+  {
+   "anchor": "les autres",
+   "title": "Sans repère",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/toros.jpg",
+    "focus": "50% 45%"
+   }
+  },
+  {
+   "anchor": "enregistre la",
+   "title": "Enregistre la vidéo !",
+   "card": {
+    "type": "stat",
+    "icon": "📌",
+    "label": "Enregistre la vidéo",
+    "sub": "+10 000 $ par voiture en partie 3"
+   }
+  },
+  {
+   "anchor": "l'astuce",
+   "chapter": 3,
+   "flash": true,
+   "title": "L'astuce",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "randy paie",
+   "title": "Bonus état parfait",
+   "card": {
+    "type": "checklist",
+    "title": "LE PRIX",
+    "items": [
+     {
+      "label": "Valeur de la voiture",
+      "state": "done"
+     },
+     {
+      "label": "− les dégâts",
+      "state": "cross"
+     },
+     {
+      "label": "+ jusqu'à 10 000 $ si impeccable",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "juste en face",
+   "title": "Répare avant de livrer",
+   "card": {
+    "type": "stat",
+    "icon": "⛽",
+    "label": "Station-service en face",
+    "sub": "Elle répare ta voiture"
+   }
+  },
+  {
+   "anchor": "et quand",
+   "chapter": 0,
+   "title": "Le bonus final",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/tempesta.jpg",
+    "focus": "55% 45%"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "gps",
+  "image": "neon/ext_b3/rsx.jpg",
+  "focus": "55% 45%",
+  "kicker": "GTA 6 · SANS GLITCH",
+  "lines": [
+   {
+    "text": "+30 000 $",
+    "size": 160
+   },
+   {
+    "text": "par voiture",
+    "color": "primary",
+    "size": 130
+   },
+   {
+    "text": "avec Randy",
+    "size": 130
+   }
+  ],
+  "pin": {
+   "x": 640,
+   "y": 430,
+   "label": "Randy"
+  },
+  "notif": {
+   "app": "BuckMe",
+   "text": "Voiture livrée : +30 000 $",
+   "top": 720
+  }
+ }
+}
