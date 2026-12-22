@@ -6619,222 +6619,6 @@
   }
  },
  {
-  "id": "neon-oeuf",
-  "props": {
-   "brand": {
-    "name": "satisfayingmeplease",
-    "tagline": "GTA 6 & gaming",
-    "tags": [
-     "GTA 6",
-     "ASTUCES"
-    ],
-    "chapterLabel": "PARTIE",
-    "colors": {
-     "primary": "#22D3EE",
-     "secondary": "#7C3AED",
-     "badge": "#FACC15",
-     "positive": "#4ADE80",
-     "negative": "#F43F5E",
-     "panel": "rgba(8,14,30,0.94)",
-     "text": "#FFFFFF",
-     "grid": "#22D3EE"
-    },
-    "fonts": {
-     "title": "pacifico",
-     "ui": "montserrat"
-    }
-   },
-   "scenes": [
-    {
-     "chapter": 0,
-     "instant": true,
-     "title": "Un vrai œuf de Pâques",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_b3/eggnew.jpg",
-      "focus": "50% 50%"
-     },
-     "start": 0.0,
-     "end": 2.8
-    },
-    {
-     "title": "Et si tu le jettes ?",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_b3/nest.jpg",
-      "focus": "50% 50%"
-     },
-     "chapter": 0,
-     "start": 2.8,
-     "end": 5.54
-    },
-    {
-     "chapter": 1,
-     "flash": true,
-     "title": "La tour",
-     "card": {
-      "type": "badge",
-      "n": 1
-     },
-     "start": 5.54,
-     "end": 6.66
-    },
-    {
-     "title": "Bluegrass, nord de Hamlet",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_b3/tower.jpg",
-      "focus": "50% 50%"
-     },
-     "chapter": 1,
-     "start": 6.66,
-     "end": 11.48
-    },
-    {
-     "title": "Grimpe à l'échelle",
-     "card": {
-      "type": "stat",
-      "icon": "🪜",
-      "label": "5 à 8 minutes",
-      "sub": "Saute la clôture, puis l'échelle"
-     },
-     "chapter": 1,
-     "start": 11.48,
-     "end": 16.087
-    },
-    {
-     "chapter": 2,
-     "flash": true,
-     "title": "Le nid",
-     "card": {
-      "type": "badge",
-      "n": 2
-     },
-     "start": 16.087,
-     "end": 16.92
-    },
-    {
-     "title": "Des œufs colorés",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_b3/egg2.jpg",
-      "focus": "50% 50%"
-     },
-     "chapter": 2,
-     "start": 16.92,
-     "end": 19.125
-    },
-    {
-     "title": "L'œuf rayé",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_b3/egg3.jpg",
-      "focus": "50% 50%"
-     },
-     "chapter": 2,
-     "start": 19.125,
-     "end": 20.32
-    },
-    {
-     "title": "Enregistre la vidéo !",
-     "card": {
-      "type": "stat",
-      "icon": "📌",
-      "label": "Enregistre la vidéo",
-      "sub": "Partie 3 : pas de descente"
-     },
-     "chapter": 2,
-     "start": 20.32,
-     "end": 24.53
-    },
-    {
-     "chapter": 3,
-     "flash": true,
-     "title": "Le lancer",
-     "card": {
-      "type": "badge",
-      "n": 3
-     },
-     "start": 24.53,
-     "end": 25.39
-    },
-    {
-     "title": "Par-dessus la rambarde",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_b3/throw.jpg",
-      "focus": "50% 50%"
-     },
-     "chapter": 3,
-     "start": 25.39,
-     "end": 32.4
-    },
-    {
-     "title": "Base jump",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_b3/parachute.jpg",
-      "focus": "50% 50%"
-     },
-     "chapter": 3,
-     "start": 32.4,
-     "end": 37.727
-    },
-    {
-     "chapter": 0,
-     "title": "Le plus littéral",
-     "card": {
-      "type": "image",
-      "src": "neon/ext_b3/egg4.jpg",
-      "focus": "50% 50%"
-     },
-     "start": 37.727,
-     "end": 43.169
-    }
-   ],
-   "backgrounds": [
-    {
-     "src": "neon/oeuf/bg0.mp4",
-     "from": 0.0,
-     "to": 43.169
-    }
-   ],
-   "voice": "neon/oeuf/voice.wav",
-   "captions": "neon/oeuf/captions.json",
-   "sfx": true,
-   "transition": "air",
-   "layout": "wide",
-   "durationInSeconds": 43.169,
-   "thumb": {
-    "style": "postcard",
-    "image": "neon/ext_b3/nest.jpg",
-    "focus": "50% 50%",
-    "kicker": "GTA 6 · Souvenir de Bluegrass",
-    "stamp": "LEONIDA",
-    "italic": [
-     1
-    ],
-    "lines": [
-     {
-      "text": "Lance cet œuf",
-      "size": 130
-     },
-     {
-      "text": "du haut de la tour",
-      "color": "primary",
-      "size": 100
-     },
-     {
-      "text": "et regarde.",
-      "size": 120
-     }
-    ]
-   },
-   "music": "neon/oeuf/music/synthwave_01.mp3",
-   "musicVolume": 0.08
-  }
- },
- {
   "id": "neon-chapitre4",
   "props": {
    "brand": {
@@ -7662,6 +7446,222 @@
     "objective": "Livre *les 22*."
    },
    "music": "neon/randyliste/music/synthwave_01.mp3",
+   "musicVolume": 0.08
+  }
+ },
+ {
+  "id": "neon-oeuf",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Un vrai œuf de Pâques",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/eggnew.jpg",
+      "focus": "50% 50%"
+     },
+     "start": 0.0,
+     "end": 2.82
+    },
+    {
+     "title": "Et si tu le jettes ?",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/nest.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 0,
+     "start": 2.82,
+     "end": 5.553
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "La tour",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 5.553,
+     "end": 6.68
+    },
+    {
+     "title": "Bluegrass, nord de Hamlet",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/tower.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 1,
+     "start": 6.68,
+     "end": 11.5
+    },
+    {
+     "title": "Grimpe à l'échelle",
+     "card": {
+      "type": "stat",
+      "icon": "🪜",
+      "label": "5 à 8 minutes",
+      "sub": "Saute la clôture, puis l'échelle"
+     },
+     "chapter": 1,
+     "start": 11.5,
+     "end": 16.133
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Le nid",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 16.133,
+     "end": 16.98
+    },
+    {
+     "title": "Des œufs colorés",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/egg2.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 2,
+     "start": 16.98,
+     "end": 19.165
+    },
+    {
+     "title": "L'œuf rayé",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/egg3.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 2,
+     "start": 19.165,
+     "end": 20.35
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "Partie 3 : pas de descente"
+     },
+     "chapter": 2,
+     "start": 20.35,
+     "end": 24.585
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Le lancer",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 24.585,
+     "end": 25.435
+    },
+    {
+     "title": "Par-dessus la rambarde",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/throw.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 3,
+     "start": 25.435,
+     "end": 32.46
+    },
+    {
+     "title": "Base jump",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/parachute.jpg",
+      "focus": "50% 50%"
+     },
+     "chapter": 3,
+     "start": 32.46,
+     "end": 37.84
+    },
+    {
+     "chapter": 0,
+     "title": "Tu sais tout !",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/egg4.jpg",
+      "focus": "50% 50%"
+     },
+     "start": 37.84,
+     "end": 42.936
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/oeuf/bg0.mp4",
+     "from": 0.0,
+     "to": 42.936
+    }
+   ],
+   "voice": "neon/oeuf/voice.wav",
+   "captions": "neon/oeuf/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 42.936,
+   "thumb": {
+    "style": "postcard",
+    "image": "neon/ext_b3/nest.jpg",
+    "focus": "50% 50%",
+    "kicker": "GTA 6 · Souvenir de Bluegrass",
+    "stamp": "LEONIDA",
+    "italic": [
+     1
+    ],
+    "lines": [
+     {
+      "text": "Lance cet œuf",
+      "size": 130
+     },
+     {
+      "text": "du haut de la tour",
+      "color": "primary",
+      "size": 100
+     },
+     {
+      "text": "et regarde.",
+      "size": 120
+     }
+    ]
+   },
+   "music": "neon/oeuf/music/synthwave_01.mp3",
    "musicVolume": 0.08
   }
  }

@@ -88,6 +88,18 @@
   [
    "rayé, enregistre",
    "rayé. Enregistre"
+  ],
+  [
+   "Tu sais tout, grimpe,",
+   "Tu sais tout : grimpe,"
+  ],
+  [
+   "l'oeuf et",
+   "l'œuf, et"
+  ],
+  [
+   "redescend en",
+   "redescends en"
   ]
  ],
  "backgrounds": [
@@ -95,7 +107,7 @@
    "image": "remotion/public/neon/ext_b3/tower.jpg"
   }
  ],
- "voice_text": "Dans GTA six, il y a un vrai œuf de Pâques. Et si tu le jettes, il se passe un truc. Un, la tour. Va à Bluegrass, juste au nord de Hamlet : il y a une immense tour radio rouge et blanche. Saute la clôture et grimpe à l'échelle. Ça prend cinq à huit minutes, courage. Deux, le nid. Tout en haut, un nid rempli d'œufs colorés. Prends l'œuf rayé. Enregistre la vidéo : la partie trois t'évite huit minutes de descente. Trois, le lancer. Vise par-dessus la rambarde, du côté du nid, et lance : une cinématique suit l'œuf jusqu'au pare-brise d'un conducteur. Ensuite, monte encore d'un étage : un parachute t'attend, et ton saut lance un défi de base jump. C'est l'œuf de Pâques le plus littéral de toute la série.",
+ "voice_text": "Dans GTA six, il y a un vrai œuf de Pâques. Et si tu le jettes, il se passe un truc. Un, la tour. Va à Bluegrass, juste au nord de Hamlet : il y a une immense tour radio rouge et blanche. Saute la clôture et grimpe à l'échelle. Ça prend cinq à huit minutes, courage. Deux, le nid. Tout en haut, un nid rempli d'œufs colorés. Prends l'œuf rayé. Enregistre la vidéo : la partie trois t'évite huit minutes de descente. Trois, le lancer. Vise par-dessus la rambarde, du côté du nid, et lance : une cinématique suit l'œuf jusqu'au pare-brise d'un conducteur. Ensuite, monte encore d'un étage : un parachute t'attend, et ton saut lance un défi de base jump. Tu sais tout : grimpe, lance l'œuf, et redescends en parachute.",
  "scenes": [
   {
    "bg": 0,
@@ -213,9 +225,9 @@
    }
   },
   {
-   "anchor": "c'est l'œuf",
+   "anchor": "tu sais",
    "chapter": 0,
-   "title": "Le plus littéral",
+   "title": "Tu sais tout !",
    "card": {
     "type": "image",
     "src": "neon/ext_b3/egg4.jpg",
