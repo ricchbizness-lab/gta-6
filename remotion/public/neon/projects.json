@@ -7664,5 +7664,260 @@
    "music": "neon/oeuf/music/synthwave_01.mp3",
    "musicVolume": 0.08
   }
+ },
+ {
+  "id": "neon-chapitre5",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Chapitre 5 : STOP !",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch5/05-lu-06-abe-balcony_c.jpg",
+      "focus": "60% 40%"
+     },
+     "start": 0.0,
+     "end": 6.14
+    },
+    {
+     "title": "Point de non-retour",
+     "card": {
+      "type": "stat",
+      "icon": "⚠️",
+      "label": "Ça lance la fin du jeu",
+      "sub": "Missions non rejouables"
+     },
+     "chapter": 0,
+     "start": 6.14,
+     "end": 9.4
+    },
+    {
+     "title": "Sauvegarde !",
+     "card": {
+      "type": "stat",
+      "icon": "💾",
+      "label": "Sauvegarde manuelle",
+      "sub": "Sur un nouvel emplacement"
+     },
+     "chapter": 0,
+     "start": 9.4,
+     "end": 12.18
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "L'argent",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "start": 12.18,
+     "end": 12.52
+    },
+    {
+     "title": "Les frais d'Abe",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch5/02-lu-03-receptionist_c.jpg",
+      "focus": "45% 50%"
+     },
+     "chapter": 1,
+     "start": 12.52,
+     "end": 15.48
+    },
+    {
+     "title": "L'épargne familiale",
+     "card": {
+      "type": "stat",
+      "icon": "🏦",
+      "label": "Épargne familiale",
+      "sub": "(Family Savings) · compte pour la fin"
+     },
+     "chapter": 1,
+     "start": 15.48,
+     "end": 20.26
+    },
+    {
+     "title": "Objectif",
+     "card": {
+      "type": "checklist",
+      "title": "AVANT DE DIRE OUI",
+      "items": [
+       {
+        "label": "150 000 $ payés à Abe (BuckMe)",
+        "state": "done"
+       },
+       {
+        "label": "Épargne : 2 000 000 $",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 1,
+     "start": 20.26,
+     "end": 21.893
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Le couple",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "start": 21.893,
+     "end": 22.4
+    },
+    {
+     "title": "Pour la bonne fin",
+     "card": {
+      "type": "checklist",
+      "title": "POUR LA BONNE FIN",
+      "items": [
+       {
+        "label": "Relation au max",
+        "sub": "(Hot Together)",
+        "state": "done"
+       },
+       {
+        "label": "Jason : Professionnel",
+        "state": "done"
+       },
+       {
+        "label": "Lucia : Professionnel",
+        "state": "done"
+       }
+      ]
+     },
+     "chapter": 2,
+     "start": 22.4,
+     "end": 27.62
+    },
+    {
+     "subscribe": true,
+     "title": "Abonne-toi !",
+     "card": {
+      "type": "stat",
+      "icon": "🔔",
+      "label": "Abonne-toi",
+      "sub": "Un guide pour chaque chapitre"
+     },
+     "chapter": 2,
+     "start": 27.62,
+     "end": 30.94
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Randy",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "start": 30.94,
+     "end": 31.633
+    },
+    {
+     "title": "La Toros de Randy",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/toros.jpg",
+      "focus": "50% 45%"
+     },
+     "chapter": 3,
+     "start": 31.633,
+     "end": 36.72
+    },
+    {
+     "title": "Livre-la avant",
+     "card": {
+      "type": "stat",
+      "icon": "🚗",
+      "label": "Livre la Toros avant",
+      "sub": "Après l'emménagement : plus volable"
+     },
+     "chapter": 3,
+     "start": 36.72,
+     "end": 39.42
+    },
+    {
+     "chapter": 0,
+     "title": "Après le générique",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_ch5/08-lu-10-leaving-autosave_c.jpg",
+      "focus": "50% 50%"
+     },
+     "start": 39.42,
+     "end": 45.43
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/chapitre5/bg0.mp4",
+     "from": 0.0,
+     "to": 45.43
+    }
+   ],
+   "voice": "neon/chapitre5/voice.wav",
+   "captions": "neon/chapitre5/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "wide",
+   "durationInSeconds": 45.43,
+   "thumb": {
+    "style": "gps",
+    "image": "neon/ext_ch5/05-lu-06-abe-balcony_c.jpg",
+    "focus": "60% 40%",
+    "kicker": "GTA 6 · CHAPITRE 5",
+    "pin": {
+     "x": 620,
+     "y": 430,
+     "label": "Abe"
+    },
+    "lines": [
+     {
+      "text": "Ne dis pas oui",
+      "size": 120
+     },
+     {
+      "text": "à Abe",
+      "color": "primary",
+      "size": 160
+     },
+     {
+      "text": "avant ça",
+      "size": 130
+     }
+    ]
+   },
+   "music": "neon/chapitre5/music/mystere_01.mp3",
+   "musicVolume": 0.095
+  }
  }
 ]

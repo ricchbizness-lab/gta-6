@@ -1,0 +1,340 @@
+{
+ "lang": "fr",
+ "target_wpm": 190,
+ "max_pause": 0.45,
+ "tail": 1.0,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "wide",
+ "music": "projects/_music/mystere_01.mp3",
+ "music_volume": 0.095,
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "GTA VI",
+   "GTA 6"
+  ],
+  [
+   "1.",
+   "Un,"
+  ],
+  [
+   "2.",
+   "Deux,"
+  ],
+  [
+   "3.",
+   "Trois,"
+  ],
+  [
+   "au chapitre 5",
+   "Au chapitre 5"
+  ],
+  [
+   "ne dit surtout",
+   "ne dis surtout"
+  ],
+  [
+   "d'Abbey",
+   "d'Abe"
+  ],
+  [
+   "d'Abbe",
+   "d'Abe"
+  ],
+  [
+   "Abbey",
+   "Abe"
+  ],
+  [
+   "Accepté lance",
+   "Accepter lance"
+  ],
+  [
+   "l'émission ne se rejoue",
+   "les missions ne se rejouent"
+  ],
+  [
+   "Buckmeat",
+   "BuckMe"
+  ],
+  [
+   "Buckmeat,",
+   "BuckMe."
+  ],
+  [
+   "professionnels",
+   "Professionnel"
+  ],
+  [
+   "Randi",
+   "Randy"
+  ],
+  [
+   "Pegasi Residence",
+   "Pegassi Residences"
+  ],
+  [
+   "taureuse",
+   "Toros"
+  ],
+  [
+   "de vent",
+   "devant"
+  ],
+  [
+   "Un, L'argent",
+   "Un, l'argent"
+  ],
+  [
+   "Deux, Le couple",
+   "Deux, le couple"
+  ],
+  [
+   "chapitre 5 de GTA 6 ne dis",
+   "Au chapitre 5 de GTA 6, ne dis"
+  ],
+  [
+   "Acceptez Lance",
+   "Accepter lance"
+  ],
+  [
+   "1-L'argent",
+   "Un, l'argent."
+  ],
+  [
+   "2-Le couple",
+   "Deux, le couple."
+  ],
+  [
+   "3-Randy",
+   "Trois, Randy."
+  ],
+  [
+   "Buckme.",
+   "BuckMe."
+  ],
+  [
+   "Vise Deux, millions",
+   "Vise 2 millions"
+  ],
+  [
+   "Professionnel Abonne-toi,",
+   "Professionnel. Abonne-toi :"
+  ],
+  [
+   "Trois, Randy Quand",
+   "Trois, Randy. Quand"
+  ],
+  [
+   "au Pegasi-Résidence,",
+   "aux Pegassi Residences,"
+  ],
+  [
+   "d'Abe Tu peux",
+   "d'Abe : tu peux"
+  ],
+  [
+   "famille. C'est",
+   "famille : c'est"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "remotion/public/neon/ext_ch5/05-lu-06-abe-balcony_c.jpg"
+  }
+ ],
+ "voice_text": "Au chapitre cinq de GTA six, ne dis surtout pas oui dans le bureau d'Abe avant d'avoir fait ça. Accepter lance la fin du jeu, et les missions ne se rejouent pas. Fais d'abord une sauvegarde manuelle. Un, l'argent. Paie les cent cinquante mille dollars d'Abe sur BuckMe. Puis dépose ton argent dans l'épargne de la famille : c'est elle qui compte pour la fin. Vise deux millions de dollars. Deux, le couple. La relation de Jason et Lucia doit être au niveau maximum, et leurs deux profils criminels sur Professionnel. Abonne-toi : le guide de chaque chapitre est sur la chaîne. Trois, Randy. Quand Jason et Lucia emménagent aux Pegassi Residences, la Toros garée devant n'est plus volable. Livre-la à Randy avant, sinon il faudra en trouver une autre. Et après le générique, le jeu te ramène juste avant le bureau d'Abe : tu peux finir tout le reste.",
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "Chapitre 5 : STOP !",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch5/05-lu-06-abe-balcony_c.jpg",
+    "focus": "60% 40%"
+   }
+  },
+  {
+   "anchor": "accepter",
+   "title": "Point de non-retour",
+   "card": {
+    "type": "stat",
+    "icon": "⚠️",
+    "label": "Ça lance la fin du jeu",
+    "sub": "Missions non rejouables"
+   }
+  },
+  {
+   "anchor": "fais d'abord",
+   "title": "Sauvegarde !",
+   "card": {
+    "type": "stat",
+    "icon": "💾",
+    "label": "Sauvegarde manuelle",
+    "sub": "Sur un nouvel emplacement"
+   }
+  },
+  {
+   "anchor": "l'argent",
+   "chapter": 1,
+   "flash": true,
+   "title": "L'argent",
+   "card": {
+    "type": "badge",
+    "n": 1
+   }
+  },
+  {
+   "anchor": "paie les",
+   "title": "Les frais d'Abe",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch5/02-lu-03-receptionist_c.jpg",
+    "focus": "45% 50%"
+   }
+  },
+  {
+   "anchor": "puis dépose",
+   "title": "L'épargne familiale",
+   "card": {
+    "type": "stat",
+    "icon": "🏦",
+    "label": "Épargne familiale",
+    "sub": "(Family Savings) · compte pour la fin"
+   }
+  },
+  {
+   "anchor": "vise",
+   "title": "Objectif",
+   "card": {
+    "type": "checklist",
+    "title": "AVANT DE DIRE OUI",
+    "items": [
+     {
+      "label": "150 000 $ payés à Abe (BuckMe)",
+      "state": "done"
+     },
+     {
+      "label": "Épargne : 2 000 000 $",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "le couple",
+   "chapter": 2,
+   "flash": true,
+   "title": "Le couple",
+   "card": {
+    "type": "badge",
+    "n": 2
+   }
+  },
+  {
+   "anchor": "la relation",
+   "title": "Pour la bonne fin",
+   "card": {
+    "type": "checklist",
+    "title": "POUR LA BONNE FIN",
+    "items": [
+     {
+      "label": "Relation au max",
+      "sub": "(Hot Together)",
+      "state": "done"
+     },
+     {
+      "label": "Jason : Professionnel",
+      "state": "done"
+     },
+     {
+      "label": "Lucia : Professionnel",
+      "state": "done"
+     }
+    ]
+   }
+  },
+  {
+   "anchor": "abonne-toi",
+   "subscribe": true,
+   "title": "Abonne-toi !",
+   "card": {
+    "type": "stat",
+    "icon": "🔔",
+    "label": "Abonne-toi",
+    "sub": "Un guide pour chaque chapitre"
+   }
+  },
+  {
+   "anchor": "trois, randy",
+   "chapter": 3,
+   "flash": true,
+   "title": "Randy",
+   "card": {
+    "type": "badge",
+    "n": 3
+   }
+  },
+  {
+   "anchor": "quand jason",
+   "title": "La Toros de Randy",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_b3/toros.jpg",
+    "focus": "50% 45%"
+   }
+  },
+  {
+   "anchor": "livre-la",
+   "title": "Livre-la avant",
+   "card": {
+    "type": "stat",
+    "icon": "🚗",
+    "label": "Livre la Toros avant",
+    "sub": "Après l'emménagement : plus volable"
+   }
+  },
+  {
+   "anchor": "et après",
+   "chapter": 0,
+   "title": "Après le générique",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_ch5/08-lu-10-leaving-autosave_c.jpg",
+    "focus": "50% 50%"
+   }
+  }
+ ],
+ "thumb": {
+  "style": "gps",
+  "image": "neon/ext_ch5/05-lu-06-abe-balcony_c.jpg",
+  "focus": "60% 40%",
+  "kicker": "GTA 6 · CHAPITRE 5",
+  "pin": {
+   "x": 620,
+   "y": 430,
+   "label": "Abe"
+  },
+  "lines": [
+   {
+    "text": "Ne dis pas oui",
+    "size": 120
+   },
+   {
+    "text": "à Abe",
+    "color": "primary",
+    "size": 160
+   },
+   {
+    "text": "avant ça",
+    "size": 130
+   }
+  ]
+ }
+}
