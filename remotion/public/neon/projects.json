@@ -9206,7 +9206,7 @@
      },
      "chapter": 0,
      "start": 5.86,
-     "end": 9.2
+     "end": 9.18
     },
     {
      "title": "La porte bleue",
@@ -9223,8 +9223,8 @@
       ]
      },
      "chapter": 0,
-     "start": 9.2,
-     "end": 12.5
+     "start": 9.18,
+     "end": 12.48
     },
     {
      "title": "Par l'arrière",
@@ -9242,8 +9242,8 @@
       ]
      },
      "chapter": 0,
-     "start": 12.5,
-     "end": 16.34
+     "start": 12.48,
+     "end": 16.28
     },
     {
      "title": "Le kit sur le toit",
@@ -9262,8 +9262,8 @@
       "tilt": 30
      },
      "chapter": 0,
-     "start": 16.34,
-     "end": 21.72
+     "start": 16.28,
+     "end": 21.64
     },
     {
      "title": "La boîte à outils",
@@ -9279,25 +9279,24 @@
       "fx": "ping"
      },
      "chapter": 0,
-     "start": 21.72,
-     "end": 25.2
+     "start": 21.64,
+     "end": 24.98
     },
     {
      "subscribe": true,
-     "title": "Abonne-toi !",
      "card": {
       "type": "stat",
       "icon": "🔔",
       "label": "Abonne-toi",
-      "sub": "Les prochains secrets de la carte"
+      "sub": "Demain : sa 2e planque"
      },
      "map": {
       "at": "res",
       "zoom": 0.9
      },
      "chapter": 0,
-     "start": 25.2,
-     "end": 28.2
+     "start": 24.98,
+     "end": 28.64
     },
     {
      "title": "Direction le ponton",
@@ -9316,8 +9315,8 @@
       ]
      },
      "chapter": 0,
-     "start": 28.2,
-     "end": 32.38
+     "start": 28.64,
+     "end": 33.06
     },
     {
      "title": "Son bateau",
@@ -9334,8 +9333,8 @@
       ]
      },
      "chapter": 0,
-     "start": 32.38,
-     "end": 34.1
+     "start": 33.06,
+     "end": 34.76
     },
     {
      "title": "Pars avec !",
@@ -9352,8 +9351,8 @@
       "mood": "dusk"
      },
      "chapter": 0,
-     "start": 34.1,
-     "end": 36.72
+     "start": 34.76,
+     "end": 37.42
     },
     {
      "title": "Jamais confirmé",
@@ -9370,8 +9369,8 @@
       "zoom": 0.8
      },
      "chapter": 0,
-     "start": 36.72,
-     "end": 43.78
+     "start": 37.42,
+     "end": 44.42
     },
     {
      "title": "Tu l'avais trouvé ?",
@@ -9389,15 +9388,15 @@
       "zoom": 0.7
      },
      "chapter": 0,
-     "start": 43.78,
-     "end": 47.485
+     "start": 44.42,
+     "end": 48.115
     }
    ],
    "backgrounds": [
     {
      "src": "neon/dexter/bg0.mp4",
      "from": 0.0,
-     "to": 47.485
+     "to": 48.115
     }
    ],
    "voice": "neon/dexter/voice.wav",
@@ -9405,7 +9404,7 @@
    "sfx": true,
    "transition": "air",
    "layout": "map",
-   "durationInSeconds": 47.485,
+   "durationInSeconds": 48.115,
    "thumb": {
     "style": "gps",
     "image": "neon/ext_dex/how-to-find-dexters-apartment-in-gta-6-4_c.jpg",

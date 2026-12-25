@@ -44,6 +44,46 @@
   [
    "son kit, des",
    "son kit : des"
+  ],
+  [
+   "Akilento.",
+   "à Key Lento."
+  ],
+  [
+   "à Quilento.",
+   "à Key Lento."
+  ],
+  [
+   "Quilento.",
+   "Key Lento."
+  ],
+  [
+   "à Kilento.",
+   "à Key Lento."
+  ],
+  [
+   "Kilento",
+   "Key Lento"
+  ],
+  [
+   "à Kylento.",
+   "à Key Lento."
+  ],
+  [
+   "Kylento.",
+   "Key Lento."
+  ],
+  [
+   "Kylento",
+   "Key Lento"
+  ],
+  [
+   "Abonne-toi !",
+   "Abonne-toi."
+  ],
+  [
+   "Abonne-toi :",
+   "Abonne-toi."
   ]
  ],
  "backgrounds": [
@@ -51,7 +91,7 @@
    "image": "remotion/public/neon/ext_dex/how-to-find-dexters-apartment-in-gta-6-1_c.jpg"
   }
  ],
- "voice_text": "Dans GTA six, l'appartement de Dexter est caché à Vice City, et tu peux même voler son bateau. Direction Trinity Apartments, sur Washington Island. Au deuxième étage, une porte bleue, fermée à clé. Fais le tour du bâtiment : à l'arrière, une échelle monte sur le toit. Là-haut, quelqu'un a laissé son kit : des gants, un couteau, une seringue et une boîte à outils. Ouvre la boîte : il reste de l'argent, et il est pour toi. Abonne-toi pour les prochains secrets de la carte. Maintenant, redescends et va au ponton à l'ouest, derrière la résidence. Son bateau est amarré là. Monte, démarre-le, et pars avec. Rockstar n'a jamais confirmé que c'est Dexter. Mais un appartement à Vice City, un kit sur le toit et un bateau au ponton, tout y est. Et toi, tu l'avais trouvé ? Dis-le en commentaire.",
+ "voice_text": "Dans GTA six, l'appartement de Dexter est caché à Vice City, et tu peux même voler son bateau. Direction Trinity Apartments, sur Washington Island. Au deuxième étage, une porte bleue, fermée à clé. Fais le tour du bâtiment : à l'arrière, une échelle monte sur le toit. Là-haut, quelqu'un a laissé son kit : des gants, un couteau, une seringue et une boîte à outils. Ouvre la boîte : il reste de l'argent, et il est pour toi. Abonne-toi : demain, je te montre sa deuxième planque, à Key Lento. Maintenant, redescends et va au ponton à l'ouest, derrière la résidence. Son bateau est amarré là. Monte, démarre-le, et pars avec. Rockstar n'a jamais confirmé que c'est Dexter. Mais un appartement à Vice City, un kit sur le toit et un bateau au ponton, tout y est. Et toi, tu l'avais trouvé ? Dis-le en commentaire.",
  "map": {
   "w": 3200,
   "h": 3800,
@@ -474,12 +514,11 @@
   {
    "anchor": "abonne-toi",
    "subscribe": true,
-   "title": "Abonne-toi !",
    "card": {
     "type": "stat",
     "icon": "🔔",
     "label": "Abonne-toi",
-    "sub": "Les prochains secrets de la carte"
+    "sub": "Demain : sa 2e planque"
    },
    "map": {
     "at": "res",
