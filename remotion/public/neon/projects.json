@@ -9753,5 +9753,751 @@
    "music": "neon/dexter/music/mystere_01.mp3",
    "musicVolume": 0.09
   }
+ },
+ {
+  "id": "neon-keylento",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "La 2e planque de Dexter",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_kl/table.jpg",
+      "focus": "45% 50%"
+     },
+     "map": {
+      "at": [
+       1700,
+       2050
+      ],
+      "zoom": 0.8
+     },
+     "start": 0.0,
+     "end": 4.82
+    },
+    {
+     "title": "Sud de Key Lento",
+     "card": {
+      "type": "stat",
+      "icon": "📍",
+      "label": "Surfside Drive",
+      "sub": "Sud de Key Lento, côté océan"
+     },
+     "map": {
+      "at": "surf",
+      "zoom": 1.0,
+      "go": true,
+      "show": [
+       "kl",
+       "surf"
+      ]
+     },
+     "chapter": 0,
+     "start": 4.82,
+     "end": 8.56
+    },
+    {
+     "title": "Maisons sur pilotis",
+     "card": {
+      "type": "stat",
+      "icon": "🏠",
+      "label": "Maisons sur pilotis",
+      "sub": "Le long de la plage"
+     },
+     "map": {
+      "at": "row",
+      "zoom": 1.3,
+      "go": true
+     },
+     "chapter": 0,
+     "start": 8.56,
+     "end": 10.56
+    },
+    {
+     "title": "Le ballon de plage",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_kl/door_clean.jpg",
+      "focus": "55% 60%"
+     },
+     "map": {
+      "at": "house",
+      "zoom": 1.7,
+      "go": true,
+      "show": [
+       "house"
+      ]
+     },
+     "chapter": 0,
+     "start": 10.56,
+     "end": 13.66
+    },
+    {
+     "title": "Force la porte",
+     "card": {
+      "type": "stat",
+      "icon": "🔓",
+      "label": "Force la porte",
+      "sub": "La porte du garage"
+     },
+     "map": {
+      "at": "garage",
+      "zoom": 2.0,
+      "show": [
+       "garage"
+      ],
+      "fx": "ping"
+     },
+     "chapter": 0,
+     "start": 13.66,
+     "end": 15.7
+    },
+    {
+     "title": "La pièce secrète",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_kl/table.jpg",
+      "focus": "40% 45%"
+     },
+     "map": {
+      "at": "garage",
+      "zoom": 2.2,
+      "tilt": 30,
+      "mood": "night"
+     },
+     "chapter": 0,
+     "start": 15.7,
+     "end": 20.46
+    },
+    {
+     "title": "Comme dans la série",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_kl/bench.jpg",
+      "focus": "50% 40%"
+     },
+     "map": {
+      "at": "garage",
+      "zoom": 1.9
+     },
+     "chapter": 0,
+     "start": 20.46,
+     "end": 21.94
+    },
+    {
+     "subscribe": true,
+     "card": {
+      "type": "stat",
+      "icon": "🔔",
+      "label": "Abonne-toi",
+      "sub": "Un secret de GTA 6 par jour"
+     },
+     "map": {
+      "at": "garage",
+      "zoom": 1.3
+     },
+     "chapter": 0,
+     "start": 21.94,
+     "end": 25.5
+    },
+    {
+     "title": "Attention en sortant",
+     "card": {
+      "type": "stat",
+      "icon": "⚠️",
+      "label": "Le proprio est armé",
+      "sub": "Il vit juste au-dessus"
+     },
+     "map": {
+      "at": "owner",
+      "zoom": 1.8,
+      "show": [
+       "owner"
+      ],
+      "mood": "dusk"
+     },
+     "chapter": 0,
+     "start": 25.5,
+     "end": 31.06
+    },
+    {
+     "title": "Jamais nommé",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_dex/how-to-find-dexters-apartment-in-gta-6-4_c.jpg",
+      "focus": "50% 50%"
+     },
+     "map": {
+      "at": [
+       1700,
+       2100
+      ],
+      "zoom": 0.9
+     },
+     "chapter": 0,
+     "start": 31.06,
+     "end": 37.08
+    },
+    {
+     "title": "Tu y étais allé ?",
+     "card": {
+      "type": "stat",
+      "icon": "💬",
+      "label": "Dis-le en commentaire",
+      "sub": "Tu y étais allé ?"
+     },
+     "map": {
+      "at": [
+       1600,
+       2000
+      ],
+      "zoom": 0.75
+     },
+     "chapter": 0,
+     "start": 37.08,
+     "end": 40.189
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/keylento/bg0.mp4",
+     "from": 0.0,
+     "to": 40.189
+    }
+   ],
+   "voice": "neon/keylento/voice.wav",
+   "captions": "neon/keylento/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "map",
+   "durationInSeconds": 40.189,
+   "thumb": {
+    "style": "mission",
+    "image": "neon/ext_kl/table.jpg",
+    "focus": "70% 35%",
+    "kicker": "GTA 6 · SECRET",
+    "stars": 4,
+    "objective": "Trouve la *pièce secrète*",
+    "lines": [
+     {
+      "text": "La 2e planque",
+      "size": 120
+     },
+     {
+      "text": "de Dexter",
+      "color": "primary",
+      "size": 150
+     }
+    ]
+   },
+   "map": {
+    "w": 3200,
+    "h": 3800,
+    "seed": 31,
+    "trees": 300,
+    "roads": [
+     {
+      "pts": [
+       [
+        0,
+        1850
+       ],
+       [
+        1200,
+        1800
+       ],
+       [
+        2200,
+        1760
+       ],
+       [
+        3200,
+        1700
+       ]
+      ],
+      "width": 34,
+      "main": true
+     },
+     {
+      "pts": [
+       [
+        300,
+        2220
+       ],
+       [
+        1600,
+        2215
+       ],
+       [
+        3000,
+        2200
+       ]
+      ],
+      "width": 22
+     },
+     {
+      "pts": [
+       [
+        1200,
+        1800
+       ],
+       [
+        1250,
+        2215
+       ]
+      ],
+      "width": 16
+     },
+     {
+      "pts": [
+       [
+        2300,
+        1760
+       ],
+       [
+        2350,
+        2205
+       ]
+      ],
+      "width": 16
+     },
+     {
+      "pts": [
+       [
+        600,
+        1830
+       ],
+       [
+        620,
+        2220
+       ]
+      ],
+      "width": 16
+     }
+    ],
+    "water": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       3200,
+       0
+      ],
+      [
+       3200,
+       1350
+      ],
+      [
+       2400,
+       1420
+      ],
+      [
+       1500,
+       1450
+      ],
+      [
+       700,
+       1480
+      ],
+      [
+       0,
+       1500
+      ]
+     ],
+     [
+      [
+       0,
+       2620
+      ],
+      [
+       800,
+       2600
+      ],
+      [
+       1600,
+       2590
+      ],
+      [
+       2400,
+       2570
+      ],
+      [
+       3200,
+       2540
+      ],
+      [
+       3200,
+       3800
+      ],
+      [
+       0,
+       3800
+      ]
+     ]
+    ],
+    "fields": [
+     {
+      "pts": [
+       [
+        0,
+        2440
+       ],
+       [
+        3200,
+        2400
+       ],
+       [
+        3200,
+        2560
+       ],
+       [
+        0,
+        2620
+       ]
+      ],
+      "color": "#f2dfa0"
+     }
+    ],
+    "buildings": [
+     {
+      "x": 500,
+      "y": 2294,
+      "w": 98,
+      "h": 91,
+      "roof": "#4fb3a0"
+     },
+     {
+      "x": 697,
+      "y": 2295,
+      "w": 119,
+      "h": 96,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 876,
+      "y": 2299,
+      "w": 120,
+      "h": 87,
+      "roof": "#4fb3a0"
+     },
+     {
+      "x": 1029,
+      "y": 2303,
+      "w": 95,
+      "h": 83,
+      "roof": "#7a6ad8"
+     },
+     {
+      "x": 1209,
+      "y": 2302,
+      "w": 97,
+      "h": 92,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 1365,
+      "y": 2293,
+      "w": 97,
+      "h": 80,
+      "roof": "#4fb3a0"
+     },
+     {
+      "x": 1528,
+      "y": 2288,
+      "w": 98,
+      "h": 85,
+      "roof": "#e0a83c"
+     },
+     {
+      "x": 1688,
+      "y": 2299,
+      "w": 115,
+      "h": 82,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 2066,
+      "y": 2289,
+      "w": 94,
+      "h": 84,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 2216,
+      "y": 2281,
+      "w": 114,
+      "h": 86,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 2376,
+      "y": 2284,
+      "w": 100,
+      "h": 86,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 2569,
+      "y": 2295,
+      "w": 96,
+      "h": 85,
+      "roof": "#4fb3a0"
+     },
+     {
+      "x": 2731,
+      "y": 2305,
+      "w": 120,
+      "h": 92,
+      "roof": "#7a6ad8"
+     },
+     {
+      "x": 2882,
+      "y": 2286,
+      "w": 103,
+      "h": 85,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 1855,
+      "y": 2285,
+      "w": 100,
+      "h": 90,
+      "roof": "#f2d24b"
+     },
+     {
+      "x": 666,
+      "y": 1839,
+      "w": 109,
+      "h": 118,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 2841,
+      "y": 1846,
+      "w": 94,
+      "h": 99,
+      "roof": "#e0a83c"
+     },
+     {
+      "x": 1653,
+      "y": 1992,
+      "w": 134,
+      "h": 100,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 2371,
+      "y": 1983,
+      "w": 135,
+      "h": 91,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 1449,
+      "y": 1523,
+      "w": 137,
+      "h": 102,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 474,
+      "y": 1928,
+      "w": 113,
+      "h": 104,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 2254,
+      "y": 1547,
+      "w": 135,
+      "h": 91,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 887,
+      "y": 1751,
+      "w": 119,
+      "h": 102,
+      "roof": "#e0a83c"
+     },
+     {
+      "x": 2549,
+      "y": 1756,
+      "w": 139,
+      "h": 109,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 2815,
+      "y": 1876,
+      "w": 108,
+      "h": 82,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 773,
+      "y": 1713,
+      "w": 111,
+      "h": 112,
+      "roof": "#e0a83c"
+     },
+     {
+      "x": 1007,
+      "y": 1848,
+      "w": 107,
+      "h": 114,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 1679,
+      "y": 1824,
+      "w": 109,
+      "h": 91,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 1009,
+      "y": 1816,
+      "w": 120,
+      "h": 90,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 731,
+      "y": 2046,
+      "w": 115,
+      "h": 82,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 2832,
+      "y": 1852,
+      "w": 106,
+      "h": 109,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 996,
+      "y": 1557,
+      "w": 130,
+      "h": 82,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 1768,
+      "y": 1712,
+      "w": 98,
+      "h": 116,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 2095,
+      "y": 1609,
+      "w": 100,
+      "h": 107,
+      "roof": "#e0a83c"
+     },
+     {
+      "x": 1011,
+      "y": 1560,
+      "w": 116,
+      "h": 98,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 2256,
+      "y": 1673,
+      "w": 123,
+      "h": 109,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 1701,
+      "y": 1990,
+      "w": 107,
+      "h": 98,
+      "roof": "#c95b8a"
+     }
+    ],
+    "pois": [
+     {
+      "id": "kl",
+      "x": 1000,
+      "y": 1650,
+      "icon": "🏝️",
+      "label": "Key Lento"
+     },
+     {
+      "id": "start",
+      "x": 700,
+      "y": 1830,
+      "kind": "dot"
+     },
+     {
+      "id": "surf",
+      "x": 1350,
+      "y": 2215,
+      "icon": "🛣️",
+      "label": "Surfside Drive"
+     },
+     {
+      "id": "row",
+      "x": 1600,
+      "y": 2300,
+      "kind": "dot"
+     },
+     {
+      "id": "house",
+      "x": 1905,
+      "y": 2395,
+      "icon": "🏐",
+      "label": "Le ballon de plage"
+     },
+     {
+      "id": "garage",
+      "x": 1905,
+      "y": 2250,
+      "icon": "🚪",
+      "bubble": "Force la porte"
+     },
+     {
+      "id": "owner",
+      "x": 2010,
+      "y": 2290,
+      "icon": "⚠️",
+      "bubble": "Proprio armé"
+     }
+    ]
+   },
+   "music": "neon/keylento/music/mystere_01.mp3",
+   "musicVolume": 0.09
+  }
  }
 ]
