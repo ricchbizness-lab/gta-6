@@ -1,0 +1,599 @@
+{
+ "lang": "fr",
+ "target_wpm": 190,
+ "max_pause": 0.45,
+ "tail": 1.0,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "map",
+ "music": "projects/_music/mystere_01.mp3",
+ "music_volume": 0.09,
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "Montez,",
+   "Monte,"
+  ],
+  [
+   "Montez",
+   "Monte"
+  ],
+  [
+   "redescend",
+   "redescends"
+  ],
+  [
+   "fermée à clé.",
+   "fermée à clé."
+  ],
+  [
+   "V-City,",
+   "Vice City,"
+  ],
+  [
+   "V-City",
+   "Vice City"
+  ],
+  [
+   "bâtiment, à",
+   "bâtiment : à"
+  ],
+  [
+   "son kit, des",
+   "son kit : des"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "remotion/public/neon/ext_dex/how-to-find-dexters-apartment-in-gta-6-1_c.jpg"
+  }
+ ],
+ "voice_text": "Dans GTA six, l'appartement de Dexter est caché à Vice City, et tu peux même voler son bateau. Direction Trinity Apartments, sur Washington Island. Au deuxième étage, une porte bleue, fermée à clé. Fais le tour du bâtiment : à l'arrière, une échelle monte sur le toit. Là-haut, quelqu'un a laissé son kit : des gants, un couteau, une seringue et une boîte à outils. Ouvre la boîte : il reste de l'argent, et il est pour toi. Abonne-toi pour les prochains secrets de la carte. Maintenant, redescends et va au ponton à l'ouest, derrière la résidence. Son bateau est amarré là. Monte, démarre-le, et pars avec. Rockstar n'a jamais confirmé que c'est Dexter. Mais un appartement à Vice City, un kit sur le toit et un bateau au ponton, tout y est. Et toi, tu l'avais trouvé ? Dis-le en commentaire.",
+ "map": {
+  "w": 3200,
+  "h": 3800,
+  "seed": 23,
+  "trees": 380,
+  "roads": [
+   {
+    "pts": [
+     [
+      2150,
+      0
+     ],
+     [
+      2150,
+      3800
+     ]
+    ],
+    "width": 34,
+    "main": true
+   },
+   {
+    "pts": [
+     [
+      1150,
+      1500
+     ],
+     [
+      3200,
+      1500
+     ]
+    ],
+    "width": 24
+   },
+   {
+    "pts": [
+     [
+      1150,
+      2300
+     ],
+     [
+      3200,
+      2300
+     ]
+    ],
+    "width": 24
+   },
+   {
+    "pts": [
+     [
+      2150,
+      1850
+     ],
+     [
+      1960,
+      1850
+     ]
+    ],
+    "width": 16
+   },
+   {
+    "pts": [
+     [
+      1440,
+      2100
+     ],
+     [
+      1150,
+      2100
+     ]
+    ],
+    "width": 14
+   }
+  ],
+  "water": [
+   [
+    [
+     0,
+     0
+    ],
+    [
+     1080,
+     0
+    ],
+    [
+     1120,
+     900
+    ],
+    [
+     1060,
+     1700
+    ],
+    [
+     1100,
+     2600
+    ],
+    [
+     1060,
+     3800
+    ],
+    [
+     0,
+     3800
+    ]
+   ],
+   [
+    [
+     2980,
+     0
+    ],
+    [
+     3200,
+     0
+    ],
+    [
+     3200,
+     3800
+    ],
+    [
+     2980,
+     3800
+    ],
+    [
+     3020,
+     1900
+    ]
+   ]
+  ],
+  "fields": [
+   {
+    "pts": [
+     [
+      2700,
+      0
+     ],
+     [
+      2990,
+      0
+     ],
+     [
+      3030,
+      1900
+     ],
+     [
+      2990,
+      3800
+     ],
+     [
+      2700,
+      3800
+     ]
+    ],
+    "color": "#f2dfa0"
+   }
+  ],
+  "buildings": [
+   {
+    "x": 1500,
+    "y": 1700,
+    "w": 420,
+    "h": 90,
+    "roof": "#e9b949"
+   },
+   {
+    "x": 1500,
+    "y": 1910,
+    "w": 420,
+    "h": 90,
+    "roof": "#e9b949"
+   },
+   {
+    "x": 1500,
+    "y": 1790,
+    "w": 90,
+    "h": 120,
+    "roof": "#e9b949"
+   },
+   {
+    "x": 2300,
+    "y": 1600,
+    "w": 140,
+    "h": 110,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 2300,
+    "y": 1800,
+    "w": 120,
+    "h": 140,
+    "roof": "#d9704f"
+   },
+   {
+    "x": 2480,
+    "y": 1620,
+    "w": 110,
+    "h": 130,
+    "roof": "#7a6ad8"
+   },
+   {
+    "x": 2300,
+    "y": 2000,
+    "w": 150,
+    "h": 100,
+    "roof": "#e0a83c"
+   },
+   {
+    "x": 2480,
+    "y": 1980,
+    "w": 120,
+    "h": 120,
+    "roof": "#c95b8a"
+   },
+   {
+    "x": 1300,
+    "y": 2450,
+    "w": 140,
+    "h": 100,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 1500,
+    "y": 2450,
+    "w": 120,
+    "h": 120,
+    "roof": "#d9704f"
+   },
+   {
+    "x": 1700,
+    "y": 2470,
+    "w": 150,
+    "h": 90,
+    "roof": "#e0a83c"
+   },
+   {
+    "x": 1350,
+    "y": 1250,
+    "w": 130,
+    "h": 110,
+    "roof": "#c95b8a"
+   },
+   {
+    "x": 1600,
+    "y": 1260,
+    "w": 150,
+    "h": 100,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 1850,
+    "y": 1240,
+    "w": 120,
+    "h": 120,
+    "roof": "#d9704f"
+   }
+  ],
+  "pois": [
+   {
+    "id": "res",
+    "x": 1720,
+    "y": 1600,
+    "icon": "🏢",
+    "label": "Trinity Apartments"
+   },
+   {
+    "id": "door",
+    "x": 1880,
+    "y": 1745,
+    "icon": "🚪",
+    "label": "Porte bleue",
+    "bubble": "Fermée à clé"
+   },
+   {
+    "id": "front",
+    "x": 2100,
+    "y": 1850,
+    "kind": "dot"
+   },
+   {
+    "id": "back",
+    "x": 1450,
+    "y": 1850,
+    "kind": "dot"
+   },
+   {
+    "id": "ladder",
+    "x": 1470,
+    "y": 1820,
+    "icon": "🪜",
+    "label": "Échelle"
+   },
+   {
+    "id": "kit",
+    "x": 1700,
+    "y": 1950,
+    "icon": "🧰",
+    "label": "Le kit",
+    "bubble": "$ pour toi"
+   },
+   {
+    "id": "dock",
+    "x": 1110,
+    "y": 2100,
+    "icon": "⚓",
+    "label": "Ponton ouest"
+   },
+   {
+    "id": "boat",
+    "x": 1010,
+    "y": 2160,
+    "icon": "🚤",
+    "bubble": "Son bateau"
+   },
+   {
+    "id": "sea",
+    "x": 550,
+    "y": 1700,
+    "kind": "dot"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "L'appart de Dexter",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_dex/how-to-find-dexters-apartment-in-gta-6-1_c.jpg",
+    "focus": "50% 55%"
+   },
+   "map": {
+    "at": "res",
+    "zoom": 0.8
+   }
+  },
+  {
+   "anchor": "direction",
+   "title": "Washington Island",
+   "card": {
+    "type": "stat",
+    "icon": "📍",
+    "label": "Trinity Apartments",
+    "sub": "Washington Island, Vice City"
+   },
+   "map": {
+    "at": "front",
+    "zoom": 1.0,
+    "go": true,
+    "show": [
+     "res"
+    ]
+   }
+  },
+  {
+   "anchor": "au deuxième",
+   "title": "La porte bleue",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_dex/how-to-find-dexters-apartment-in-gta-6-2_c.jpg",
+    "focus": "70% 40%"
+   },
+   "map": {
+    "at": "door",
+    "zoom": 1.5,
+    "show": [
+     "door"
+    ]
+   }
+  },
+  {
+   "anchor": "fais le tour",
+   "title": "Par l'arrière",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_dex/how-to-find-dexters-apartment-in-gta-6-3_c.jpg",
+    "focus": "40% 40%"
+   },
+   "map": {
+    "at": "back",
+    "zoom": 1.3,
+    "go": true,
+    "show": [
+     "ladder"
+    ]
+   }
+  },
+  {
+   "anchor": "là-haut",
+   "title": "Le kit sur le toit",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_dex/how-to-find-dexters-apartment-in-gta-6-4_c.jpg",
+    "focus": "50% 50%"
+   },
+   "map": {
+    "at": "kit",
+    "zoom": 1.7,
+    "go": true,
+    "show": [
+     "kit"
+    ],
+    "tilt": 30
+   }
+  },
+  {
+   "anchor": "ouvre la",
+   "title": "La boîte à outils",
+   "card": {
+    "type": "stat",
+    "icon": "💵",
+    "label": "L'argent est pour toi",
+    "sub": "Dans la boîte à outils"
+   },
+   "map": {
+    "at": "kit",
+    "zoom": 2.0,
+    "fx": "ping"
+   }
+  },
+  {
+   "anchor": "abonne-toi",
+   "subscribe": true,
+   "title": "Abonne-toi !",
+   "card": {
+    "type": "stat",
+    "icon": "🔔",
+    "label": "Abonne-toi",
+    "sub": "Les prochains secrets de la carte"
+   },
+   "map": {
+    "at": "res",
+    "zoom": 0.9
+   }
+  },
+  {
+   "anchor": "maintenant",
+   "title": "Direction le ponton",
+   "card": {
+    "type": "stat",
+    "icon": "⚓",
+    "label": "Ponton à l'ouest",
+    "sub": "Derrière la résidence"
+   },
+   "map": {
+    "at": "dock",
+    "zoom": 1.1,
+    "go": true,
+    "show": [
+     "dock"
+    ]
+   }
+  },
+  {
+   "anchor": "son bateau",
+   "title": "Son bateau",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_dex/how-to-find-dexters-apartment-in-gta-6-1_c.jpg",
+    "focus": "50% 50%"
+   },
+   "map": {
+    "at": "boat",
+    "zoom": 1.6,
+    "show": [
+     "boat"
+    ]
+   }
+  },
+  {
+   "anchor": "monte",
+   "title": "Pars avec !",
+   "card": {
+    "type": "stat",
+    "icon": "🚤",
+    "label": "Démarre-le et pars",
+    "sub": "Le bateau est à toi"
+   },
+   "map": {
+    "at": "sea",
+    "zoom": 0.9,
+    "go": true,
+    "mood": "dusk"
+   }
+  },
+  {
+   "anchor": "rockstar",
+   "title": "Jamais confirmé",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_dex/cabinet-zoom-843c0fb7e31ed8ae_c.jpg",
+    "focus": "40% 50%"
+   },
+   "map": {
+    "at": [
+     1600,
+     1900
+    ],
+    "zoom": 0.8
+   }
+  },
+  {
+   "anchor": "et toi",
+   "title": "Tu l'avais trouvé ?",
+   "card": {
+    "type": "stat",
+    "icon": "💬",
+    "label": "Dis-le en commentaire",
+    "sub": "Tu l'avais trouvé ?"
+   },
+   "map": {
+    "at": [
+     1500,
+     1900
+    ],
+    "zoom": 0.7
+   }
+  }
+ ],
+ "thumb": {
+  "style": "gps",
+  "image": "neon/ext_dex/how-to-find-dexters-apartment-in-gta-6-4_c.jpg",
+  "focus": "50% 50%",
+  "kicker": "GTA 6 · SECRET",
+  "pin": {
+   "x": 540,
+   "y": 520,
+   "label": "Le kit"
+  },
+  "lines": [
+   {
+    "text": "L'appart",
+    "size": 130
+   },
+   {
+    "text": "de Dexter",
+    "color": "primary",
+    "size": 150
+   },
+   {
+    "text": "est dans GTA 6",
+    "size": 100
+   }
+  ]
+ }
+}

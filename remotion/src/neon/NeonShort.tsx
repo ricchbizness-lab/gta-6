@@ -64,7 +64,7 @@ const NeonTitle: React.FC<{ brand: Brand; text: string; localFrame: number }> = 
 };
 
 // --- Sous-titres : 1 a 3 mots, le mot prononce s'allume -------------------------------
-const NeonCaptions: React.FC<{ src: string }> = ({ src }) => {
+const NeonCaptions: React.FC<{ src: string; bottom?: number }> = ({ src, bottom = 430 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const [caps, setCaps] = useState<Caption[] | null>(null);
@@ -83,7 +83,7 @@ const NeonCaptions: React.FC<{ src: string }> = ({ src }) => {
   const len = page.tokens.map((t) => t.text).join("").trim().length;
   const fs = len > 24 ? Math.max(44, Math.floor((68 * 24) / len)) : 68;
   return (
-    <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 430 }}>
+    <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: bottom }}>
       <div style={{ fontFamily: UI_FONT, fontWeight: 800, fontSize: fs, color: "#fff", whiteSpace: "pre", textShadow: "0 4px 14px rgba(0,0,0,0.8), 0 0 2px #000" }}>
         {page.tokens.map((t, i) => (
           <span key={i} style={{ opacity: t.fromMs <= ms ? 1 : 0.35 }}>{t.text}</span>
@@ -286,7 +286,8 @@ export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voi
         </Sequence>
       ))}
 
-      <NeonCaptions src={captions} />
+      {/* format carte : sous-titres plus bas (bas a ~1580 px, reste dans la zone sure de 320 px) */}
+      <NeonCaptions src={captions} bottom={layout === "map" ? 345 : 430} />
       <Audio src={staticFile(voice)} />
       {music && <Audio src={staticFile(music)} loop volume={(f) => musicVolume * interpolate(f, [F(durationInSeconds) - F(1.5), F(durationInSeconds)], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />}
     </AbsoluteFill>
