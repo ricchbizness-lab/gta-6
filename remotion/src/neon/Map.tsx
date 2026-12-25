@@ -9,8 +9,8 @@ import { UI_FONT } from "./fonts";
 
 const SCREEN_X = 540;
 const SCREEN_Y = 1180; // la cible de la camera est cadree sous la carte image (zone libre de l'ecran)
-const MOVE = 1.0; // duree d'un mouvement de camera (s)
-const WALK = 1.3; // duree d'un deplacement du joueur (s)
+export const MOVE = 1.0; // duree d'un mouvement de camera (s)
+export const WALK = 1.3; // duree d'un deplacement du joueur (s)
 
 const rng = (seed: number) => () => {
   seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
@@ -18,8 +18,8 @@ const rng = (seed: number) => () => {
   t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
   return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
 };
-const ease = Easing.inOut(Easing.cubic);
-const lerp = (a: number, b: number, p: number) => a + (b - a) * p;
+export const ease = Easing.inOut(Easing.cubic);
+export const lerp = (a: number, b: number, p: number) => a + (b - a) * p;
 const segDist = (p: Pt, a: Pt, b: Pt) => {
   const dx = b[0] - a[0], dy = b[1] - a[1];
   const l2 = dx * dx + dy * dy || 1;
@@ -34,12 +34,12 @@ const inPoly = (p: Pt, poly: Pt[]) => {
   }
   return c;
 };
-const d = (pts: Pt[], close = false) => pts.map((p, i) => `${i ? "L" : "M"}${p[0]},${p[1]}`).join(" ") + (close ? "Z" : "");
+export const d = (pts: Pt[], close = false) => pts.map((p, i) => `${i ? "L" : "M"}${p[0]},${p[1]}`).join(" ") + (close ? "Z" : "");
 
-type Shot = MapShot & { t: number; pos: Pt };
+export type Shot = MapShot & { t: number; pos: Pt };
 
 // Plans de camera : un par scene qui en declare un, dans l'ordre du temps
-const useShots = (world: MapWorld, scenes: Scene[]) =>
+export const useShots = (world: MapWorld, scenes: Scene[]) =>
   useMemo(() => {
     const byId = new Map(world.pois.map((p) => [p.id, [p.x, p.y] as Pt]));
     return scenes.filter((s) => s.map).map((s) => {
@@ -140,7 +140,7 @@ const Billboard: React.FC<{ x: number; y: number; tilt: number; zoom: number; ch
   </div>
 );
 
-const PoiMarker: React.FC<{ brand: Brand; poi: MapPoi; p: number; dim: boolean }> = ({ brand, poi, p, dim }) => {
+export const PoiMarker: React.FC<{ brand: Brand; poi: MapPoi; p: number; dim: boolean }> = ({ brand, poi, p, dim }) => {
   const s = (0.4 + 0.6 * p) * 1.35;
   return (
     <div style={{ display: "flex", flexDirection: "column", alignItems: "center", opacity: Math.min(1, p * 1.6) * (dim ? 0.8 : 1), transform: `scale(${s})`, transformOrigin: "50% 100%" }}>
@@ -157,7 +157,7 @@ const PoiMarker: React.FC<{ brand: Brand; poi: MapPoi; p: number; dim: boolean }
   );
 };
 
-const Player: React.FC<{ brand: Brand; frame: number }> = ({ brand, frame }) => {
+export const Player: React.FC<{ brand: Brand; frame: number }> = ({ brand, frame }) => {
   const ring = (frame % 30) / 30;
   return (
     <div style={{ position: "relative", width: 60, height: 60 }}>
@@ -168,7 +168,7 @@ const Player: React.FC<{ brand: Brand; frame: number }> = ({ brand, frame }) => 
   );
 };
 
-const Boom: React.FC<{ lf: number; fps: number }> = ({ lf, fps }) => {
+export const Boom: React.FC<{ lf: number; fps: number }> = ({ lf, fps }) => {
   const p = Math.min(1, lf / (0.7 * fps));
   return (
     <div style={{ position: "relative", width: 10, height: 10 }}>
@@ -181,12 +181,8 @@ const Boom: React.FC<{ lf: number; fps: number }> = ({ lf, fps }) => {
   );
 };
 
-export const MapLayer: React.FC<{ brand: Brand; world: MapWorld; scenes: Scene[] }> = ({ brand, world, scenes }) => {
-  const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
-  const t = frame / fps;
-  const shots = useShots(world, scenes);
-  if (!shots.length) return null;
+// Etat de la carte a l'instant t (partage par la version 2D et la version 3D)
+export const mapState = (shots: Shot[], t: number) => {
   let i = 0;
   for (let k = 0; k < shots.length; k++) if (shots[k].t <= t) i = k;
   const cur = shots[i], prev = shots[Math.max(0, i - 1)];
@@ -218,16 +214,27 @@ export const MapLayer: React.FC<{ brand: Brand; world: MapWorld; scenes: Scene[]
 
   // ambiance jour / crepuscule / nuit, en fondu
   const moodOp = (m: "dusk" | "night") => {
-    let o = 0;
-    shots.forEach((s, k) => {
+    let o = 0, carried: string = "day";
+    shots.forEach((s) => {
       if (s.t > t) return;
-      const target = (s.mood ?? (k ? shots[k - 1].mood : "day")) === m ? 1 : 0;
+      carried = s.mood ?? carried; // l'ambiance reste jusqu'au prochain changement
+      const target = carried === m ? 1 : 0;
       o = lerp(o, target, Math.min(1, (t - s.t) / 0.8));
     });
     return o;
   };
   const dusk = moodOp("dusk"), night = moodOp("night");
   const boomShot = shots.find((s) => s.fx === "boom" && t >= s.t && t < s.t + 0.8);
+  return { cx, cy, zoom, tilt, rot, p, visited, player: player as Pt | null, shownAt, dusk, night, boomShot };
+};
+
+export const MapLayer: React.FC<{ brand: Brand; world: MapWorld; scenes: Scene[] }> = ({ brand, world, scenes }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = frame / fps;
+  const shots = useShots(world, scenes);
+  if (!shots.length) return null;
+  const { cx, cy, zoom, tilt, rot, visited, player, shownAt, dusk, night, boomShot } = mapState(shots, t);
 
   return (
     <AbsoluteFill style={{ overflow: "hidden", background: "#5f9f5a" }}>
@@ -281,7 +288,7 @@ export const MapImageCard: React.FC<{ brand: Brand; src: string; focus?: string;
   return (
     <AbsoluteFill style={{ alignItems: "center", paddingTop: 410 }}>
       <div style={{ width: 920, height: 518, borderRadius: 30, overflow: "hidden", border: `6px solid ${brand.colors.primary}`, boxShadow: `0 0 26px ${brand.colors.primary}99, 0 24px 50px rgba(0,0,0,0.55)`,
-        transform: `translateY(${(1 - p) * 60 + bob}px) scale(${0.85 + 0.15 * p}) rotate(${(1 - p) * -3}deg)`, opacity: Math.min(1, p * 1.6), background: "#000" }}>
+        transform: `translate(${(1 - p) * 320}px, ${(1 - p) * 40 + bob}px) scale(${0.88 + 0.12 * p}) rotate(${(1 - p) * 4}deg)`, opacity: Math.min(1, p * 1.6), background: "#000" }}>
         <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: focus ?? "50% 50%", transform: `scale(${z}) translateX(${px}px)` }} />
       </div>
     </AbsoluteFill>

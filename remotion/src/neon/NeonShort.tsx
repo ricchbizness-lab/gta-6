@@ -9,6 +9,7 @@ import { CardView } from "./Cards";
 import { pop } from "./anim";
 import { TITLE_FONTS, UI_FONT } from "./fonts";
 import { MapImageCard, MapLabel, MapLayer } from "./Map";
+import { Map3DLayer } from "./Map3D";
 
 // --- Grille synthwave en perspective, defilement continu ---------------------------
 const SynthGrid: React.FC<{ color: string }> = ({ color }) => {
@@ -125,11 +126,13 @@ const MapSceneView: React.FC<{ brand: Brand; scene: Scene }> = ({ brand, scene }
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const total = (scene.end - scene.start) * fps;
-  const out = interpolate(frame, [total - 3, total], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const out = interpolate(frame, [total - 5, total], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const lf = scene.instant ? frame + 30 : frame;
   const c = scene.card;
+  // sortie en glissade vers la gauche (la carte suivante arrive par la droite)
+  const outX = interpolate(frame, [total - 5, total], [0, -420], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
-    <AbsoluteFill style={{ opacity: out }}>
+    <AbsoluteFill style={{ opacity: out, transform: `translateX(${outX}px)` }}>
       {scene.title && <MapLabel brand={brand} text={scene.title} lf={lf} />}
       {c && c.type === "image" && <MapImageCard brand={brand} src={c.src} focus={c.focus} lf={lf} frames={total} />}
       {c && c.type !== "image" && c.type !== "badge" && (
@@ -235,7 +238,7 @@ export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voi
         </Sequence>
       ))}
       {layout === "video" && <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(8,6,14,0.82) 0%, rgba(8,6,14,0.35) 22%, rgba(8,6,14,0) 34%, rgba(8,6,14,0) 66%, rgba(8,6,14,0.55) 100%)" }} />}
-      {layout === "map" && map && <MapLayer brand={brand} world={map} scenes={scenes} />}
+      {layout === "map" && map && (map.three ? <Map3DLayer brand={brand} world={map} scenes={scenes} /> : <MapLayer brand={brand} world={map} scenes={scenes} />)}
       {layout !== "card" && layout !== "video" && layout !== "map" && (() => {
         let last: { src: string; focus?: string } | null = null;
         return scenes.map((s, i) => {

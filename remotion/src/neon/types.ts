@@ -92,9 +92,10 @@ export type Thumb = {
 
 // --- Layout "map" : carte stylisee dessinee en SVG (calculee, pas generee par IA) ---------------
 export type Pt = [number, number];
-export type MapPoi = { id: string; x: number; y: number; icon?: string; label?: string; bubble?: string; kind?: "pin" | "tower" | "car" | "nest" | "chute" | "town" | "dot" };
+export type MapPoi = { id: string; x: number; y: number; icon?: string; label?: string; bubble?: string; kind?: "pin" | "tower" | "car" | "nest" | "chute" | "town" | "dot"; alt?: number }; // alt : altitude du repere en 3D (unites)
 export type MapWorld = {
   w: number; h: number; seed?: number;
+  three?: boolean; // rendu en vraie 3D (three.js) au lieu du SVG incline
   roads: { pts: Pt[]; width?: number; main?: boolean }[];
   water?: Pt[][];
   fields?: { pts: Pt[]; color?: string }[];
