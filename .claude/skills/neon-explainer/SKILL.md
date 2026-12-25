@@ -131,3 +131,14 @@ Les images de carte sont plafonnees a 520 px de haut pour ne pas toucher les sou
 - Whisper ecrit mal les marques ("Buckmy") : `caption_fixes`.
 - Pas de musique fournie par defaut : sans piste, le rendu reste propre (voix + SFX) mais moins "energique".
 - Rendre un projet a la fois (concurrency 2), verifier `df -h` avant un lot.
+
+## Format « carte 3D » (adopté le 2026-12-25)
+Format par défaut des prochains sujets avec un trajet sur la carte (secret, easter egg, collectible).
+- `script.json` : `"layout": "map"`, `"gl": "swangle"`, `"map": {"three": true, w, h, roads, water, fields,
+  fences, buildings, trees, pois}` ; chaque scène porte `"map": {at, zoom, go, show, fx, mood, tilt}`.
+  Exemple complet : `projects/oeufmap3d/script.json`. Code : `remotion/src/neon/Map3D.tsx` (3D) et `Map.tsx` (état partagé, 2D).
+- La carte est calculée en code (aucune image IA) et n'est PAS la vraie géographie de Leonida :
+  elle illustre un trajet, jamais de distances ou de positions précises affirmées.
+- Texte écrit comme une histoire (une seule découverte, cause → effet, question finale à commenter),
+  pas en liste « Un, deux, trois ». Captures du jeu dans le cadre flottant ; une étiquette par étape.
+- Rendu : ~4 min pour 45 s en CPU (swangle). Le light leak WebGL ne rend pas en swangle : ne pas l'utiliser.
