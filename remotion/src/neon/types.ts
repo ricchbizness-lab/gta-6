@@ -48,6 +48,7 @@ export type Scene = {
   card?: Card;
   flash?: boolean; // transition flash a l'entree (debut de chapitre)
   subscribe?: boolean; // affiche le bouton "Abonne-toi" au debut de cette scene (CTA du milieu)
+  map?: MapShot; // layout "map" : plan de camera sur la carte pour cette scene
   instant?: boolean; // accroche : titre et carte deja complets a la 1re image + leger zoom (pas d'ecran vide a 0:00)
 };
 
@@ -63,7 +64,8 @@ export type NeonProps = {
   musicVolume?: number;
   sfx: boolean;
   subscribeAt?: number; // fraction de la duree ou apparait le bouton "Abonne-toi" (sans voix), ex. 0.3
-  layout?: "card" | "full" | "wide" | "video"; // full = capture du jeu en plein ecran (zoom lent) + cartes en surimpression
+  map?: MapWorld; // decor de la carte (layout "map")
+  layout?: "card" | "full" | "wide" | "video" | "map"; // full = capture du jeu en plein ecran (zoom lent) + cartes en surimpression
   transition?: "air" | "synth" | "whoosh"; // son des transitions (defaut air ; whoosh = ancien bruit blanc)
   durationInSeconds: number;
   thumb?: Thumb;
@@ -86,4 +88,27 @@ export type Thumb = {
   stamp?: string; // postcard : texte du timbre
   notif?: { app: string; text: string; top?: number }; // gps : notification telephone en haut
   italic?: number[]; // index des lignes en italique (style editorial)
+};
+
+// --- Layout "map" : carte stylisee dessinee en SVG (calculee, pas generee par IA) ---------------
+export type Pt = [number, number];
+export type MapPoi = { id: string; x: number; y: number; icon?: string; label?: string; bubble?: string; kind?: "pin" | "tower" | "car" | "nest" | "chute" | "town" | "dot" };
+export type MapWorld = {
+  w: number; h: number; seed?: number;
+  roads: { pts: Pt[]; width?: number; main?: boolean }[];
+  water?: Pt[][];
+  fields?: { pts: Pt[]; color?: string }[];
+  fences?: Pt[][];
+  buildings?: { x: number; y: number; w: number; h: number; roof?: string }[];
+  trees?: number;
+  pois: MapPoi[];
+};
+export type MapShot = {
+  at: string | Pt; // id de poi ou coordonnees
+  zoom?: number; // 1 = 1 unite carte par pixel
+  go?: boolean; // le joueur se deplace jusqu'a ce point (trace pointillee)
+  show?: string[]; // pois qui apparaissent (pop)
+  fx?: "boom" | "ping";
+  mood?: "day" | "dusk" | "night";
+  tilt?: number; // inclinaison 3D en degres (defaut 22)
 };

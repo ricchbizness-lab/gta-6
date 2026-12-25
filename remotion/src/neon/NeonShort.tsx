@@ -8,6 +8,7 @@ import type { Brand, Gag, NeonProps, Scene } from "./types";
 import { CardView } from "./Cards";
 import { pop } from "./anim";
 import { TITLE_FONTS, UI_FONT } from "./fonts";
+import { MapImageCard, MapLabel, MapLayer } from "./Map";
 
 // --- Grille synthwave en perspective, defilement continu ---------------------------
 const SynthGrid: React.FC<{ color: string }> = ({ color }) => {
@@ -120,6 +121,26 @@ const GagStamp: React.FC<{ brand: Brand; gag: Gag; top: number }> = ({ brand, ga
 };
 
 // --- Scene : pastille + titre + carte --------------------------------------------------
+const MapSceneView: React.FC<{ brand: Brand; scene: Scene }> = ({ brand, scene }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const total = (scene.end - scene.start) * fps;
+  const out = interpolate(frame, [total - 3, total], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const lf = scene.instant ? frame + 30 : frame;
+  const c = scene.card;
+  return (
+    <AbsoluteFill style={{ opacity: out }}>
+      {scene.title && <MapLabel brand={brand} text={scene.title} lf={lf} />}
+      {c && c.type === "image" && <MapImageCard brand={brand} src={c.src} focus={c.focus} lf={lf} frames={total} />}
+      {c && c.type !== "image" && c.type !== "badge" && (
+        <AbsoluteFill style={{ alignItems: "center", justifyContent: "flex-start", paddingTop: 430 }}>
+          <CardView brand={brand} card={c} localFrame={lf} />
+        </AbsoluteFill>
+      )}
+    </AbsoluteFill>
+  );
+};
+
 const SceneView: React.FC<{ brand: Brand; scene: Scene; full?: boolean }> = ({ brand, scene, full }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -190,7 +211,7 @@ const FullImage: React.FC<{ src: string; focus?: string; frames: number; wide?: 
   );
 };
 
-export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voice, captions, music, musicVolume = 0.18, sfx, transition = "air", subscribeAt, durationInSeconds, layout = "card" }) => {
+export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voice, captions, music, musicVolume = 0.18, sfx, transition = "air", subscribeAt, durationInSeconds, layout = "card", map }) => {
   const { fps } = useVideoConfig();
   const frame = useCurrentFrame();
   const t = frame / fps;
@@ -214,7 +235,8 @@ export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voi
         </Sequence>
       ))}
       {layout === "video" && <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(8,6,14,0.82) 0%, rgba(8,6,14,0.35) 22%, rgba(8,6,14,0) 34%, rgba(8,6,14,0) 66%, rgba(8,6,14,0.55) 100%)" }} />}
-      {layout !== "card" && layout !== "video" && (() => {
+      {layout === "map" && map && <MapLayer brand={brand} world={map} scenes={scenes} />}
+      {layout !== "card" && layout !== "video" && layout !== "map" && (() => {
         let last: { src: string; focus?: string } | null = null;
         return scenes.map((s, i) => {
           if (s.card?.type === "image") last = { src: s.card.src, focus: s.card.focus };
@@ -236,7 +258,7 @@ export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voi
 
       {scenes.map((s, i) => (
         <Sequence key={i} from={F(s.start)} durationInFrames={Math.max(1, F(s.end - s.start))}>
-          {s.gag ? <Shake><SceneView brand={brand} scene={s} full={layout !== "card"} /></Shake> : <SceneView brand={brand} scene={s} full={layout !== "card"} />}
+          {layout === "map" ? <MapSceneView brand={brand} scene={s} /> : s.gag ? <Shake><SceneView brand={brand} scene={s} full={layout !== "card"} /></Shake> : <SceneView brand={brand} scene={s} full={layout !== "card"} />}
           {s.subscribe && <SubscribePill brand={brand} />}
           {sfx && s.card && !s.flash && !s.gag?.sfx && <Audio src={staticFile(s.card.type === "badge" ? "neon/sfx/impact.wav" : "neon/sfx/pop.wav")} volume={s.card.type === "badge" ? 0.9 : 0.45} />}
           {s.flash && (

@@ -310,6 +310,8 @@ def main(pid):
              "captions": f"neon/{pid}/captions.json", "sfx": script.get("sfx", True), "transition": script.get("transition", "air"), **({"subscribeAt": script["subscribe_at"]} if "subscribe_at" in script else {}), "layout": script.get("layout", "card"), "durationInSeconds": total}
     if script.get("thumb"):
         props["thumb"] = script["thumb"]
+    if script.get("map"):  # layout "map" : carte dessinee en code (aucune image generee)
+        props["map"] = script["map"]
     if script.get("music"):
         mdst = pub / "music" / Path(script["music"]).name
         mdst.parent.mkdir(exist_ok=True)

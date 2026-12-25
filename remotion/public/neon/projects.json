@@ -7919,5 +7919,617 @@
    "music": "neon/chapitre5/music/mystere_01.mp3",
    "musicVolume": 0.095
   }
+ },
+ {
+  "id": "neon-oeufmap",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Un vrai œuf de Pâques",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/eggnew.jpg",
+      "focus": "50% 50%"
+     },
+     "map": {
+      "at": "tower",
+      "zoom": 0.75,
+      "tilt": 26
+     },
+     "start": 0.0,
+     "end": 2.82
+    },
+    {
+     "title": "Et si tu le jettes ?",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/nest.jpg",
+      "focus": "50% 50%"
+     },
+     "map": {
+      "at": "tower",
+      "zoom": 1.1,
+      "show": [
+       "nest"
+      ]
+     },
+     "chapter": 0,
+     "start": 2.82,
+     "end": 5.553
+    },
+    {
+     "chapter": 1,
+     "flash": true,
+     "title": "La tour",
+     "card": {
+      "type": "badge",
+      "n": 1
+     },
+     "map": {
+      "at": "hamlet",
+      "zoom": 0.5,
+      "go": true,
+      "show": [
+       "hamlet"
+      ]
+     },
+     "start": 5.553,
+     "end": 6.68
+    },
+    {
+     "title": "Bluegrass, nord de Hamlet",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/tower.jpg",
+      "focus": "50% 50%"
+     },
+     "map": {
+      "at": "gate",
+      "zoom": 0.8,
+      "go": true
+     },
+     "chapter": 1,
+     "start": 6.68,
+     "end": 11.5
+    },
+    {
+     "title": "Grimpe à l'échelle",
+     "card": {
+      "type": "stat",
+      "icon": "🪜",
+      "label": "5 à 8 minutes",
+      "sub": "Saute la clôture, puis l'échelle"
+     },
+     "map": {
+      "at": "tower",
+      "zoom": 1.25,
+      "go": true
+     },
+     "chapter": 1,
+     "start": 11.5,
+     "end": 16.133
+    },
+    {
+     "chapter": 2,
+     "flash": true,
+     "title": "Le nid",
+     "card": {
+      "type": "badge",
+      "n": 2
+     },
+     "map": {
+      "at": "tower",
+      "zoom": 1.6,
+      "tilt": 34
+     },
+     "start": 16.133,
+     "end": 16.98
+    },
+    {
+     "title": "Des œufs colorés",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/egg2.jpg",
+      "focus": "50% 50%"
+     },
+     "map": {
+      "at": "nest",
+      "zoom": 1.9,
+      "tilt": 34
+     },
+     "chapter": 2,
+     "start": 16.98,
+     "end": 19.165
+    },
+    {
+     "title": "L'œuf rayé",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/egg3.jpg",
+      "focus": "50% 50%"
+     },
+     "map": {
+      "at": "nest",
+      "zoom": 2.2,
+      "tilt": 38
+     },
+     "chapter": 2,
+     "start": 19.165,
+     "end": 20.35
+    },
+    {
+     "title": "Enregistre la vidéo !",
+     "card": {
+      "type": "stat",
+      "icon": "📌",
+      "label": "Enregistre la vidéo",
+      "sub": "Partie 3 : pas de descente"
+     },
+     "map": {
+      "at": "tower",
+      "zoom": 1.2,
+      "mood": "dusk"
+     },
+     "chapter": 2,
+     "start": 20.35,
+     "end": 24.585
+    },
+    {
+     "chapter": 3,
+     "flash": true,
+     "title": "Le lancer",
+     "card": {
+      "type": "badge",
+      "n": 3
+     },
+     "map": {
+      "at": [
+       1720,
+       1420
+      ],
+      "zoom": 0.9,
+      "tilt": 24
+     },
+     "start": 24.585,
+     "end": 25.435
+    },
+    {
+     "title": "Par-dessus la rambarde",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/throw.jpg",
+      "focus": "50% 50%"
+     },
+     "map": {
+      "at": "car",
+      "zoom": 1.3,
+      "show": [
+       "car"
+      ],
+      "fx": "boom"
+     },
+     "chapter": 3,
+     "start": 25.435,
+     "end": 32.46
+    },
+    {
+     "title": "Base jump",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/parachute.jpg",
+      "focus": "50% 50%"
+     },
+     "map": {
+      "at": "chute",
+      "zoom": 0.85,
+      "go": true,
+      "show": [
+       "chute"
+      ]
+     },
+     "chapter": 3,
+     "start": 32.46,
+     "end": 37.84
+    },
+    {
+     "chapter": 0,
+     "title": "Tu sais tout !",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_b3/egg4.jpg",
+      "focus": "50% 50%"
+     },
+     "map": {
+      "at": [
+       1300,
+       1900
+      ],
+      "zoom": 0.55,
+      "mood": "dusk",
+      "tilt": 20
+     },
+     "start": 37.84,
+     "end": 42.936
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/oeufmap/bg0.mp4",
+     "from": 0.0,
+     "to": 42.936
+    }
+   ],
+   "voice": "neon/oeufmap/voice.wav",
+   "captions": "neon/oeufmap/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "map",
+   "durationInSeconds": 42.936,
+   "map": {
+    "w": 3200,
+    "h": 3800,
+    "seed": 11,
+    "trees": 650,
+    "roads": [
+     {
+      "pts": [
+       [
+        0,
+        3350
+       ],
+       [
+        1300,
+        3250
+       ],
+       [
+        1800,
+        2400
+       ],
+       [
+        1950,
+        1300
+       ],
+       [
+        2250,
+        0
+       ]
+      ],
+      "width": 34,
+      "main": true
+     },
+     {
+      "pts": [
+       [
+        1890,
+        1750
+       ],
+       [
+        1700,
+        1620
+       ],
+       [
+        1560,
+        1560
+       ]
+      ],
+      "width": 20
+     },
+     {
+      "pts": [
+       [
+        1300,
+        3250
+       ],
+       [
+        1250,
+        3800
+       ]
+      ],
+      "width": 22
+     },
+     {
+      "pts": [
+       [
+        1650,
+        2700
+       ],
+       [
+        2600,
+        2900
+       ],
+       [
+        3200,
+        2850
+       ]
+      ],
+      "width": 22
+     },
+     {
+      "pts": [
+       [
+        1900,
+        2050
+       ],
+       [
+        1200,
+        2050
+       ],
+       [
+        700,
+        1700
+       ]
+      ],
+      "width": 20
+     }
+    ],
+    "water": [
+     [
+      [
+       350,
+       700
+      ],
+      [
+       700,
+       560
+      ],
+      [
+       980,
+       700
+      ],
+      [
+       1000,
+       950
+      ],
+      [
+       760,
+       1120
+      ],
+      [
+       420,
+       1060
+      ],
+      [
+       300,
+       880
+      ]
+     ]
+    ],
+    "fields": [
+     {
+      "pts": [
+       [
+        2150,
+        1900
+       ],
+       [
+        2800,
+        1850
+       ],
+       [
+        2850,
+        2400
+       ],
+       [
+        2200,
+        2450
+       ]
+      ]
+     },
+     {
+      "pts": [
+       [
+        2200,
+        600
+       ],
+       [
+        2900,
+        560
+       ],
+       [
+        2950,
+        1200
+       ],
+       [
+        2250,
+        1250
+       ]
+      ],
+      "color": "#b9d96a"
+     },
+     {
+      "pts": [
+       [
+        300,
+        2300
+       ],
+       [
+        1000,
+        2250
+       ],
+       [
+        1050,
+        2800
+       ],
+       [
+        350,
+        2850
+       ]
+      ],
+      "color": "#e4c96f"
+     }
+    ],
+    "fences": [
+     [
+      [
+       1330,
+       1340
+      ],
+      [
+       1700,
+       1340
+      ],
+      [
+       1700,
+       1700
+      ],
+      [
+       1330,
+       1700
+      ]
+     ]
+    ],
+    "buildings": [
+     {
+      "x": 1250,
+      "y": 2950,
+      "w": 110,
+      "h": 80,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 1410,
+      "y": 2970,
+      "w": 90,
+      "h": 90,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 1570,
+      "y": 2940,
+      "w": 120,
+      "h": 70,
+      "roof": "#e0a83c"
+     },
+     {
+      "x": 1290,
+      "y": 3100,
+      "w": 90,
+      "h": 70,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 1450,
+      "y": 3120,
+      "w": 130,
+      "h": 80,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 1630,
+      "y": 3090,
+      "w": 80,
+      "h": 90,
+      "roof": "#7a6ad8"
+     },
+     {
+      "x": 1100,
+      "y": 3050,
+      "w": 100,
+      "h": 80,
+      "roof": "#e0a83c"
+     },
+     {
+      "x": 1330,
+      "y": 3250,
+      "w": 120,
+      "h": 70,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 1510,
+      "y": 3270,
+      "w": 90,
+      "h": 80,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 1600,
+      "y": 1610,
+      "w": 70,
+      "h": 60,
+      "roof": "#9aa0a6"
+     },
+     {
+      "x": 2400,
+      "y": 2000,
+      "w": 120,
+      "h": 80,
+      "roof": "#b5473a"
+     }
+    ],
+    "pois": [
+     {
+      "id": "hamlet",
+      "x": 1450,
+      "y": 3100,
+      "icon": "🏘️",
+      "label": "Hamlet"
+     },
+     {
+      "id": "gate",
+      "x": 1720,
+      "y": 1650,
+      "kind": "dot"
+     },
+     {
+      "id": "tower",
+      "x": 1500,
+      "y": 1500,
+      "kind": "tower",
+      "icon": "📡",
+      "label": "Tour radio"
+     },
+     {
+      "id": "nest",
+      "x": 1640,
+      "y": 1360,
+      "icon": "🥚",
+      "label": "Le nid",
+      "bubble": "L'œuf rayé"
+     },
+     {
+      "id": "car",
+      "x": 1945,
+      "y": 1330,
+      "icon": "🚗",
+      "bubble": "Splash !"
+     },
+     {
+      "id": "chute",
+      "x": 800,
+      "y": 1900,
+      "icon": "🪂",
+      "label": "Base jump"
+     }
+    ]
+   },
+   "music": "neon/oeufmap/music/synthwave_01.mp3",
+   "musicVolume": 0.08
+  }
  }
 ]
