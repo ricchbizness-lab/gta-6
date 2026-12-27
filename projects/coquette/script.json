@@ -1,0 +1,783 @@
+{
+ "lang": "fr",
+ "target_wpm": 190,
+ "max_pause": 0.45,
+ "tail": 1.0,
+ "whisper_model": "medium",
+ "transition": "air",
+ "layout": "map",
+ "music": "projects/_music/mystere_01.mp3",
+ "music_volume": 0.09,
+ "caption_fixes": [
+  [
+   "GTA six",
+   "GTA 6"
+  ],
+  [
+   "Spiderman",
+   "Spider-Man"
+  ],
+  [
+   "Kelento",
+   "Key Lento"
+  ],
+  [
+   "Kilento",
+   "Key Lento"
+  ],
+  [
+   "Quilento",
+   "Key Lento"
+  ],
+  [
+   "tu ne peux pas le rater, monte",
+   "tu ne peux pas le rater. Monte"
+  ],
+  [
+   "fais une capture, abonne-toi,",
+   "fais une capture. Abonne-toi,"
+  ],
+  [
+   "chaque jour, maintenant fais",
+   "chaque jour. Maintenant, fais"
+  ],
+  [
+   "l'arrière, une porte",
+   "l'arrière. Une porte"
+  ],
+  [
+   "tape le code, le garage",
+   "tape le code. Le garage"
+  ],
+  [
+   "coquette rouge",
+   "Coquette rouge"
+  ],
+  [
+   "d'araignée, elle est à toi,",
+   "d'araignée. Elle est à toi."
+  ],
+  [
+   "sur piloti ",
+   "sur pilotis "
+  ],
+  [
+   "Abonne-toi, Je",
+   "Abonne-toi, je"
+  ],
+  [
+   "de toile d'araignée",
+   "de toiles d'araignée"
+  ]
+ ],
+ "backgrounds": [
+  {
+   "image": "remotion/public/neon/ext_cq/hero.jpg"
+  }
+ ],
+ "voice_text": "Dans GTA six, une voiture façon Spider-Man dort dans un garage fermé à Key Lento, et le code est caché dans la maison. Va tout au nord-est de l'île, sur Dolphin Drive, juste sous le pont. Cherche la maison sur pilotis avec un dinosaure vert dans le jardin. Il porte un cône orange sur la tête : tu ne peux pas le rater. Monte et entre. Près de la cuisine, un cadre montre la voiture, avec une date dans le coin. Cette date, c'est le code du garage : je te l'affiche à l'écran, fais une capture. Abonne-toi : je te montre un nouveau secret de GTA six chaque jour. Maintenant, fais le tour par l'arrière. Une porte grise avec un clavier : tape le code. Le garage s'ouvre sur une Coquette rouge, couverte de toiles d'araignée. Elle est à toi. Tu l'as déjà dans ton garage ? Dis-le en commentaire.",
+ "map": {
+  "w": 3200,
+  "h": 3800,
+  "seed": 44,
+  "trees": 320,
+  "roads": [
+   {
+    "pts": [
+     [
+      300,
+      3500
+     ],
+     [
+      900,
+      2700
+     ],
+     [
+      1500,
+      2100
+     ],
+     [
+      2000,
+      1750
+     ],
+     [
+      2350,
+      1400
+     ],
+     [
+      2700,
+      900
+     ],
+     [
+      3200,
+      250
+     ]
+    ],
+    "width": 34,
+    "main": true
+   },
+   {
+    "pts": [
+     [
+      1350,
+      1700
+     ],
+     [
+      1800,
+      1620
+     ],
+     [
+      2160,
+      1590
+     ],
+     [
+      2400,
+      1520
+     ]
+    ],
+    "width": 22
+   },
+   {
+    "pts": [
+     [
+      800,
+      2300
+     ],
+     [
+      1500,
+      2400
+     ],
+     [
+      2300,
+      2300
+     ]
+    ],
+    "width": 18
+   },
+   {
+    "pts": [
+     [
+      1200,
+      2900
+     ],
+     [
+      1900,
+      2800
+     ]
+    ],
+    "width": 16
+   }
+  ],
+  "water": [
+   [
+    [
+     0,
+     0
+    ],
+    [
+     3200,
+     0
+    ],
+    [
+     3200,
+     1100
+    ],
+    [
+     2650,
+     1350
+    ],
+    [
+     2450,
+     1420
+    ],
+    [
+     2000,
+     1420
+    ],
+    [
+     1500,
+     1480
+    ],
+    [
+     900,
+     1520
+    ],
+    [
+     0,
+     1560
+    ]
+   ],
+   [
+    [
+     2900,
+     1500
+    ],
+    [
+     3200,
+     1400
+    ],
+    [
+     3200,
+     3800
+    ],
+    [
+     2500,
+     3800
+    ],
+    [
+     2700,
+     2600
+    ]
+   ]
+  ],
+  "fields": [
+   {
+    "pts": [
+     [
+      1300,
+      1500
+     ],
+     [
+      2450,
+      1420
+     ],
+     [
+      2480,
+      1470
+     ],
+     [
+      1320,
+      1560
+     ]
+    ],
+    "color": "#f2dfa0"
+   }
+  ],
+  "buildings": [
+   {
+    "x": 1500,
+    "y": 1564,
+    "w": 99,
+    "h": 81,
+    "roof": "#7a6ad8"
+   },
+   {
+    "x": 1610,
+    "y": 1529,
+    "w": 85,
+    "h": 70,
+    "roof": "#7a6ad8"
+   },
+   {
+    "x": 1720,
+    "y": 1516,
+    "w": 94,
+    "h": 89,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 1830,
+    "y": 1485,
+    "w": 97,
+    "h": 89,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 1940,
+    "y": 1462,
+    "w": 85,
+    "h": 84,
+    "roof": "#4fb3a0"
+   },
+   {
+    "x": 2050,
+    "y": 1430,
+    "w": 85,
+    "h": 77,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 2270,
+    "y": 1379,
+    "w": 96,
+    "h": 88,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 2380,
+    "y": 1362,
+    "w": 83,
+    "h": 79,
+    "roof": "#d9704f"
+   },
+   {
+    "x": 2160,
+    "y": 1500,
+    "w": 110,
+    "h": 95,
+    "roof": "#f2d24b"
+   },
+   {
+    "x": 1680,
+    "y": 2309,
+    "w": 136,
+    "h": 106,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 1882,
+    "y": 2396,
+    "w": 103,
+    "h": 105,
+    "roof": "#e0a83c"
+   },
+   {
+    "x": 999,
+    "y": 1938,
+    "w": 102,
+    "h": 80,
+    "roof": "#c95b8a"
+   },
+   {
+    "x": 412,
+    "y": 2625,
+    "w": 121,
+    "h": 88,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 784,
+    "y": 2719,
+    "w": 137,
+    "h": 87,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 548,
+    "y": 3035,
+    "w": 102,
+    "h": 92,
+    "roof": "#e0a83c"
+   },
+   {
+    "x": 316,
+    "y": 2021,
+    "w": 98,
+    "h": 114,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 1325,
+    "y": 2023,
+    "w": 126,
+    "h": 111,
+    "roof": "#d9704f"
+   },
+   {
+    "x": 1160,
+    "y": 1990,
+    "w": 115,
+    "h": 92,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 1735,
+    "y": 3037,
+    "w": 99,
+    "h": 91,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 410,
+    "y": 2402,
+    "w": 125,
+    "h": 118,
+    "roof": "#d9704f"
+   },
+   {
+    "x": 1826,
+    "y": 2399,
+    "w": 137,
+    "h": 116,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 548,
+    "y": 3294,
+    "w": 115,
+    "h": 95,
+    "roof": "#d9704f"
+   },
+   {
+    "x": 1551,
+    "y": 2884,
+    "w": 92,
+    "h": 103,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 2076,
+    "y": 2561,
+    "w": 97,
+    "h": 117,
+    "roof": "#e0a83c"
+   },
+   {
+    "x": 1224,
+    "y": 2280,
+    "w": 115,
+    "h": 92,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 1076,
+    "y": 3094,
+    "w": 111,
+    "h": 80,
+    "roof": "#c95b8a"
+   },
+   {
+    "x": 528,
+    "y": 2287,
+    "w": 104,
+    "h": 108,
+    "roof": "#e0a83c"
+   },
+   {
+    "x": 965,
+    "y": 2031,
+    "w": 109,
+    "h": 120,
+    "roof": "#e0a83c"
+   },
+   {
+    "x": 511,
+    "y": 2909,
+    "w": 140,
+    "h": 83,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 1081,
+    "y": 2997,
+    "w": 117,
+    "h": 111,
+    "roof": "#e0a83c"
+   },
+   {
+    "x": 1752,
+    "y": 2358,
+    "w": 126,
+    "h": 84,
+    "roof": "#c95b8a"
+   },
+   {
+    "x": 1626,
+    "y": 2322,
+    "w": 96,
+    "h": 105,
+    "roof": "#e0a83c"
+   },
+   {
+    "x": 2061,
+    "y": 2997,
+    "w": 113,
+    "h": 88,
+    "roof": "#e0a83c"
+   },
+   {
+    "x": 650,
+    "y": 3268,
+    "w": 106,
+    "h": 81,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 1958,
+    "y": 2203,
+    "w": 106,
+    "h": 90,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 1542,
+    "y": 2153,
+    "w": 90,
+    "h": 83,
+    "roof": "#5d8fd9"
+   },
+   {
+    "x": 1222,
+    "y": 2277,
+    "w": 140,
+    "h": 104,
+    "roof": "#e0a83c"
+   },
+   {
+    "x": 1552,
+    "y": 1880,
+    "w": 112,
+    "h": 98,
+    "roof": "#d9704f"
+   },
+   {
+    "x": 1284,
+    "y": 3000,
+    "w": 107,
+    "h": 88,
+    "roof": "#5d8fd9"
+   }
+  ],
+  "pois": [
+   {
+    "id": "kl",
+    "x": 1100,
+    "y": 2500,
+    "icon": "🏝️",
+    "label": "Key Lento"
+   },
+   {
+    "id": "bridge",
+    "x": 2600,
+    "y": 1050,
+    "icon": "🌉",
+    "label": "Le pont"
+   },
+   {
+    "id": "dolphin",
+    "x": 1800,
+    "y": 1620,
+    "icon": "🛣️",
+    "label": "Dolphin Drive"
+   },
+   {
+    "id": "house",
+    "x": 2160,
+    "y": 1650,
+    "icon": "🦖",
+    "label": "Le dinosaure vert"
+   },
+   {
+    "id": "kitchen",
+    "x": 2160,
+    "y": 1490,
+    "icon": "🖼️",
+    "bubble": "Le cadre"
+   },
+   {
+    "id": "door",
+    "x": 2340,
+    "y": 1470,
+    "icon": "🔢",
+    "bubble": "Le clavier"
+   },
+   {
+    "id": "car",
+    "x": 1980,
+    "y": 1470,
+    "icon": "🚗",
+    "label": "La Coquette"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": 0,
+   "chapter": 0,
+   "instant": true,
+   "title": "La voiture Spider-Man",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_cq/hero.jpg",
+    "focus": "35% 55%"
+   },
+   "map": {
+    "at": [
+     1950,
+     1750
+    ],
+    "zoom": 0.95
+   }
+  },
+  {
+   "anchor": "va tout",
+   "title": "Nord-est de Key Lento",
+   "card": {
+    "type": "stat",
+    "icon": "📍",
+    "label": "Dolphin Drive",
+    "sub": "Juste sous le pont"
+   },
+   "map": {
+    "at": "dolphin",
+    "zoom": 1.1,
+    "go": true,
+    "show": [
+     "kl",
+     "bridge",
+     "dolphin"
+    ]
+   }
+  },
+  {
+   "anchor": "cherche",
+   "title": "Le dinosaure vert",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_cq/dino.jpg",
+    "focus": "60% 55%"
+   },
+   "map": {
+    "at": "house",
+    "zoom": 1.6,
+    "go": true,
+    "show": [
+     "house"
+    ]
+   }
+  },
+  {
+   "anchor": "il porte",
+   "title": "Monte et entre",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_cq/stairs.jpg",
+    "focus": "40% 50%"
+   },
+   "map": {
+    "at": "house",
+    "zoom": 1.9
+   }
+  },
+  {
+   "anchor": "près de la cuisine",
+   "title": "Le cadre de la cuisine",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_cq/frame.jpg",
+    "focus": "50% 50%"
+   },
+   "map": {
+    "at": "kitchen",
+    "zoom": 2.2,
+    "show": [
+     "kitchen"
+    ],
+    "tilt": 30
+   }
+  },
+  {
+   "anchor": "cette date",
+   "title": "Le code du garage",
+   "card": {
+    "type": "stat",
+    "icon": "🔢",
+    "label": "Code : 092319",
+    "sub": "Fais une capture d'écran"
+   },
+   "map": {
+    "at": "kitchen",
+    "zoom": 2.0,
+    "fx": "ping"
+   }
+  },
+  {
+   "anchor": "abonne-toi",
+   "subscribe": true,
+   "card": {
+    "type": "stat",
+    "icon": "🔔",
+    "label": "Abonne-toi",
+    "sub": "Un secret de GTA 6 par jour"
+   },
+   "map": {
+    "at": "kitchen",
+    "zoom": 1.4
+   }
+  },
+  {
+   "anchor": "maintenant",
+   "title": "Par l'arrière",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_cq/keypad.jpg",
+    "focus": "70% 45%"
+   },
+   "map": {
+    "at": "door",
+    "zoom": 2.0,
+    "go": true,
+    "show": [
+     "door"
+    ]
+   }
+  },
+  {
+   "anchor": "le garage s'ouvre",
+   "title": "La Coquette rouge",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_cq/garage.jpg",
+    "focus": "75% 55%"
+   },
+   "map": {
+    "at": "car",
+    "zoom": 2.2,
+    "show": [
+     "car"
+    ],
+    "fx": "ping"
+   }
+  },
+  {
+   "anchor": "elle est à toi",
+   "title": "Elle est à toi",
+   "card": {
+    "type": "image",
+    "src": "neon/ext_cq/hero.jpg",
+    "focus": "30% 60%"
+   },
+   "map": {
+    "at": "car",
+    "zoom": 1.6,
+    "mood": "dusk"
+   }
+  },
+  {
+   "anchor": "tu l'as déjà",
+   "title": "Tu l'as déjà ?",
+   "card": {
+    "type": "stat",
+    "icon": "💬",
+    "label": "Dis-le en commentaire",
+    "sub": "Tu l'as dans ton garage ?"
+   },
+   "map": {
+    "at": [
+     2160,
+     1560
+    ],
+    "zoom": 1.5
+   }
+  }
+ ],
+ "thumb": {
+  "style": "mission",
+  "image": "neon/ext_cq/garage.jpg",
+  "focus": "75% 55%",
+  "kicker": "GTA 6 · SECRET",
+  "stars": 3,
+  "objective": "Trouve le *code du garage*",
+  "lines": [
+   {
+    "text": "La voiture",
+    "size": 120
+   },
+   {
+    "text": "Spider-Man",
+    "color": "primary",
+    "size": 150
+   }
+  ]
+ }
+}
