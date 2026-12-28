@@ -11267,5 +11267,965 @@
    "music": "neon/coquette/music/mystere_01.mp3",
    "musicVolume": 0.09
   }
+ },
+ {
+  "id": "neon-scoop",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Les voitures cachées",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_sc/emerus.jpg",
+      "focus": "50% 55%"
+     },
+     "map": {
+      "at": [
+       1600,
+       2000
+      ],
+      "zoom": 1.0
+     },
+     "start": 0.0,
+     "end": 3.76
+    },
+    {
+     "title": "17 conteneurs SCOOP",
+     "card": {
+      "type": "stat",
+      "icon": "📦",
+      "label": "17 conteneurs jaunes",
+      "sub": "Marqués SCOOP, partout dans Leonida"
+     },
+     "map": {
+      "at": [
+       1600,
+       2000
+      ],
+      "zoom": 1.0,
+      "show": [
+       "draper",
+       "capri",
+       "port"
+      ]
+     },
+     "chapter": 0,
+     "start": 3.76,
+     "end": 6.46
+    },
+    {
+     "title": "La disqueuse",
+     "card": {
+      "type": "stat",
+      "icon": "🔧",
+      "label": "La disqueuse",
+      "sub": "Récupérée au chapitre 3"
+     },
+     "map": {
+      "at": "mid",
+      "zoom": 0.9
+     },
+     "chapter": 0,
+     "start": 6.46,
+     "end": 9.76
+    },
+    {
+     "title": "Les docks de Draper Island",
+     "card": {
+      "type": "stat",
+      "icon": "🏗️",
+      "label": "Pousse le conteneur",
+      "sub": "Avec l'engin garé à côté"
+     },
+     "map": {
+      "at": "draper",
+      "zoom": 1.5,
+      "go": true,
+      "fx": "ping"
+     },
+     "chapter": 0,
+     "start": 9.76,
+     "end": 15.5
+    },
+    {
+     "title": "Cuban Hermes",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_sc/hermes.jpg",
+      "focus": "35% 50%"
+     },
+     "map": {
+      "at": "draper",
+      "zoom": 1.9
+     },
+     "chapter": 0,
+     "start": 15.5,
+     "end": 18.46
+    },
+    {
+     "title": "Comme dans Vice City",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_sc/hermes.jpg",
+      "focus": "30% 45%"
+     },
+     "map": {
+      "at": "draper",
+      "zoom": 1.7,
+      "mood": "dusk"
+     },
+     "chapter": 0,
+     "start": 18.46,
+     "end": 20.4
+    },
+    {
+     "subscribe": true,
+     "card": {
+      "type": "stat",
+      "icon": "🔔",
+      "label": "Abonne-toi",
+      "sub": "Un secret de GTA 6 par jour"
+     },
+     "map": {
+      "at": "mid",
+      "zoom": 0.9,
+      "mood": "day"
+     },
+     "chapter": 0,
+     "start": 20.4,
+     "end": 23.54
+    },
+    {
+     "title": "Un chantier de Capri",
+     "card": {
+      "type": "stat",
+      "icon": "🚧",
+      "label": "Dégage la porte",
+      "sub": "Avec un engin du chantier"
+     },
+     "map": {
+      "at": "capri",
+      "zoom": 1.5,
+      "go": true,
+      "fx": "ping"
+     },
+     "chapter": 0,
+     "start": 23.54,
+     "end": 30.64
+    },
+    {
+     "title": "Elegy",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_sc/elegy.jpg",
+      "focus": "40% 50%"
+     },
+     "map": {
+      "at": "capri",
+      "zoom": 1.9
+     },
+     "chapter": 0,
+     "start": 30.64,
+     "end": 33.8
+    },
+    {
+     "title": "Port Vice City",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_sc/emerus.jpg",
+      "focus": "50% 50%"
+     },
+     "map": {
+      "at": "port",
+      "zoom": 1.7,
+      "go": true,
+      "fx": "ping"
+     },
+     "chapter": 0,
+     "start": 33.8,
+     "end": 40.58
+    },
+    {
+     "title": "Laquelle tu prends ?",
+     "card": {
+      "type": "stat",
+      "icon": "💬",
+      "label": "Dis-le en commentaire",
+      "sub": "Hermes, Elegy ou Emerus ?"
+     },
+     "map": {
+      "at": [
+       1600,
+       2000
+      ],
+      "zoom": 1.0
+     },
+     "chapter": 0,
+     "start": 40.58,
+     "end": 43.979
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/scoop/bg0.mp4",
+     "from": 0.0,
+     "to": 43.979
+    }
+   ],
+   "voice": "neon/scoop/voice.wav",
+   "captions": "neon/scoop/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "map",
+   "durationInSeconds": 43.979,
+   "thumb": {
+    "style": "mission",
+    "image": "neon/ext_sc/hermes.jpg",
+    "focus": "30% 50%",
+    "kicker": "GTA 6 · SECRET",
+    "stars": 3,
+    "objective": "Ouvre les *conteneurs jaunes*",
+    "lines": [
+     {
+      "text": "Voitures cachées",
+      "size": 110
+     },
+     {
+      "text": "dans GTA 6",
+      "color": "primary",
+      "size": 140
+     }
+    ]
+   },
+   "map": {
+    "w": 3200,
+    "h": 3800,
+    "seed": 71,
+    "trees": 260,
+    "roads": [
+     {
+      "pts": [
+       [
+        300,
+        3500
+       ],
+       [
+        900,
+        2600
+       ],
+       [
+        1500,
+        1900
+       ],
+       [
+        2200,
+        1400
+       ],
+       [
+        2600,
+        1100
+       ]
+      ],
+      "width": 34,
+      "main": true
+     },
+     {
+      "pts": [
+       [
+        700,
+        1500
+       ],
+       [
+        1200,
+        1700
+       ],
+       [
+        1500,
+        1900
+       ]
+      ],
+      "width": 22
+     },
+     {
+      "pts": [
+       [
+        1500,
+        1900
+       ],
+       [
+        1900,
+        2500
+       ],
+       [
+        2100,
+        2900
+       ]
+      ],
+      "width": 22
+     }
+    ],
+    "water": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       3200,
+       0
+      ],
+      [
+       3200,
+       900
+      ],
+      [
+       2800,
+       1000
+      ],
+      [
+       2700,
+       1300
+      ],
+      [
+       3200,
+       1400
+      ],
+      [
+       3200,
+       3800
+      ],
+      [
+       2400,
+       3800
+      ],
+      [
+       2500,
+       3000
+      ],
+      [
+       2300,
+       2700
+      ],
+      [
+       2600,
+       2300
+      ],
+      [
+       2900,
+       1700
+      ],
+      [
+       2300,
+       1600
+      ],
+      [
+       1800,
+       1250
+      ],
+      [
+       1100,
+       1150
+      ],
+      [
+       500,
+       1250
+      ],
+      [
+       0,
+       1100
+      ]
+     ],
+     [
+      [
+       0,
+       1300
+      ],
+      [
+       480,
+       1350
+      ],
+      [
+       520,
+       1700
+      ],
+      [
+       0,
+       1800
+      ]
+     ]
+    ],
+    "fields": [
+     {
+      "pts": [
+       [
+        2350,
+        2650
+       ],
+       [
+        2600,
+        2300
+       ],
+       [
+        2700,
+        2400
+       ],
+       [
+        2480,
+        2750
+       ]
+      ],
+      "color": "#f2dfa0"
+     }
+    ],
+    "buildings": [
+     {
+      "x": 772,
+      "y": 1467,
+      "w": 102,
+      "h": 46,
+      "roof": "#2f9e8f"
+     },
+     {
+      "x": 603,
+      "y": 1525,
+      "w": 60,
+      "h": 41,
+      "roof": "#8a8f99"
+     },
+     {
+      "x": 670,
+      "y": 1659,
+      "w": 111,
+      "h": 44,
+      "roof": "#3b6fd9"
+     },
+     {
+      "x": 815,
+      "y": 1330,
+      "w": 102,
+      "h": 49,
+      "roof": "#3b6fd9"
+     },
+     {
+      "x": 755,
+      "y": 1518,
+      "w": 70,
+      "h": 40,
+      "roof": "#3b6fd9"
+     },
+     {
+      "x": 560,
+      "y": 1625,
+      "w": 112,
+      "h": 36,
+      "roof": "#d9483b"
+     },
+     {
+      "x": 792,
+      "y": 1502,
+      "w": 103,
+      "h": 42,
+      "roof": "#d9483b"
+     },
+     {
+      "x": 539,
+      "y": 1361,
+      "w": 112,
+      "h": 46,
+      "roof": "#3b6fd9"
+     },
+     {
+      "x": 576,
+      "y": 1546,
+      "w": 120,
+      "h": 44,
+      "roof": "#d9483b"
+     },
+     {
+      "x": 868,
+      "y": 1546,
+      "w": 68,
+      "h": 47,
+      "roof": "#2f9e8f"
+     },
+     {
+      "x": 848,
+      "y": 1615,
+      "w": 70,
+      "h": 31,
+      "roof": "#3b6fd9"
+     },
+     {
+      "x": 789,
+      "y": 1372,
+      "w": 85,
+      "h": 49,
+      "roof": "#8a8f99"
+     },
+     {
+      "x": 835,
+      "y": 1570,
+      "w": 90,
+      "h": 49,
+      "roof": "#8a8f99"
+     },
+     {
+      "x": 807,
+      "y": 1345,
+      "w": 101,
+      "h": 32,
+      "roof": "#3b6fd9"
+     },
+     {
+      "x": 720,
+      "y": 1500,
+      "w": 110,
+      "h": 45,
+      "roof": "#ffd21f"
+     },
+     {
+      "x": 2609,
+      "y": 1103,
+      "w": 82,
+      "h": 41,
+      "roof": "#8a8f99"
+     },
+     {
+      "x": 2614,
+      "y": 1128,
+      "w": 67,
+      "h": 38,
+      "roof": "#3b6fd9"
+     },
+     {
+      "x": 2441,
+      "y": 1156,
+      "w": 83,
+      "h": 46,
+      "roof": "#3b6fd9"
+     },
+     {
+      "x": 2284,
+      "y": 1165,
+      "w": 112,
+      "h": 43,
+      "roof": "#d9483b"
+     },
+     {
+      "x": 2535,
+      "y": 983,
+      "w": 74,
+      "h": 43,
+      "roof": "#d9483b"
+     },
+     {
+      "x": 2468,
+      "y": 1074,
+      "w": 109,
+      "h": 49,
+      "roof": "#d9483b"
+     },
+     {
+      "x": 2551,
+      "y": 1082,
+      "w": 71,
+      "h": 32,
+      "roof": "#2f9e8f"
+     },
+     {
+      "x": 2288,
+      "y": 1191,
+      "w": 77,
+      "h": 45,
+      "roof": "#2f9e8f"
+     },
+     {
+      "x": 2578,
+      "y": 1296,
+      "w": 106,
+      "h": 31,
+      "roof": "#8a8f99"
+     },
+     {
+      "x": 2458,
+      "y": 1076,
+      "w": 81,
+      "h": 39,
+      "roof": "#8a8f99"
+     },
+     {
+      "x": 2513,
+      "y": 1326,
+      "w": 114,
+      "h": 45,
+      "roof": "#3b6fd9"
+     },
+     {
+      "x": 2355,
+      "y": 1207,
+      "w": 119,
+      "h": 47,
+      "roof": "#2f9e8f"
+     },
+     {
+      "x": 2363,
+      "y": 1066,
+      "w": 109,
+      "h": 37,
+      "roof": "#d9483b"
+     },
+     {
+      "x": 2407,
+      "y": 1144,
+      "w": 71,
+      "h": 37,
+      "roof": "#d9483b"
+     },
+     {
+      "x": 2526,
+      "y": 990,
+      "w": 75,
+      "h": 49,
+      "roof": "#d9483b"
+     },
+     {
+      "x": 2454,
+      "y": 1249,
+      "w": 92,
+      "h": 34,
+      "roof": "#d9483b"
+     },
+     {
+      "x": 2470,
+      "y": 1170,
+      "w": 110,
+      "h": 45,
+      "roof": "#ffd21f"
+     },
+     {
+      "x": 1865,
+      "y": 2642,
+      "w": 113,
+      "h": 38,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 1817,
+      "y": 2569,
+      "w": 92,
+      "h": 45,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 2021,
+      "y": 2481,
+      "w": 76,
+      "h": 44,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 1929,
+      "y": 2449,
+      "w": 99,
+      "h": 31,
+      "roof": "#e0a83c"
+     },
+     {
+      "x": 1868,
+      "y": 2563,
+      "w": 100,
+      "h": 44,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 2075,
+      "y": 2445,
+      "w": 93,
+      "h": 38,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 2049,
+      "y": 2301,
+      "w": 104,
+      "h": 30,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 1985,
+      "y": 2436,
+      "w": 86,
+      "h": 34,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 1802,
+      "y": 2522,
+      "w": 90,
+      "h": 31,
+      "roof": "#7a6ad8"
+     },
+     {
+      "x": 1991,
+      "y": 2619,
+      "w": 106,
+      "h": 38,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 1913,
+      "y": 2520,
+      "w": 97,
+      "h": 32,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 1801,
+      "y": 2597,
+      "w": 95,
+      "h": 41,
+      "roof": "#e0a83c"
+     },
+     {
+      "x": 1950,
+      "y": 2560,
+      "w": 110,
+      "h": 45,
+      "roof": "#ffd21f"
+     },
+     {
+      "x": 1653,
+      "y": 2053,
+      "w": 84,
+      "h": 48,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 1017,
+      "y": 2005,
+      "w": 105,
+      "h": 34,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 1816,
+      "y": 1338,
+      "w": 117,
+      "h": 32,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 1547,
+      "y": 1504,
+      "w": 110,
+      "h": 42,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 1727,
+      "y": 1661,
+      "w": 72,
+      "h": 39,
+      "roof": "#e0a83c"
+     },
+     {
+      "x": 1956,
+      "y": 2112,
+      "w": 104,
+      "h": 47,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 1637,
+      "y": 1925,
+      "w": 67,
+      "h": 36,
+      "roof": "#7a6ad8"
+     },
+     {
+      "x": 1613,
+      "y": 2017,
+      "w": 103,
+      "h": 42,
+      "roof": "#7a6ad8"
+     },
+     {
+      "x": 1251,
+      "y": 1373,
+      "w": 86,
+      "h": 41,
+      "roof": "#e0a83c"
+     },
+     {
+      "x": 1084,
+      "y": 2001,
+      "w": 81,
+      "h": 34,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 1738,
+      "y": 1619,
+      "w": 79,
+      "h": 35,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 1374,
+      "y": 1480,
+      "w": 61,
+      "h": 36,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 1637,
+      "y": 1754,
+      "w": 91,
+      "h": 35,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 1683,
+      "y": 1908,
+      "w": 81,
+      "h": 44,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 1905,
+      "y": 1635,
+      "w": 66,
+      "h": 37,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 1987,
+      "y": 1668,
+      "w": 83,
+      "h": 38,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 1704,
+      "y": 1742,
+      "w": 78,
+      "h": 37,
+      "roof": "#7a6ad8"
+     },
+     {
+      "x": 1940,
+      "y": 1450,
+      "w": 92,
+      "h": 40,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 1512,
+      "y": 1775,
+      "w": 84,
+      "h": 49,
+      "roof": "#7a6ad8"
+     },
+     {
+      "x": 1863,
+      "y": 2022,
+      "w": 75,
+      "h": 44,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 1804,
+      "y": 2175,
+      "w": 63,
+      "h": 37,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 1550,
+      "y": 2015,
+      "w": 108,
+      "h": 42,
+      "roof": "#7a6ad8"
+     },
+     {
+      "x": 1689,
+      "y": 1750,
+      "w": 102,
+      "h": 31,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 1567,
+      "y": 1884,
+      "w": 103,
+      "h": 39,
+      "roof": "#e0a83c"
+     },
+     {
+      "x": 1780,
+      "y": 2049,
+      "w": 61,
+      "h": 40,
+      "roof": "#c95b8a"
+     }
+    ],
+    "pois": [
+     {
+      "id": "draper",
+      "x": 720,
+      "y": 1440,
+      "icon": "🔥",
+      "label": "Draper Island"
+     },
+     {
+      "id": "capri",
+      "x": 1950,
+      "y": 2500,
+      "icon": "🏁",
+      "label": "Capri"
+     },
+     {
+      "id": "port",
+      "x": 2470,
+      "y": 1110,
+      "icon": "⚓",
+      "label": "Port Vice City"
+     },
+     {
+      "id": "mid",
+      "x": 1500,
+      "y": 1900,
+      "kind": "dot"
+     }
+    ]
+   },
+   "music": "neon/scoop/music/mystere_01.mp3",
+   "musicVolume": 0.09
+  }
  }
 ]
