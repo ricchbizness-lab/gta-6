@@ -261,7 +261,7 @@ export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voi
 
       {scenes.map((s, i) => (
         <Sequence key={i} from={F(s.start)} durationInFrames={Math.max(1, F(s.end - s.start))}>
-          {layout === "map" ? <MapSceneView brand={brand} scene={s} /> : s.gag ? <Shake><SceneView brand={brand} scene={s} full={layout !== "card"} /></Shake> : <SceneView brand={brand} scene={s} full={layout !== "card"} />}
+          {layout === "map" ? (s.gag ? <Shake><MapSceneView brand={brand} scene={s} /></Shake> : <MapSceneView brand={brand} scene={s} />) : s.gag ? <Shake><SceneView brand={brand} scene={s} full={layout !== "card"} /></Shake> : <SceneView brand={brand} scene={s} full={layout !== "card"} />}
           {s.subscribe && <SubscribePill brand={brand} />}
           {sfx && s.card && !s.flash && !s.gag?.sfx && <Audio src={staticFile(s.card.type === "badge" ? "neon/sfx/impact.wav" : "neon/sfx/pop.wav")} volume={s.card.type === "badge" ? 0.9 : 0.45} />}
           {s.flash && (

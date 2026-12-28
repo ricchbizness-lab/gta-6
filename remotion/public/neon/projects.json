@@ -12227,5 +12227,581 @@
    "music": "neon/scoop/music/mystere_01.mp3",
    "musicVolume": 0.09
   }
+ },
+ {
+  "id": "neon-kraken",
+  "props": {
+   "brand": {
+    "name": "satisfayingmeplease",
+    "tagline": "GTA 6 & gaming",
+    "tags": [
+     "GTA 6",
+     "ASTUCES"
+    ],
+    "chapterLabel": "PARTIE",
+    "colors": {
+     "primary": "#22D3EE",
+     "secondary": "#7C3AED",
+     "badge": "#FACC15",
+     "positive": "#4ADE80",
+     "negative": "#F43F5E",
+     "panel": "rgba(8,14,30,0.94)",
+     "text": "#FFFFFF",
+     "grid": "#22D3EE"
+    },
+    "fonts": {
+     "title": "pacifico",
+     "ui": "montserrat"
+    }
+   },
+   "scenes": [
+    {
+     "chapter": 0,
+     "instant": true,
+     "title": "Un Kraken géant",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_kr/kraken2.jpg",
+      "focus": "45% 45%"
+     },
+     "map": {
+      "at": "kraken",
+      "zoom": 1.0,
+      "show": [
+       "kraken"
+      ]
+     },
+     "start": 0.0,
+     "end": 5.48
+    },
+    {
+     "title": "Enfin… presque",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_kr/kraken2.jpg",
+      "focus": "45% 45%"
+     },
+     "gag": {
+      "text": "Spoiler : non",
+      "emoji": "🐙",
+      "sfx": "neon/ext_kr/sfx/scratch.mp3",
+      "volume": 0.6,
+      "color": "#22D3EE",
+      "rotate": -6,
+      "hold": 1.4
+     },
+     "map": {
+      "at": "kraken",
+      "zoom": 1.1
+     },
+     "chapter": 0,
+     "start": 5.48,
+     "end": 7.46
+    },
+    {
+     "title": "Gloriana Key",
+     "card": {
+      "type": "stat",
+      "icon": "🚤",
+      "label": "Prends un bateau",
+      "sub": "Puis cap au sud-est"
+     },
+     "map": {
+      "at": "dock",
+      "zoom": 1.4,
+      "go": true,
+      "show": [
+       "gk",
+       "dock"
+      ]
+     },
+     "chapter": 0,
+     "start": 7.46,
+     "end": 11.18
+    },
+    {
+     "title": "Tenue de plongée",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_kr/scuba.jpg",
+      "focus": "45% 55%"
+     },
+     "map": {
+      "at": "sea",
+      "zoom": 1.1,
+      "go": true
+     },
+     "chapter": 0,
+     "start": 11.18,
+     "end": 15.38
+    },
+    {
+     "title": "Plonge…",
+     "card": {
+      "type": "stat",
+      "icon": "🤿",
+      "label": "Descends encore",
+      "sub": "Jusqu'au fond"
+     },
+     "map": {
+      "at": "kraken",
+      "zoom": 1.6,
+      "go": true,
+      "mood": "dusk"
+     },
+     "chapter": 0,
+     "start": 15.38,
+     "end": 18.26
+    },
+    {
+     "title": "Des tentacules énormes",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_kr/kraken1.jpg",
+      "focus": "40% 40%"
+     },
+     "gag": {
+      "text": "Relax",
+      "emoji": "😱",
+      "sfx": "neon/ext_kr/sfx/stinger.mp3",
+      "volume": 0.5,
+      "color": "#7C3AED",
+      "rotate": 5,
+      "hold": 1.4
+     },
+     "map": {
+      "at": "kraken",
+      "zoom": 2.0,
+      "mood": "night",
+      "fx": "ping"
+     },
+     "chapter": 0,
+     "start": 18.26,
+     "end": 21.52
+    },
+    {
+     "title": "Il ne bouge pas",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_kr/kraken1.jpg",
+      "focus": "55% 50%"
+     },
+     "map": {
+      "at": "kraken",
+      "zoom": 2.2,
+      "mood": "night"
+     },
+     "chapter": 0,
+     "start": 21.52,
+     "end": 26.82
+    },
+    {
+     "title": "Une sculpture",
+     "card": {
+      "type": "image",
+      "src": "neon/ext_kr/kraken2.jpg",
+      "focus": "30% 40%"
+     },
+     "gag": {
+      "text": "100 % ferraille",
+      "emoji": "🔩",
+      "sfx": "neon/ext_kr/sfx/clang.mp3",
+      "volume": 0.55,
+      "color": "#FACC15",
+      "rotate": -5,
+      "hold": 1.4
+     },
+     "map": {
+      "at": "kraken",
+      "zoom": 1.9,
+      "mood": "night"
+     },
+     "chapter": 0,
+     "start": 26.82,
+     "end": 33.08
+    },
+    {
+     "subscribe": true,
+     "card": {
+      "type": "stat",
+      "icon": "🔔",
+      "label": "Abonne-toi",
+      "sub": "Un secret de GTA 6 par jour"
+     },
+     "map": {
+      "at": "kraken",
+      "zoom": 1.4,
+      "mood": "day"
+     },
+     "chapter": 0,
+     "start": 33.08,
+     "end": 39.16
+    },
+    {
+     "title": "La récompense ?",
+     "card": {
+      "type": "stat",
+      "icon": "📸",
+      "label": "Rien",
+      "sub": "Juste une belle photo"
+     },
+     "gag": {
+      "text": "Merci Rockstar",
+      "emoji": "📸",
+      "sfx": "neon/ext_kr/sfx/fail.mp3",
+      "volume": 0.6,
+      "rotate": -6,
+      "hold": 1.4
+     },
+     "map": {
+      "at": "kraken",
+      "zoom": 1.6
+     },
+     "chapter": 0,
+     "start": 39.16,
+     "end": 41.6
+    },
+    {
+     "title": "Tu l'avais trouvé ?",
+     "card": {
+      "type": "stat",
+      "icon": "💬",
+      "label": "Dis-le en commentaire",
+      "sub": "Tu l'avais trouvé, toi ?"
+     },
+     "map": {
+      "at": [
+       1700,
+       1800
+      ],
+      "zoom": 0.9
+     },
+     "chapter": 0,
+     "start": 41.6,
+     "end": 45.077
+    }
+   ],
+   "backgrounds": [
+    {
+     "src": "neon/kraken/bg0.mp4",
+     "from": 0.0,
+     "to": 45.077
+    }
+   ],
+   "voice": "neon/kraken/voice.wav",
+   "captions": "neon/kraken/captions.json",
+   "sfx": true,
+   "transition": "air",
+   "layout": "map",
+   "durationInSeconds": 45.077,
+   "thumb": {
+    "style": "mission",
+    "image": "neon/ext_kr/kraken2.jpg",
+    "focus": "45% 45%",
+    "kicker": "GTA 6 · SECRET",
+    "stars": 4,
+    "objective": "Plonge au large de *Gloriana Key*",
+    "lines": [
+     {
+      "text": "Un Kraken géant",
+      "size": 115
+     },
+     {
+      "text": "dans GTA 6",
+      "color": "primary",
+      "size": 140
+     }
+    ]
+   },
+   "map": {
+    "w": 3200,
+    "h": 3800,
+    "seed": 88,
+    "trees": 90,
+    "roads": [
+     {
+      "pts": [
+       [
+        700,
+        1200
+       ],
+       [
+        1000,
+        1150
+       ],
+       [
+        1500,
+        1100
+       ]
+      ],
+      "width": 24,
+      "main": true
+     },
+     {
+      "pts": [
+       [
+        1200,
+        1150
+       ],
+       [
+        1250,
+        1420
+       ]
+      ],
+      "width": 16
+     }
+    ],
+    "water": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       3200,
+       0
+      ],
+      [
+       3200,
+       3800
+      ],
+      [
+       0,
+       3800
+      ],
+      [
+       0,
+       1500
+      ],
+      [
+       650,
+       1450
+      ],
+      [
+       850,
+       1500
+      ],
+      [
+       1300,
+       1520
+      ],
+      [
+       1650,
+       1420
+      ],
+      [
+       1700,
+       1000
+      ],
+      [
+       1450,
+       850
+      ],
+      [
+       1000,
+       830
+      ],
+      [
+       650,
+       950
+      ],
+      [
+       0,
+       900
+      ]
+     ]
+    ],
+    "fields": [
+     {
+      "pts": [
+       [
+        850,
+        1440
+       ],
+       [
+        1300,
+        1460
+       ],
+       [
+        1620,
+        1380
+       ],
+       [
+        1640,
+        1450
+       ],
+       [
+        1300,
+        1530
+       ],
+       [
+        850,
+        1510
+       ]
+      ],
+      "color": "#f2dfa0"
+     }
+    ],
+    "buildings": [
+     {
+      "x": 1143,
+      "y": 1203,
+      "w": 104,
+      "h": 64,
+      "roof": "#e0a83c"
+     },
+     {
+      "x": 1385,
+      "y": 1220,
+      "w": 107,
+      "h": 62,
+      "roof": "#4fb3a0"
+     },
+     {
+      "x": 913,
+      "y": 1328,
+      "w": 100,
+      "h": 68,
+      "roof": "#4fb3a0"
+     },
+     {
+      "x": 1139,
+      "y": 998,
+      "w": 100,
+      "h": 77,
+      "roof": "#4fb3a0"
+     },
+     {
+      "x": 1387,
+      "y": 1103,
+      "w": 110,
+      "h": 87,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 1137,
+      "y": 1225,
+      "w": 79,
+      "h": 87,
+      "roof": "#4fb3a0"
+     },
+     {
+      "x": 1299,
+      "y": 1279,
+      "w": 70,
+      "h": 81,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 1063,
+      "y": 1288,
+      "w": 107,
+      "h": 61,
+      "roof": "#e0a83c"
+     },
+     {
+      "x": 931,
+      "y": 1321,
+      "w": 87,
+      "h": 75,
+      "roof": "#4fb3a0"
+     },
+     {
+      "x": 1296,
+      "y": 1265,
+      "w": 97,
+      "h": 72,
+      "roof": "#4fb3a0"
+     },
+     {
+      "x": 1355,
+      "y": 968,
+      "w": 93,
+      "h": 63,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 1039,
+      "y": 1153,
+      "w": 83,
+      "h": 68,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 1208,
+      "y": 1115,
+      "w": 102,
+      "h": 86,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 1487,
+      "y": 1079,
+      "w": 104,
+      "h": 78,
+      "roof": "#c95b8a"
+     },
+     {
+      "x": 1498,
+      "y": 1018,
+      "w": 91,
+      "h": 81,
+      "roof": "#5d8fd9"
+     },
+     {
+      "x": 1186,
+      "y": 1210,
+      "w": 80,
+      "h": 82,
+      "roof": "#e0a83c"
+     },
+     {
+      "x": 1454,
+      "y": 1192,
+      "w": 106,
+      "h": 63,
+      "roof": "#d9704f"
+     },
+     {
+      "x": 1487,
+      "y": 1036,
+      "w": 88,
+      "h": 63,
+      "roof": "#5d8fd9"
+     }
+    ],
+    "pois": [
+     {
+      "id": "gk",
+      "x": 1150,
+      "y": 1050,
+      "icon": "🏝️",
+      "label": "Gloriana Key"
+     },
+     {
+      "id": "dock",
+      "x": 1250,
+      "y": 1430,
+      "icon": "🚤",
+      "label": "Le bateau"
+     },
+     {
+      "id": "sea",
+      "x": 1900,
+      "y": 2100,
+      "kind": "dot"
+     },
+     {
+      "id": "kraken",
+      "x": 2300,
+      "y": 2550,
+      "icon": "🐙",
+      "label": "Le Kraken"
+     }
+    ]
+   },
+   "music": "neon/kraken/music/mystere_01.mp3",
+   "musicVolume": 0.09
+  }
  }
 ]
