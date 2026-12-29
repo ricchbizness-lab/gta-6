@@ -144,3 +144,8 @@ Sous-titres plus bas sur ce format (paddingBottom 345). Exemple de référence :
 - Texte écrit comme une histoire (une seule découverte, cause → effet, question finale à commenter),
   pas en liste « Un, deux, trois ». Captures du jeu dans le cadre flottant ; une étiquette par étape.
 - Rendu 2D ~3 min pour 45 s. (3D : ~4 min en swangle.) Le light leak WebGL ne rend pas en swangle : ne pas l'utiliser.
+
+## Vannes (gag) et bruitages — volume
+- Bruitages Epidemic (via Higgsfield `download_sound_effect`, un téléchargement par son ET par vidéo) dans `remotion/public/neon/ext_<id>/sfx/`.
+- Volume des bruitages de vanne : **0,12 à 0,15** (retour humain 2026-12-29 : 0,5–0,6 était beaucoup trop fort après normalisation -14 LUFS).
+- Ajouter des `beats` (silence après la chute, 0,5–0,8 s) pour laisser le temps de rire.

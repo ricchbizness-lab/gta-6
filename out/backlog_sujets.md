@@ -42,9 +42,15 @@ Mystère / visuel :
 Références films / culture :
 - Die Hard (McClane Ventilation), Key Largo, X-Men, Collateral (mission), bunker de Freddie Gibbs
 
-## Exclus (règles de la chaîne)
-Mario/Luigi (bong), Breaking Bad (drogue), champignons/Control (drogue), Satan/rituel (occulte),
-Saw, tueur de Waning Sands (gore), Candy Suxxx (suggestif), plaque « A** MAN » (vulgaire),
+## Validés par l'humain, à traiter avec précaution (risque de modération TikTok)
+- Mario/Luigi : le bloc apparaît après le bong → ne jamais montrer ni nommer la consommation, dire « un objet dans les ruines »
+- Breaking Bad (Jesse Pinkman) : rester sur la référence à la série, sans produit ni labo à l'écran
+- Saw (Hyde Island) : ton suspense, sans image gore
+- Tueur de Waning Sands : ton enquête, sans victimes à l'écran
+- Candy Suxxx : cadre en bikini → recadrer ou flouter, miniature sans le cadre
+
+## Exclus
+Satan/rituel (occulte, refusé par l'humain), champignons/Control (drogue), plaque « A** MAN » (vulgaire),
 assassinat du président Russo (gros spoiler)
 
 Sources des listes : Beebom (55 easter eggs), AllThings.how (références aux anciens GTA), GTABoom (guide easter eggs), GTABase (carte : 271 easter eggs).

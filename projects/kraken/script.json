@@ -559,7 +559,7 @@
     "text": "Spoiler : non",
     "emoji": "🐙",
     "sfx": "neon/ext_kr/sfx/scratch.mp3",
-    "volume": 0.6,
+    "volume": 0.15,
     "color": "#22D3EE",
     "rotate": -6,
     "hold": 1.4
@@ -630,7 +630,7 @@
     "text": "Relax",
     "emoji": "😱",
     "sfx": "neon/ext_kr/sfx/stinger.mp3",
-    "volume": 0.5,
+    "volume": 0.12,
     "color": "#7C3AED",
     "rotate": 5,
     "hold": 1.4
@@ -668,7 +668,7 @@
     "text": "100 % ferraille",
     "emoji": "🔩",
     "sfx": "neon/ext_kr/sfx/clang.mp3",
-    "volume": 0.55,
+    "volume": 0.12,
     "color": "#FACC15",
     "rotate": -5,
     "hold": 1.4
@@ -707,7 +707,7 @@
     "text": "Merci Rockstar",
     "emoji": "📸",
     "sfx": "neon/ext_kr/sfx/fail.mp3",
-    "volume": 0.6,
+    "volume": 0.15,
     "rotate": -6,
     "hold": 1.4
    },
