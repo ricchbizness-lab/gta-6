@@ -149,3 +149,10 @@ Sous-titres plus bas sur ce format (paddingBottom 345). Exemple de référence :
 - Bruitages Epidemic (via Higgsfield `download_sound_effect`, un téléchargement par son ET par vidéo) dans `remotion/public/neon/ext_<id>/sfx/`.
 - Volume des bruitages de vanne : **0,12 à 0,15** (retour humain 2026-12-29 : 0,5–0,6 était beaucoup trop fort après normalisation -14 LUFS).
 - Ajouter des `beats` (silence après la chute, 0,5–0,8 s) pour laisser le temps de rire.
+
+## Virality Predictor Higgsfield — calibré le 2026-12-30, NON retenu comme filtre
+- Gratuit (solde inchangé), max 16 s, ~6-10 min par analyse. Prédit une « activité cérébrale », pas des vues.
+- Calibration : nicole (top, 3 257 vues) global 45 / hook 25 ; blindees1 (flop) 43 / 25 ; kraken 46 / 27.
+  → ne sépare pas un top d'un flop : les vues dépendent surtout du sujet (intention de recherche, spoiler/guide).
+- Signal constant sur les 3 : creux d'attention de 1 à 4 s (1re carte statique + zoom lent) = cohérent avec
+  les 28 % de départs à 1 s. Action : changement d'image ou coupe vers 1 s, pas d'ouverture lente.
