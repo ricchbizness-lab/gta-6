@@ -22,7 +22,7 @@ On reproduit les **codes** (rythme, structure, mise en page), jamais les assets 
    (`kaushan` = brush, `pacifico` = neon script, `bebas` = condense). `avatar` optionnel (chemin dans `remotion/public/`), sinon initiales.
    Contraste : `primary` clair et sature (glow), `panel` sombre opaque >= 0.9.
 2. **Script** (`script.json`), structure qui marche (voir style bible) :
-   hook chiffre ou avant/apres (< 2 s) -> promesse ("3 trucs que personne ne te dit") ->
+   hook (< 2 s) : proposer 3 hooks de 3 familles differentes tires de `reference/hooks.md`, l'humain choisit -> promesse ("3 trucs que personne ne te dit") ->
    3 a 5 parties numerotees, 1 idee chacune -> question binaire "A ou B ? Dis-le en commentaire" -> abonne-toi.
    90 a 130 mots = 22 a 30 s a 290 mots/min. Phrases courtes, un mot fort par phrase.
 3. **Voix** : `projects/<id>/voice_raw.wav` (voix de l'humain, ou TTS Higgsfield si autorise par brief.md :
