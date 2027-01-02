@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from "react";
 import {
-  AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, continueRender, delayRender, interpolate, spring,
+  AbsoluteFill, Audio, Easing, Img, OffthreadVideo, Sequence, continueRender, delayRender, interpolate, spring,
   staticFile, useCurrentFrame, useVideoConfig,
 } from "remotion";
 import { createTikTokStyleCaptions, type Caption, type TikTokPage } from "@remotion/captions";
@@ -214,7 +214,27 @@ const FullImage: React.FC<{ src: string; focus?: string; frames: number; wide?: 
   );
 };
 
-export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voice, captions, music, musicVolume = 0.18, sfx, transition = "air", subscribeAt, durationInSeconds, layout = "card", map }) => {
+// --- Ouverture coupee : plans plein ecran de la capture du jeu, zoom arriere rapide (punch), coupe franche ---
+const OpenerShot: React.FC<{ brand: Brand; src: string; focus?: string; frames: number; zoom?: number; text?: string; instant?: boolean }> = ({ brand, src, focus, frames, zoom = 1.22, text, instant }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const p = instant ? 1 : pop(frame, fps); // 1er plan : texte deja la a l'image 0
+  const z = interpolate(frame, [0, Math.max(1, frames)], [zoom, 1.04], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  return (
+    <AbsoluteFill style={{ overflow: "hidden", background: "#07070c" }}>
+      <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: focus ?? "50% 50%", transform: `scale(${z})`, filter: "brightness(1.25) contrast(1.08) saturate(1.15)" }} />
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(5,5,10,0.35) 0%, rgba(5,5,10,0) 25%, rgba(5,5,10,0) 60%, rgba(5,5,10,0.7) 85%, rgba(5,5,10,0.85) 100%)" }} />
+      {/* gros texte lisible sans le son, dans la zone sure (sous les 150 px du haut) */}
+      {text && (
+        <AbsoluteFill style={{ alignItems: "center", paddingTop: 330 }}>
+          <div style={{ transform: `scale(${0.85 + 0.15 * p})`, opacity: Math.min(1, p * 1.6), maxWidth: 940, textAlign: "center", fontFamily: TITLE_FONTS.bebas, fontSize: 132, lineHeight: 0.95, color: "#fff", textTransform: "uppercase", textShadow: `0 0 28px ${brand.colors.primary}, 0 6px 24px rgba(0,0,0,0.95)` }}>{text}</div>
+        </AbsoluteFill>
+      )}
+    </AbsoluteFill>
+  );
+};
+
+export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voice, captions, music, musicVolume = 0.18, sfx, transition = "air", subscribeAt, durationInSeconds, layout = "card", map, opener }) => {
   const { fps } = useVideoConfig();
   const frame = useCurrentFrame();
   const t = frame / fps;
@@ -263,7 +283,7 @@ export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voi
         <Sequence key={i} from={F(s.start)} durationInFrames={Math.max(1, F(s.end - s.start))}>
           {layout === "map" ? (s.gag ? <Shake><MapSceneView brand={brand} scene={s} /></Shake> : <MapSceneView brand={brand} scene={s} />) : s.gag ? <Shake><SceneView brand={brand} scene={s} full={layout !== "card"} /></Shake> : <SceneView brand={brand} scene={s} full={layout !== "card"} />}
           {s.subscribe && <SubscribePill brand={brand} />}
-          {sfx && s.card && !s.flash && !s.gag?.sfx && <Audio src={staticFile(s.card.type === "badge" ? "neon/sfx/impact.wav" : "neon/sfx/pop.wav")} volume={s.card.type === "badge" ? 0.9 : 0.45} />}
+          {sfx && s.card && !s.flash && !s.gag && <Audio src={staticFile(s.card.type === "badge" ? "neon/sfx/impact.wav" : "neon/sfx/pop.wav")} volume={s.card.type === "badge" ? 0.9 : 0.45} />}
           {s.flash && (
             <Sequence durationInFrames={7}>
               <Flash color={brand.colors.primary} />
@@ -278,6 +298,21 @@ export const NeonShort: React.FC<NeonProps> = ({ brand, scenes, backgrounds, voi
           <SubscribePill brand={brand} />
         </Sequence>
       )}
+      {opener && opener.map((o, i) => {
+        const from = i === 0 ? 0 : opener[i - 1].until;
+        return (
+          <Sequence key={"op" + i} from={F(from)} durationInFrames={Math.max(1, F(o.until - from))}>
+            <OpenerShot brand={brand} src={o.src} focus={o.focus} frames={F(o.until - from)} zoom={o.zoom} text={o.text} instant={i === 0} />
+          </Sequence>
+        );
+      })}
+      {/* coupe franche a la fin de chaque plan (dont l'arrivee sur la carte) */}
+      {opener && opener.map((o, i) => (
+        <Sequence key={"opcut" + i} from={F(o.until)} durationInFrames={7}>
+          <Flash color={brand.colors.primary} />
+        </Sequence>
+      ))}
+
       {/* Vannes : le tampon reste ~1,6 s meme si la scene suivante commence avant (lisible sans le son) */}
       {scenes.map((s, i) => s.gag && (
         <Sequence key={`gag${i}`} from={F(s.start)} durationInFrames={F(s.gag.hold ?? 1.6)}>

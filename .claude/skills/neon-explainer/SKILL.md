@@ -146,6 +146,8 @@ Sous-titres plus bas sur ce format (paddingBottom 345). Exemple de référence :
 - Rendu 2D ~3 min pour 45 s. (3D : ~4 min en swangle.) Le light leak WebGL ne rend pas en swangle : ne pas l'utiliser.
 
 ## Vannes (gag) et bruitages — volume
+- **02/01/2027, retour humain : PLUS DE BRUITAGES sur les vannes (« c'est nul »).** Tampon visuel + secousse seulement, pas de `sfx`.
+  Les lignes ci-dessous ne servent que si l'humain redemande des bruitages.
 - Bruitages Epidemic (via Higgsfield `download_sound_effect`, un téléchargement par son ET par vidéo) dans `remotion/public/neon/ext_<id>/sfx/`.
 - Volume des bruitages de vanne : **0,12 à 0,15** (retour humain 2026-12-29 : 0,5–0,6 était beaucoup trop fort après normalisation -14 LUFS).
 - Ajouter des `beats` (silence après la chute, 0,5–0,8 s) pour laisser le temps de rire.
@@ -156,3 +158,9 @@ Sous-titres plus bas sur ce format (paddingBottom 345). Exemple de référence :
   → ne sépare pas un top d'un flop : les vues dépendent surtout du sujet (intention de recherche, spoiler/guide).
 - Signal constant sur les 3 : creux d'attention de 1 à 4 s (1re carte statique + zoom lent) = cohérent avec
   les 28 % de départs à 1 s. Action : changement d'image ou coupe vers 1 s, pas d'ouverture lente.
+
+## Ouverture coupée (02/01/2027, contre le creux d'attention 1-4 s)
+- `"opener"` dans script.json : 2 plans plein écran de vraies captures, coupes nettes, avant la carte.
+  Ex. `[{"src":"neon/ext_x/a.jpg","focus":"45% 45%","until":1.0,"text":"Un Kraken géant"},{"src":"neon/ext_x/b.jpg","until":2.1,"zoom":1.35,"text":"dans GTA 6"}]`
+- `text` = gros titre Bebas (lisible sans le son), visible dès l'image 0 sur le 1er plan. Pas de son sur les coupes.
+- Ne pas remontrer la même capture dans la carte de la 1re scène : mettre une carte stat à la place.

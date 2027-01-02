@@ -69,6 +69,9 @@ export type NeonProps = {
   transition?: "air" | "synth" | "whoosh"; // son des transitions (defaut air ; whoosh = ancien bruit blanc)
   durationInSeconds: number;
   thumb?: Thumb;
+  // Ouverture (02/01/2027, creux d'attention 1-4 s) : 2-3 plans plein ecran coupes net avant la 1re scene.
+  // until = fin du plan en secondes depuis 0 ; le dernier until = moment ou la carte apparait.
+  opener?: { src: string; focus?: string; until: number; zoom?: number; text?: string }[]; // text = gros titre (Bebas)
 };
 
 // Miniature verticale (couverture TikTok + intro de 0,9 s avant la video)

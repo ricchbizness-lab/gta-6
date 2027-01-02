@@ -535,9 +535,10 @@
    "instant": true,
    "title": "Un Kraken géant",
    "card": {
-    "type": "image",
-    "src": "neon/ext_kr/kraken2.jpg",
-    "focus": "45% 45%"
+    "type": "stat",
+    "icon": "🐙",
+    "label": "Au fond de l'océan",
+    "sub": "Au large de Gloriana Key"
    },
    "map": {
     "at": "kraken",
@@ -558,8 +559,6 @@
    "gag": {
     "text": "Spoiler : non",
     "emoji": "🐙",
-    "sfx": "neon/ext_kr/sfx/scratch.mp3",
-    "volume": 0.15,
     "color": "#22D3EE",
     "rotate": -6,
     "hold": 1.4
@@ -629,8 +628,6 @@
    "gag": {
     "text": "Relax",
     "emoji": "😱",
-    "sfx": "neon/ext_kr/sfx/stinger.mp3",
-    "volume": 0.12,
     "color": "#7C3AED",
     "rotate": 5,
     "hold": 1.4
@@ -667,8 +664,6 @@
    "gag": {
     "text": "100 % ferraille",
     "emoji": "🔩",
-    "sfx": "neon/ext_kr/sfx/clang.mp3",
-    "volume": 0.12,
     "color": "#FACC15",
     "rotate": -5,
     "hold": 1.4
@@ -706,8 +701,6 @@
    "gag": {
     "text": "Merci Rockstar",
     "emoji": "📸",
-    "sfx": "neon/ext_kr/sfx/fail.mp3",
-    "volume": 0.15,
     "rotate": -6,
     "hold": 1.4
    },
@@ -769,6 +762,21 @@
   {
    "after": "partie",
    "pause": 0.7
+  }
+ ],
+ "opener": [
+  {
+   "src": "neon/ext_kr/kraken2.jpg",
+   "focus": "45% 45%",
+   "until": 1.0,
+   "text": "Un Kraken géant"
+  },
+  {
+   "src": "neon/ext_kr/kraken1.jpg",
+   "focus": "30% 35%",
+   "until": 2.1,
+   "zoom": 1.35,
+   "text": "dans GTA 6"
   }
  ]
 }
